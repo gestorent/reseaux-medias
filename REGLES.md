@@ -88,9 +88,9 @@ Chaque post est écrit pour être trouvé, pas seulement lu.
 
 ## 6. Circuit
 
-**Cadence (décision de Gabriel du 06.12.2026)** : **une publication par jour** à partir du lundi 07.12.2026, 7 jours sur 7, en FR et en DE, sur les 6 réseaux (format de chaque réseau selon le § 5). Le contenu se produit et se valide **par lot de 7 jours**.
+**Cadence (décision de Gabriel du 06.12.2026)** : **une publication par jour** à partir du lundi 07.12.2026, 7 jours sur 7, en FR et en DE, sur les 6 réseaux (format de chaque réseau selon le § 5). Le contenu se produit et se valide **par lot de 7 jours** (lundi → dimanche) : chaque **dimanche**, le lot de la semaine suivante est préparé et soumis à Gabriel, qui le valide en une fois. Premier lot : 07.12 → 13.12.2026, soumis le 06.12.2026.
 
-1. Jeudi : le relecteur en chef lit `journal.json`, choisit les **7 thèmes** de la semaine suivante (vendredi → jeudi), lance rédacteur et visuel/vidéo.
+1. Dimanche : le relecteur en chef lit `journal.json`, choisit les **7 thèmes** de la semaine suivante (lundi → dimanche), lance rédacteur et visuel/vidéo.
 2. Relecture (§ 4) → corrections → verdict CONFORME.
 3. Médias poussés dans `gestorent/reseaux-medias` (`medias/AAAA-MM-JJ/…`), URL publique raw.
 4. Posts créés dans Metricool **en brouillon** (`draft: true`).

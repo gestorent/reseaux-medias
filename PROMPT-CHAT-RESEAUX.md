@@ -67,11 +67,11 @@ Liens : `gestorent.ch` (FR), `gestorent.ch/de` (DE).
 
 ## 6. Le circuit hebdomadaire
 
-1. Chaque **jeudi** (tâche planifiée) : lire `journal.json`, choisir **7 thèmes neufs** (un par jour, vendredi → jeudi) (guides, fonctions, saison : décomptes de charges en début d'année, hausses de loyer, fin de bail…).
+1. Chaque **dimanche** (tâche planifiée) : lire `journal.json`, choisir **7 thèmes neufs** (un par jour, lundi → dimanche de la semaine suivante) (guides, fonctions, saison : décomptes de charges en début d'année, hausses de loyer, fin de bail…).
 2. Rédacteur + visuel/vidéo produisent FR et DE ; voix générées ; vidéos montées.
 3. Relecteur en chef : grille complète, verdict écrit.
 4. Médias poussés dans `reseaux-medias`, posts créés **en brouillon** dans Metricool aux meilleures heures (`getBestTimeToPostByNetwork`).
-5. Notification à Gabriel avec un récapitulatif court du lot de 7 jours (aperçus, textes, horaires).
+5. Notification à Gabriel avec un récapitulatif court du lot de 7 jours (aperçus, textes, horaires) ; il valide le lot en une fois, le dimanche.
 6. **Rien n'est publié sans son OK explicite.** Après son OK : programmation, puis journal mis à jour.
 
 Rythme (décision de Gabriel du 06.12.2026, remplace le rythme de départ) : **une publication par jour**, 7 jours sur 7, sur les 6 réseaux, toujours FR + DE. Varier le thème visuel d'un jour à l'autre (REGLES.md § 5 bis).
