@@ -96,3 +96,4 @@ Chaque post est écrit pour être trouvé, pas seulement lu.
 4. Posts créés dans Metricool **en brouillon** (`draft: true`).
 5. Notification à Gabriel avec le lot de 7 jours ; programmation seulement après son OK (il peut valider le lot entier ou jour par jour).
 6. Après publication : ligne ajoutée à `journal.json` (date, réseaux, langue, thème, angle, texte, médias, URL Metricool).
+7. Accord permanent de Gabriel (06.12.2026) : la voix Azure Vivienne peut être générée par un agent pour toutes les vidéos des réseaux sociaux, sans redemander à chaque lot.
