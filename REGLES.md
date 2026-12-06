@@ -38,10 +38,11 @@ Le relecteur en chef n'est jamais l'auteur du contenu qu'il relit. Deux tours de
 3. **Cohérence texte ↔ visuel** : mêmes chiffres, même langue, même promesse.
 4. **Cohérence FR ↔ DE** : même offre, même fait, adaptée à la langue (Schweizer Hochdeutsch : « ss », jamais « ß » ; « Mietzins », « Vermietung »).
 5. **Interdits du § 3** : aucun.
-6. **Lien** : `gestorent.ch` (FR) ou `gestorent.ch/de` (DE), qui répond 200.
-7. **Format** du réseau respecté (§ 5) ; hashtags ≤ 5, dans la langue du post.
-8. **Non-répétition** : thème et angle absents du journal des 6 dernières semaines.
-9. **Orthographe** relue dans les deux langues.
+6. **Logo et variation** : logo présent ; thème visuel différent du post précédent (§ 5 bis).
+7. **Lien** : `gestorent.ch` (FR) ou `gestorent.ch/de` (DE), qui répond 200.
+8. **Format** du réseau respecté (§ 5) ; hashtags ≤ 5, dans la langue du post.
+9. **Non-répétition** : thème et angle absents du journal des 6 dernières semaines.
+10. **Orthographe** relue dans les deux langues.
 
 Verdict écrit en tête du relevé : **CONFORME** ou **À CORRIGER** (avec la case qui échoue).
 
@@ -57,6 +58,17 @@ Verdict écrit en tête du relevé : **CONFORME** ou **À CORRIGER** (avec la ca
 | Fiche Google | publication | texte ≤ 1500 caractères (+ photo séparée si besoin) |
 
 Vidéos : sous-titres incrustés dans la langue du post ; captures uniquement sur le compte de démonstration (jamais de vraies données).
+
+## 5 bis. Identité visuelle et variation
+
+- **Logo Gestorent obligatoire** sur chaque image et chaque vidéo (début et fin pour une vidéo), lisible, jamais déformé ni recoloré. Version claire du logo sur fond sombre (`gestorent-horizontal-sombre`), version standard sur fond clair (`gestorent-horizontal`) — fichiers dans `public/brand/email/` du dépôt de l'application.
+- **Varier les visuels d'une publication à l'autre** ; jamais deux fois de suite le même thème visuel :
+  - *Chocolat* : fond chocolat, texte crème, accents terracotta ;
+  - *Clair* : fond crème/blanc cassé, texte chocolat, accents terracotta ;
+  - *Terracotta* : fond terracotta, texte blanc ;
+  - *Capture* : capture du compte de démonstration (jamais de vraies données) dans un cadre aux couleurs de la marque.
+- Le thème visuel utilisé est noté dans `journal.json` (`theme_visuel`) ; le relecteur en chef refuse un visuel qui répète le thème du post précédent sur le même réseau.
+- Contraste lisible (texte ≥ 4.5:1) ; polices de la marque.
 
 ## 6. Circuit
 
