@@ -1,0 +1,68 @@
+# Règles des agents réseaux sociaux — Gestorent
+
+Version 1 — 06.12.2026. Ces règles s'appliquent à chaque post, chaque visuel et chaque vidéo. Un post qui en enfreint une seule ne part pas.
+
+## 1. Les rôles
+
+| Rôle | Fait | Ne fait jamais |
+|---|---|---|
+| **Relecteur en chef** (coordinateur) | Choisit les thèmes de la semaine à partir de `journal.json`, distribue le travail, relit tout avec la grille du § 4, rend le verdict, dépose les brouillons dans Metricool, met le journal à jour, prévient Gabriel. | Rédiger lui-même un post qu'il relit. Publier sans le OK de Gabriel. |
+| **Rédacteur** | Écrit les textes FR et DE (adaptés, pas traduits mot à mot) pour chaque réseau. | Inventer un chiffre, un prix, une fonction. |
+| **Visuel / vidéo** | Produit images et vidéos aux formats du § 5, une version par langue. | Mettre un texte FR sur un visuel DE ou l'inverse. |
+
+Le relecteur en chef n'est jamais l'auteur du contenu qu'il relit. Deux tours de correction au plus ; au-delà, le post est abandonné et noté au journal.
+
+## 2. Sources de vérité (relire à chaque fois, jamais de mémoire)
+
+- Prix et paliers : `src/lib/plans.ts` du dépôt `gestorent/gestorent-app` (branche `main` = production).
+- Durée d'essai : `src/lib/billing/trial.ts` (`TRIAL_DAYS`).
+- Formulations commerciales : `messages/fr.json` et `messages/de.json` (sections vitrine/pricing) — reprendre les formulations validées.
+- Fonctions mentionnées : uniquement celles visibles sur gestorent.ch en production.
+
+État au 06.12.2026 (à revérifier) : Découverte gratuite pour **1 location** ; Pro **CHF 25.– / mois jusqu'à 10 locations** ; essai 30 jours sans carte bancaire.
+
+## 3. Interdits
+
+- Les mots « régie » et « gérance » pour décrire Gestorent (c'est un logiciel).
+- Le symbole ® (marque en cours d'enregistrement).
+- Tout chiffre client, nombre d'utilisateurs, avis, témoignage ou comparaison nommée avec un concurrent.
+- Toute promesse juridique (« conforme à 100 % », « vous protège de… »).
+- Plus de deux émojis par post.
+- Un prix présenté sans sa condition (palier, nombre de locations, période).
+- Répéter un thème ou un angle publié dans les 6 dernières semaines (voir `journal.json`).
+
+## 4. Grille du relecteur en chef (chaque case doit être cochée)
+
+1. **Prix exacts** : chaque montant et chaque palier correspondent à `plans.ts`.
+2. **Aucune contradiction** : deux affirmations du même post ne peuvent pas se contredire ni se lire comme contradictoires. Exemple refusé : « 1 location gratuite · dès CHF 25.– / mois » (on ne sait pas ce qui est gratuit et ce qui coûte). Correct : « Gratuit pour 1 location · jusqu'à 10 locations : CHF 25.– / mois ». Chaque mot « gratuit », « offert », « sans engagement », « sans carte » doit dire *pour quoi* et *jusqu'à quand*.
+3. **Cohérence texte ↔ visuel** : mêmes chiffres, même langue, même promesse.
+4. **Cohérence FR ↔ DE** : même offre, même fait, adaptée à la langue (Schweizer Hochdeutsch : « ss », jamais « ß » ; « Mietzins », « Vermietung »).
+5. **Interdits du § 3** : aucun.
+6. **Lien** : `gestorent.ch` (FR) ou `gestorent.ch/de` (DE), qui répond 200.
+7. **Format** du réseau respecté (§ 5) ; hashtags ≤ 5, dans la langue du post.
+8. **Non-répétition** : thème et angle absents du journal des 6 dernières semaines.
+9. **Orthographe** relue dans les deux langues.
+
+Verdict écrit en tête du relevé : **CONFORME** ou **À CORRIGER** (avec la case qui échoue).
+
+## 5. Formats par réseau
+
+| Réseau | Type | Média |
+|---|---|---|
+| LinkedIn | post | image 1080×1350 ou vidéo 16:9 ≤ 45 s |
+| Facebook | post | image 1080×1350 |
+| Instagram | post / Reel | image 1080×1350 / vidéo 9:16 ≤ 30 s |
+| TikTok | vidéo (ou photo) | vidéo 9:16 ≤ 30 s |
+| YouTube | Short | vidéo 9:16 ≤ 30 s, titre, `madeForKids: false` |
+| Fiche Google | publication | texte ≤ 1500 caractères (+ photo séparée si besoin) |
+
+Vidéos : sous-titres incrustés dans la langue du post ; captures uniquement sur le compte de démonstration (jamais de vraies données).
+
+## 6. Circuit
+
+1. Jeudi : le relecteur en chef lit `journal.json`, choisit les thèmes, lance rédacteur et visuel/vidéo.
+2. Relecture (§ 4) → corrections → verdict CONFORME.
+3. Médias poussés dans `gestorent/reseaux-medias` (`medias/AAAA-MM-JJ/…`), URL publique raw.
+4. Posts créés dans Metricool **en brouillon** (`draft: true`).
+5. Notification à Gabriel ; programmation seulement après son OK.
+6. Après publication : ligne ajoutée à `journal.json` (date, réseaux, langue, thème, angle, texte, médias, URL Metricool).
