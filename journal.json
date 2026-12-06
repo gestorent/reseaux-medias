@@ -1,5 +1,170 @@
 {
   "version": 1,
   "regle": "Une entrée par post publié. Thème et angle non répétés pendant 6 semaines (REGLES.md § 3).",
-  "publications": []
+  "publications": [
+    {
+      "date": "2026-12-06T20:30:00+01:00",
+      "reseau": "linkedin",
+      "langue": "fr",
+      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+      "angle": "Vos loyers suivis, sans tableur",
+      "theme_visuel": "chocolat",
+      "texte": "Gestion locative en Suisse : encore un tableur pour vos loyers ?\n\nGestorent, le logiciel suisse de gestion locative, prépare vos QR-factures, rapproche vos relevés bancaires camt et établit vos décomptes de charges selon le droit suisse du bail.\n\nEssai gratuit de 30 jours, sans carte bancaire. Ensuite : gratuit pour une location, CHF 25.– par mois jusqu'à 10 locations.\n\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #immobiliersuisse #qrfacture",
+      "medias": [
+        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-social-fr.png"
+      ],
+      "url_publication": "https://linkedin.com/feed/update/urn:li:share:7535425770203303936",
+      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=7379592231506495170"
+    },
+    {
+      "date": "2026-12-06T20:30:00+01:00",
+      "reseau": "facebook",
+      "langue": "fr",
+      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+      "angle": "Vos loyers suivis, sans tableur",
+      "theme_visuel": "chocolat",
+      "texte": "Gestion locative en Suisse : encore un tableur pour vos loyers ?\n\nGestorent, le logiciel suisse de gestion locative, prépare vos QR-factures, rapproche vos relevés bancaires camt et établit vos décomptes de charges selon le droit suisse du bail.\n\nEssai gratuit de 30 jours, sans carte bancaire. Ensuite : gratuit pour une location, CHF 25.– par mois jusqu'à 10 locations.\n\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #immobiliersuisse #qrfacture",
+      "medias": [
+        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-social-fr.png"
+      ],
+      "url_publication": "https://facebook.com/1248935938308514/posts/122129490639455883",
+      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=7379592231506495170"
+    },
+    {
+      "date": "2026-12-06T20:30:00+01:00",
+      "reseau": "instagram",
+      "langue": "fr",
+      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+      "angle": "Vos loyers suivis, sans tableur",
+      "theme_visuel": "chocolat",
+      "texte": "Gestion locative en Suisse : encore un tableur pour vos loyers ?\n\nGestorent, le logiciel suisse de gestion locative, prépare vos QR-factures, rapproche vos relevés bancaires camt et établit vos décomptes de charges selon le droit suisse du bail.\n\nEssai gratuit de 30 jours, sans carte bancaire. Ensuite : gratuit pour une location, CHF 25.– par mois jusqu'à 10 locations.\n\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #immobiliersuisse #qrfacture",
+      "medias": [
+        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-short-fr.mp4"
+      ],
+      "url_publication": "https://www.instagram.com/reel/DgnnGk9uzwZ/",
+      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=1654069655229712323"
+    },
+    {
+      "date": "2026-12-06T20:30:00+01:00",
+      "reseau": "tiktok",
+      "langue": "fr",
+      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+      "angle": "Vos loyers suivis, sans tableur",
+      "theme_visuel": "chocolat",
+      "texte": "Gestion locative en Suisse : encore un tableur pour vos loyers ?\n\nGestorent, le logiciel suisse de gestion locative, prépare vos QR-factures, rapproche vos relevés bancaires camt et établit vos décomptes de charges selon le droit suisse du bail.\n\nEssai gratuit de 30 jours, sans carte bancaire. Ensuite : gratuit pour une location, CHF 25.– par mois jusqu'à 10 locations.\n\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #immobiliersuisse #qrfacture",
+      "medias": [
+        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-short-fr.mp4"
+      ],
+      "url_publication": "https://www.tiktok.com/@gestorent/video/7716276123750911265",
+      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=1654069655229712323"
+    },
+    {
+      "date": "2026-12-06T20:30:00+01:00",
+      "reseau": "youtube",
+      "langue": "fr",
+      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+      "angle": "Vos loyers suivis, sans tableur",
+      "theme_visuel": "chocolat",
+      "texte": "Logiciel de gestion locative en Suisse | Gestorent\n\nPropriétaire en Suisse ? Gestorent, le logiciel suisse de gestion locative, prépare vos QR-factures, rapproche vos relevés bancaires camt et établit vos décomptes de charges selon le droit suisse du bail. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch #gestionlocative #proprietaire #immobiliersuisse",
+      "medias": [
+        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-short-fr.mp4"
+      ],
+      "url_publication": "https://www.youtube.com/shorts/NlRIYqyFs2w",
+      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-3478151505217109769"
+    },
+    {
+      "date": "2026-12-06T20:30:00+01:00",
+      "reseau": "gmb",
+      "langue": "fr",
+      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+      "angle": "Vos loyers suivis, sans tableur",
+      "theme_visuel": null,
+      "texte": "Gestion locative en Suisse : Gestorent, le logiciel suisse de gestion locative pour propriétaires privés. QR-factures en un clic, rapprochement des paiements à partir de vos relevés camt, décomptes de charges selon le droit suisse du bail. Essai gratuit de 30 jours, sans carte bancaire ; ensuite gratuit pour une location, CHF 25.– par mois jusqu'à 10 locations. https://gestorent.ch",
+      "medias": [],
+      "url_publication": "https://local.google.com/place?id=8478736257818487843&use=posts&lpsid=CAIQACoeChxtc3BfaDpvSFRKcEhSRVRGVnFrWDVQdTNpamtB",
+      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-7413273733787596384"
+    },
+    {
+      "date": "2026-12-06T20:40:00+01:00",
+      "reseau": "linkedin",
+      "langue": "de",
+      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+      "angle": "Vos loyers suivis, sans tableur",
+      "theme_visuel": "chocolat",
+      "texte": "Mietverwaltung in der Schweiz: immer noch Excel für die Mietzinse?\n\nGestorent, die Schweizer Software für die Mietverwaltung, erstellt Ihre QR-Rechnungen, gleicht Ihre camt-Bankauszüge ab und bereitet Ihre Nebenkostenabrechnung nach Schweizer Mietrecht vor.\n\n30 Tage gratis testen, ohne Kreditkarte. Danach: gratis für eine Vermietung, CHF 25.– pro Monat bis 10 Vermietungen.\n\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #ImmobilienSchweiz #Nebenkostenabrechnung",
+      "medias": [
+        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-social-de.png"
+      ],
+      "url_publication": "https://linkedin.com/feed/update/urn:li:share:7535427999672766464",
+      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-8202883301805504739"
+    },
+    {
+      "date": "2026-12-06T20:40:00+01:00",
+      "reseau": "facebook",
+      "langue": "de",
+      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+      "angle": "Vos loyers suivis, sans tableur",
+      "theme_visuel": "chocolat",
+      "texte": "Mietverwaltung in der Schweiz: immer noch Excel für die Mietzinse?\n\nGestorent, die Schweizer Software für die Mietverwaltung, erstellt Ihre QR-Rechnungen, gleicht Ihre camt-Bankauszüge ab und bereitet Ihre Nebenkostenabrechnung nach Schweizer Mietrecht vor.\n\n30 Tage gratis testen, ohne Kreditkarte. Danach: gratis für eine Vermietung, CHF 25.– pro Monat bis 10 Vermietungen.\n\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #ImmobilienSchweiz #Nebenkostenabrechnung",
+      "medias": [
+        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-social-de.png"
+      ],
+      "url_publication": "https://facebook.com/1248935938308514/posts/122129491857455883",
+      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-8202883301805504739"
+    },
+    {
+      "date": "2026-12-06T20:40:00+01:00",
+      "reseau": "instagram",
+      "langue": "de",
+      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+      "angle": "Vos loyers suivis, sans tableur",
+      "theme_visuel": "chocolat",
+      "texte": "Mietverwaltung in der Schweiz: immer noch Excel für die Mietzinse?\n\nGestorent, die Schweizer Software für die Mietverwaltung, erstellt Ihre QR-Rechnungen, gleicht Ihre camt-Bankauszüge ab und bereitet Ihre Nebenkostenabrechnung nach Schweizer Mietrecht vor.\n\n30 Tage gratis testen, ohne Kreditkarte. Danach: gratis für eine Vermietung, CHF 25.– pro Monat bis 10 Vermietungen.\n\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #ImmobilienSchweiz #Nebenkostenabrechnung",
+      "medias": [
+        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-short-de.mp4"
+      ],
+      "url_publication": "https://www.instagram.com/reel/DgnoIf8t9iI/",
+      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=4478018388149357605"
+    },
+    {
+      "date": "2026-12-06T20:40:00+01:00",
+      "reseau": "tiktok",
+      "langue": "de",
+      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+      "angle": "Vos loyers suivis, sans tableur",
+      "theme_visuel": "chocolat",
+      "texte": "Mietverwaltung in der Schweiz: immer noch Excel für die Mietzinse?\n\nGestorent, die Schweizer Software für die Mietverwaltung, erstellt Ihre QR-Rechnungen, gleicht Ihre camt-Bankauszüge ab und bereitet Ihre Nebenkostenabrechnung nach Schweizer Mietrecht vor.\n\n30 Tage gratis testen, ohne Kreditkarte. Danach: gratis für eine Vermietung, CHF 25.– pro Monat bis 10 Vermietungen.\n\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #ImmobilienSchweiz #Nebenkostenabrechnung",
+      "medias": [
+        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-short-de.mp4"
+      ],
+      "url_publication": "https://www.tiktok.com/@gestorent/video/7716278503586549031",
+      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=4478018388149357605"
+    },
+    {
+      "date": "2026-12-06T20:40:00+01:00",
+      "reseau": "youtube",
+      "langue": "de",
+      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+      "angle": "Vos loyers suivis, sans tableur",
+      "theme_visuel": "chocolat",
+      "texte": "Mietverwaltung Software Schweiz | Gestorent\n\nVermieter in der Schweiz? Gestorent, die Schweizer Software für die Mietverwaltung, erstellt Ihre QR-Rechnungen, gleicht Ihre camt-Bankauszüge ab und bereitet Ihre Nebenkostenabrechnung nach Schweizer Mietrecht vor. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de #Mietverwaltung #Vermieter #ImmobilienSchweiz",
+      "medias": [
+        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-short-de.mp4"
+      ],
+      "url_publication": "https://www.youtube.com/shorts/WhlgoQ97UHw",
+      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-1481272772978324766"
+    },
+    {
+      "date": "2026-12-06T20:40:00+01:00",
+      "reseau": "gmb",
+      "langue": "de",
+      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+      "angle": "Vos loyers suivis, sans tableur",
+      "theme_visuel": null,
+      "texte": "Mietverwaltung in der Schweiz: Gestorent, die Schweizer Software für private Vermieter. QR-Rechnungen mit einem Klick, Zahlungsabgleich aus Ihren camt-Auszügen, Nebenkostenabrechnung nach Schweizer Mietrecht. 30 Tage gratis testen, ohne Kreditkarte; danach gratis für eine Vermietung, CHF 25.– pro Monat bis 10 Vermietungen. https://gestorent.ch/de",
+      "medias": [],
+      "url_publication": "https://local.google.com/place?id=8478736257818487843&use=posts&lpsid=CAIQACoeChxtc3BfaDo2V25ZSmNfWk1IcGZXUUZXYXpfRmd3",
+      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-1581245241385073059"
+    }
+  ]
 }
