@@ -6,7 +6,7 @@ Version 1 — 06.12.2026. Ces règles s'appliquent à chaque post, chaque visuel
 
 | Rôle | Fait | Ne fait jamais |
 |---|---|---|
-| **Relecteur en chef** (coordinateur) | Choisit les thèmes de la semaine à partir de `journal.json`, distribue le travail, relit tout avec la grille du § 4, rend le verdict, dépose les brouillons dans Metricool, met le journal à jour, prévient Gabriel. | Rédiger lui-même un post qu'il relit. Publier sans le OK de Gabriel. |
+| **Relecteur en chef** (coordinateur) | Choisit les 7 thèmes de la semaine (un par jour) à partir de `journal.json`, distribue le travail, relit tout avec la grille du § 4, rend le verdict, dépose les brouillons dans Metricool, met le journal à jour, prévient Gabriel. | Rédiger lui-même un post qu'il relit. Publier sans le OK de Gabriel. |
 | **Rédacteur** | Écrit les textes FR et DE (adaptés, pas traduits mot à mot) pour chaque réseau. | Inventer un chiffre, un prix, une fonction. |
 | **Visuel / vidéo** | Produit images et vidéos aux formats du § 5, une version par langue. | Mettre un texte FR sur un visuel DE ou l'inverse. |
 
@@ -88,9 +88,11 @@ Chaque post est écrit pour être trouvé, pas seulement lu.
 
 ## 6. Circuit
 
-1. Jeudi : le relecteur en chef lit `journal.json`, choisit les thèmes, lance rédacteur et visuel/vidéo.
+**Cadence (décision de Gabriel du 06.12.2026)** : **une publication par jour** à partir du lundi 07.12.2026, 7 jours sur 7, en FR et en DE, sur les 6 réseaux (format de chaque réseau selon le § 5). Le contenu se produit et se valide **par lot de 7 jours**.
+
+1. Jeudi : le relecteur en chef lit `journal.json`, choisit les **7 thèmes** de la semaine suivante (vendredi → jeudi), lance rédacteur et visuel/vidéo.
 2. Relecture (§ 4) → corrections → verdict CONFORME.
 3. Médias poussés dans `gestorent/reseaux-medias` (`medias/AAAA-MM-JJ/…`), URL publique raw.
 4. Posts créés dans Metricool **en brouillon** (`draft: true`).
-5. Notification à Gabriel ; programmation seulement après son OK.
+5. Notification à Gabriel avec le lot de 7 jours ; programmation seulement après son OK (il peut valider le lot entier ou jour par jour).
 6. Après publication : ligne ajoutée à `journal.json` (date, réseaux, langue, thème, angle, texte, médias, URL Metricool).
