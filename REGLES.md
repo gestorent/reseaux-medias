@@ -43,6 +43,8 @@ Le relecteur en chef n'est jamais l'auteur du contenu qu'il relit. Deux tours de
 8. **Format** du réseau respecté (§ 5) ; hashtags ≤ 5, dans la langue du post.
 9. **Non-répétition** : thème et angle absents du journal des 6 dernières semaines.
 10. **Orthographe** relue dans les deux langues.
+11. **Portée** : mot-clé dans l'accroche et le titre, description et hashtags selon le § 5 ter, texte alternatif présent.
+12. **« Sans carte »** n'apparaît qu'à côté de l'essai, jamais à côté d'un prix payant.
 
 Verdict écrit en tête du relevé : **CONFORME** ou **À CORRIGER** (avec la case qui échoue).
 
@@ -69,6 +71,20 @@ Vidéos : sous-titres incrustés dans la langue du post ; captures uniquement su
   - *Capture* : capture du compte de démonstration (jamais de vraies données) dans un cadre aux couleurs de la marque.
 - Le thème visuel utilisé est noté dans `journal.json` (`theme_visuel`) ; le relecteur en chef refuse un visuel qui répète le thème du post précédent sur le même réseau.
 - Contraste lisible (texte ≥ 4.5:1) ; polices de la marque.
+
+## 5 ter. Titres, descriptions et portée
+
+Chaque post est écrit pour être trouvé, pas seulement lu.
+
+- **Accroche dans les 2 premières lignes** (c'est tout ce qui s'affiche avant « voir plus ») : une question ou un problème concret du propriétaire, avec le mot-clé principal.
+- **Mot-clé principal du thème** dans le titre ET la première phrase, dans la langue du post (FR : « gestion locative », « décompte de charges », « QR-facture loyer », « hausse de loyer »… ; DE : « Mietverwaltung », « Nebenkostenabrechnung », « QR-Rechnung Miete », « Mietzinserhöhung »…). Toujours « Suisse » / « Schweiz » quand c'est naturel.
+- **YouTube** : titre ≤ 60 caractères, mot-clé en tête, puis « | Gestorent » ; description de 3 à 5 phrases avec mots-clés, lien gestorent.ch (ou /de), 3 à 5 hashtags à la fin ; tags = mots-clés FR ou DE du thème.
+- **TikTok / Reels** : légende avec mots-clés recherchables (TikTok est un moteur de recherche), texte incrusté dans la vidéo reprenant le mot-clé, 3 à 5 hashtags ciblés (pas de hashtags génériques type #fyp).
+- **LinkedIn** : accroche + 3 à 5 lignes aérées + question ou appel à l'action ; 3 hashtags.
+- **Facebook** : texte court, lien en fin, 2 à 3 hashtags.
+- **Fiche Google** : mots-clés + « Suisse » + lien ; c'est du référencement local.
+- **Texte alternatif** (mediaAltText) sur chaque image, dans la langue du post.
+- Le relecteur en chef refuse un post sans mot-clé dans l'accroche ou avec un titre YouTube trop long.
 
 ## 6. Circuit
 
