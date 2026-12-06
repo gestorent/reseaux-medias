@@ -76,6 +76,15 @@ Liens : `gestorent.ch` (FR), `gestorent.ch/de` (DE).
 
 Rythme de départ : LinkedIn 3/semaine, Facebook, Instagram et fiche Google 2/semaine, TikTok et Shorts 1 vidéo/semaine, toujours FR + DE.
 
-## 7. Premier état (06.12.2026)
+## 7. À faire en premier : publier le contenu prêt (06.12.2026)
 
-Premier contenu prêt dans `medias/2026-12-06/` : `gestorent-social-fr.png`, `gestorent-social-de.png` (thème chocolat), `gestorent-short-fr.mp4` (18 s), `gestorent-short-de.mp4` (22 s), avec voix Vivienne. Thème : « Vos loyers suivis, sans tableur » (vue d'ensemble QR-factures, camt, décomptes). Le prochain visuel doit être en thème **clair** et sur un autre thème de contenu.
+Premier contenu prêt dans `medias/2026-12-06/` : `gestorent-social-fr.png`, `gestorent-social-de.png` (thème chocolat), `gestorent-short-fr.mp4` (18 s), `gestorent-short-de.mp4` (22 s), avec voix Vivienne. Thème : « Vos loyers suivis, sans tableur » (vue d'ensemble QR-factures, camt, décomptes). **Gabriel a validé ce contenu le 06.12.2026 à 20:04** (textes, visuels, vidéos). Tout est décrit, mot pour mot, dans **`a-publier/2026-12-06-vue-ensemble.json`** : textes FR/DE, titres et descriptions YouTube, tags, textes alternatifs, texte de la fiche Google, réseau par réseau.
+
+Étapes :
+1. Vérifie dans Metricool (`getBrandSettings`) que les 6 réseaux sont reliés (dont LinkedIn).
+2. Demande à Gabriel l'horaire (proposé : FR 20:30, DE 20:40, ou les meilleures heures Metricool) ; c'est son seul geste.
+3. Crée les posts dans Metricool à cet horaire : un post FR et un post DE par réseau, avec les médias depuis l'adresse raw du dépôt.
+4. Vérifie dans Metricool que chaque post est bien programmé (`getScheduledPosts`) et donne-lui les liens.
+5. Après publication : ajoute les entrées dans `journal.json`, puis déplace le fichier dans `a-publier/fait/`.
+
+Le prochain visuel doit être en thème **clair** et sur un autre thème de contenu.

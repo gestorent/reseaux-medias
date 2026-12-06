@@ -1,0 +1,36 @@
+{
+  "statut": "contenu validé par Gabriel le 06.12.2026 20:04 — à programmer après accord sur l'horaire",
+  "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+  "angle": "Vos loyers suivis, sans tableur",
+  "theme_visuel": "chocolat",
+  "media_base": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/",
+  "fr": {
+    "image": "gestorent-social-fr.png",
+    "video": "gestorent-short-fr.mp4",
+    "texte": "Gestion locative en Suisse : encore un tableur pour vos loyers ?\n\nGestorent, le logiciel suisse de gestion locative, prépare vos QR-factures, rapproche vos relevés bancaires camt et établit vos décomptes de charges selon le droit suisse du bail.\n\nEssai gratuit de 30 jours, sans carte bancaire. Ensuite : gratuit pour une location, CHF 25.– par mois jusqu'à 10 locations.\n\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #immobiliersuisse #qrfacture",
+    "titre_youtube": "Logiciel de gestion locative en Suisse | Gestorent",
+    "description_youtube": "Propriétaire en Suisse ? Gestorent, le logiciel suisse de gestion locative, prépare vos QR-factures, rapproche vos relevés bancaires camt et établit vos décomptes de charges selon le droit suisse du bail. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch #gestionlocative #proprietaire #immobiliersuisse",
+    "tags_youtube": ["gestion locative", "logiciel gestion locative", "Suisse", "QR-facture", "décompte de charges", "propriétaire"],
+    "alt": "Visuel Gestorent : Vos loyers suivis. Sans tableur. QR-factures, relevés bancaires camt, décomptes de charges.",
+    "fiche_google": "Gestion locative en Suisse : Gestorent, le logiciel suisse de gestion locative pour propriétaires privés. QR-factures en un clic, rapprochement des paiements à partir de vos relevés camt, décomptes de charges selon le droit suisse du bail. Essai gratuit de 30 jours, sans carte bancaire ; ensuite gratuit pour une location, CHF 25.– par mois jusqu'à 10 locations. https://gestorent.ch"
+  },
+  "de": {
+    "image": "gestorent-social-de.png",
+    "video": "gestorent-short-de.mp4",
+    "texte": "Mietverwaltung in der Schweiz: immer noch Excel für die Mietzinse?\n\nGestorent, die Schweizer Software für die Mietverwaltung, erstellt Ihre QR-Rechnungen, gleicht Ihre camt-Bankauszüge ab und bereitet Ihre Nebenkostenabrechnung nach Schweizer Mietrecht vor.\n\n30 Tage gratis testen, ohne Kreditkarte. Danach: gratis für eine Vermietung, CHF 25.– pro Monat bis 10 Vermietungen.\n\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #ImmobilienSchweiz #Nebenkostenabrechnung",
+    "titre_youtube": "Mietverwaltung Software Schweiz | Gestorent",
+    "description_youtube": "Vermieter in der Schweiz? Gestorent, die Schweizer Software für die Mietverwaltung, erstellt Ihre QR-Rechnungen, gleicht Ihre camt-Bankauszüge ab und bereitet Ihre Nebenkostenabrechnung nach Schweizer Mietrecht vor. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de #Mietverwaltung #Vermieter #ImmobilienSchweiz",
+    "tags_youtube": ["Mietverwaltung", "Mietverwaltung Software", "Schweiz", "QR-Rechnung", "Nebenkostenabrechnung", "Vermieter"],
+    "alt": "Gestorent-Visual: Mietzinse im Griff. Ohne Excel. QR-Rechnungen, camt-Bankauszüge, Nebenkostenabrechnung.",
+    "fiche_google": "Mietverwaltung in der Schweiz: Gestorent, die Schweizer Software für private Vermieter. QR-Rechnungen mit einem Klick, Zahlungsabgleich aus Ihren camt-Auszügen, Nebenkostenabrechnung nach Schweizer Mietrecht. 30 Tage gratis testen, ohne Kreditkarte; danach gratis für eine Vermietung, CHF 25.– pro Monat bis 10 Vermietungen. https://gestorent.ch/de"
+  },
+  "reseaux": {
+    "linkedin": "image + texte",
+    "facebook": "image + texte (POST)",
+    "instagram": "vidéo (REEL) + texte",
+    "tiktok": "vidéo + texte (titre = accroche)",
+    "youtube": "vidéo (short), madeForKids false",
+    "gmb": "publication texte (fiche_google)"
+  },
+  "horaire_propose": "FR 20:30, DE 20:40 (Europe/Zurich) — à confirmer avec Gabriel, ou meilleures heures Metricool"
+}
