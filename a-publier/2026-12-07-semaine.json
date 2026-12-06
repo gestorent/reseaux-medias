@@ -412,7 +412,7 @@
       }
     }
   ],
-  "statut": "Visuels CONFORMES ; vidéos montées, relecture en cours — en attente du OK de Gabriel",
+  "statut": "CONFORME (relecteur en chef : visuels, textes et vidéos) — en attente du OK de Gabriel",
   "media_base": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/",
   "reseaux": {
     "linkedin": "image + texte (3 hashtags)",
