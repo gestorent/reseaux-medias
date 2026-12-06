@@ -240,24 +240,24 @@
     {
       "date": "2026-12-11",
       "theme": "état des lieux",
-      "angle": "État des lieux pièce par pièce, la sortie reprend l'entrée",
+      "angle": "État des lieux pièce par pièce, entrée et sortie",
       "theme_visuel": "clair",
       "fr": {
         "visuel": {
           "k": "État des lieux",
-          "h": "Pièce par pièce.<br>La sortie reprend l'entrée.",
+          "h": "Pièce par pièce.<br>Entrée et sortie.",
           "b": [
             "Une liste de contrôle par pièce",
-            "L'état de sortie part de celui d'entrée",
+            "Comparaison entrée-sortie selon le palier",
             "Un état des lieux de base dans tous les paliers"
           ]
         },
-        "texte": "État des lieux en Suisse : comparer l'entrée et la sortie sans ressortir le vieux classeur ?\n\nDans Gestorent, le logiciel suisse de gestion locative, l'état des lieux se fait pièce par pièce, et celui de sortie reprend celui d'entrée. Un état des lieux de base est inclus dans tous les paliers ; les photos et les signatures dépendent du palier.\n\nEssai gratuit de 30 jours, sans carte bancaire.\n👉 gestorent.ch\n\n#etatdeslieux #proprietaire #gestionlocative #immobiliersuisse",
-        "alt": "Visuel Gestorent sur fond clair : État des lieux pièce par pièce, la sortie reprend l'entrée. Liste de contrôle par pièce, état de base dans tous les paliers.",
-        "fiche_google": "État des lieux en Suisse : dans Gestorent, le logiciel suisse de gestion locative, l'état des lieux se fait pièce par pièce, et celui de sortie reprend celui d'entrée. Un état des lieux de base est inclus dans tous les paliers ; photos et signatures selon le palier. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch",
+        "texte": "État des lieux en Suisse : comparer l'entrée et la sortie sans ressortir le vieux classeur ?\n\nDans Gestorent, le logiciel suisse de gestion locative, l'état des lieux se fait pièce par pièce. La comparaison entrée-sortie, les photos et les signatures dépendent du palier ; un état des lieux de base est inclus dans tous les paliers.\n\nEssai gratuit de 30 jours, sans carte bancaire.\n👉 gestorent.ch\n\n#etatdeslieux #proprietaire #gestionlocative #immobiliersuisse",
+        "alt": "Visuel Gestorent sur fond clair : État des lieux pièce par pièce, entrée et sortie. Liste de contrôle par pièce, comparaison selon le palier, état de base dans tous les paliers.",
+        "fiche_google": "État des lieux en Suisse : dans Gestorent, le logiciel suisse de gestion locative, l'état des lieux se fait pièce par pièce. La comparaison entrée-sortie, les photos et les signatures dépendent du palier ; un état des lieux de base est inclus dans tous les paliers. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch",
         "image": "2026-12-11/gestorent-2026-12-11-fr.png",
         "video": "2026-12-11/gestorent-2026-12-11-fr.mp4",
-        "voix_off": "État des lieux : entrée et sortie, sans ressortir le vieux classeur. Dans Gestorent, l'état des lieux se fait pièce par pièce, et celui de sortie reprend celui d'entrée. Un état des lieux de base est inclus dans tous les paliers. Essai gratuit de trente jours, sur gestorent point c h.",
+        "voix_off": "État des lieux : entrée et sortie, sans ressortir le vieux classeur. Dans Gestorent, l'état des lieux se fait pièce par pièce. La comparaison entrée-sortie, les photos et les signatures dépendent du palier ; un état des lieux de base est inclus dans tous les paliers. Essai gratuit de trente jours, sur gestorent point c h.",
         "titre_youtube": "État des lieux pièce par pièce | Gestorent",
         "tags_youtube": [
           "état des lieux",
@@ -266,24 +266,24 @@
           "Suisse",
           "logiciel gestion locative"
         ],
-        "description_youtube": "État des lieux en Suisse : comparer l'entrée et la sortie sans ressortir le vieux classeur ? Dans Gestorent, le logiciel suisse de gestion locative, l'état des lieux se fait pièce par pièce, et celui de sortie reprend celui d'entrée. Un état des lieux de base est inclus dans tous les paliers ; les photos et les signatures dépendent du palier. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch #etatdeslieux #gestionlocative #immobiliersuisse"
+        "description_youtube": "État des lieux en Suisse : comparer l'entrée et la sortie sans ressortir le vieux classeur ? Dans Gestorent, le logiciel suisse de gestion locative, l'état des lieux se fait pièce par pièce. La comparaison entrée-sortie, les photos et les signatures dépendent du palier ; un état des lieux de base est inclus dans tous les paliers. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch #etatdeslieux #gestionlocative #immobiliersuisse"
       },
       "de": {
         "visuel": {
           "k": "Wohnungsabnahme",
-          "h": "Raum für Raum.<br>Der Auszug übernimmt den Einzug.",
+          "h": "Raum für Raum.<br>Einzug und Auszug.",
           "b": [
             "Eine Checkliste je Raum",
-            "Rückgabeprotokoll baut auf dem Antrittsprotokoll auf",
+            "Vergleich Einzug–Auszug je nach Stufe",
             "Einfaches Protokoll in allen Stufen enthalten"
           ]
         },
-        "texte": "Wohnungsabnahme in der Schweiz: Einzug und Auszug vergleichen, ohne den alten Ordner hervorzuholen?\n\nIn Gestorent, der Schweizer Software für die Mietverwaltung, wird das Protokoll Raum für Raum erstellt, und das Rückgabeprotokoll übernimmt das Antrittsprotokoll. Ein einfaches Protokoll ist in allen Stufen enthalten; Fotos und Unterschriften hängen von der Stufe ab.\n\n30 Tage gratis testen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Wohnungsabnahme #Vermieter #Mietverwaltung #ImmobilienSchweiz",
-        "alt": "Gestorent-Visual auf hellem Hintergrund: Wohnungsabnahme Raum für Raum, der Auszug übernimmt den Einzug. Checkliste je Raum, einfaches Protokoll in allen Stufen.",
-        "fiche_google": "Wohnungsabnahme in der Schweiz: In Gestorent, der Schweizer Software für die Mietverwaltung, wird das Protokoll Raum für Raum erstellt, und das Rückgabeprotokoll übernimmt das Antrittsprotokoll. Ein einfaches Protokoll ist in allen Stufen enthalten; Fotos und Unterschriften je nach Stufe. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de",
+        "texte": "Wohnungsabnahme in der Schweiz: Einzug und Auszug vergleichen, ohne den alten Ordner hervorzuholen?\n\nIn Gestorent, der Schweizer Software für die Mietverwaltung, wird das Protokoll Raum für Raum erstellt. Der Vergleich von Einzug und Auszug, die Fotos und die Unterschriften hängen von der Stufe ab; ein einfaches Protokoll ist in allen Stufen enthalten.\n\n30 Tage gratis testen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Wohnungsabnahme #Vermieter #Mietverwaltung #ImmobilienSchweiz",
+        "alt": "Gestorent-Visual auf hellem Hintergrund: Wohnungsabnahme Raum für Raum, Einzug und Auszug. Checkliste je Raum, Vergleich je nach Stufe, einfaches Protokoll in allen Stufen.",
+        "fiche_google": "Wohnungsabnahme in der Schweiz: In Gestorent, der Schweizer Software für die Mietverwaltung, wird das Protokoll Raum für Raum erstellt. Der Vergleich von Einzug und Auszug, die Fotos und die Unterschriften hängen von der Stufe ab; ein einfaches Protokoll ist in allen Stufen enthalten. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de",
         "image": "2026-12-11/gestorent-2026-12-11-de.png",
         "video": "2026-12-11/gestorent-2026-12-11-de.mp4",
-        "voix_off": "Wohnungsabnahme: Einzug und Auszug vergleichen, ohne den alten Ordner. In Gestorent wird das Protokoll Raum für Raum erstellt, und das Rückgabeprotokoll übernimmt das Antrittsprotokoll. Ein einfaches Protokoll ist in allen Stufen enthalten. Dreissig Tage gratis testen, auf gestorent punkt c h.",
+        "voix_off": "Wohnungsabnahme: Einzug und Auszug, ohne den alten Ordner. In Gestorent wird das Protokoll Raum für Raum erstellt. Der Vergleich von Einzug und Auszug, die Fotos und die Unterschriften hängen von der Stufe ab; ein einfaches Protokoll ist in allen Stufen enthalten. Dreissig Tage gratis testen, auf gestorent punkt c h.",
         "titre_youtube": "Wohnungsabnahme Raum für Raum | Gestorent",
         "tags_youtube": [
           "Wohnungsabnahme",
@@ -292,7 +292,7 @@
           "Schweiz",
           "Mietverwaltung Software"
         ],
-        "description_youtube": "Wohnungsabnahme in der Schweiz: Einzug und Auszug vergleichen, ohne den alten Ordner hervorzuholen? In Gestorent, der Schweizer Software für die Mietverwaltung, wird das Protokoll Raum für Raum erstellt, und das Rückgabeprotokoll übernimmt das Antrittsprotokoll. Ein einfaches Protokoll ist in allen Stufen enthalten; Fotos und Unterschriften hängen von der Stufe ab. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de #Wohnungsabnahme #Mietverwaltung #ImmobilienSchweiz"
+        "description_youtube": "Wohnungsabnahme in der Schweiz: Einzug und Auszug vergleichen, ohne den alten Ordner hervorzuholen? In Gestorent, der Schweizer Software für die Mietverwaltung, wird das Protokoll Raum für Raum erstellt. Der Vergleich von Einzug und Auszug, die Fotos und die Unterschriften hängen von der Stufe ab; ein einfaches Protokoll ist in allen Stufen enthalten. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de #Wohnungsabnahme #Mietverwaltung #ImmobilienSchweiz"
       }
     },
     {
