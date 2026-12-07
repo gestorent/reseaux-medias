@@ -1,0 +1,59 @@
+{
+ "scenes": [
+  {
+   "type": "choc",
+   "d": 1.8,
+   "fond": "choco",
+   "lignes": {
+    "fr": [
+     "VOS DONNÉES",
+     "RESTENT",
+     "EN *SUISSE.*"
+    ],
+    "de": [
+     "IHRE DATEN",
+     "BLEIBEN",
+     "IN DER *SCHWEIZ.*"
+    ]
+   }
+  },
+  {
+   "type": "choc",
+   "d": 2.2,
+   "fond": "creme",
+   "taille": 112,
+   "pas": 0.35,
+   "lignes": {
+    "fr": [
+     "Hébergé à *Zurich.*",
+     "IA suisse à *Genève.*",
+     "Fichiers dans *votre* drive."
+    ],
+    "de": [
+     "Gehostet in *Zürich.*",
+     "Schweizer KI in *Genf.*",
+     "Dateien in *Ihrem* Drive."
+    ]
+   }
+  },
+  {
+   "type": "capture",
+   "d": 2.4,
+   "fond": "terra",
+   "image": "documents-carte-{L}.png",
+   "titre": {
+    "fr": "Vos fichiers|*restent chez vous.*",
+    "de": "Ihre Dateien|*bleiben bei Ihnen.*"
+   }
+  },
+  {
+   "type": "fin",
+   "d": 2.4,
+   "fond": "choco",
+   "offre": {
+    "fr": "Gratuit pour 1 location|sans limite de durée",
+    "de": "Gratis für 1 Vermietung|ohne zeitliche Begrenzung"
+   }
+  }
+ ]
+}

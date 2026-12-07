@@ -1,0 +1,58 @@
+{
+ "scenes": [
+  {
+   "type": "choc",
+   "d": 2.0,
+   "fond": "choco",
+   "lignes": {
+    "fr": [
+     "VOS LOYERS",
+     "DANS *EXCEL* ?"
+    ],
+    "de": [
+     "IHRE MIETEN",
+     "IN *EXCEL*?"
+    ]
+   },
+   "barre": {
+    "ligne": 1,
+    "t": 0.75,
+    "par": {
+     "fr": "*STOP.*",
+     "de": "*SCHLUSS.*"
+    }
+   }
+  },
+  {
+   "type": "capture",
+   "d": 2.8,
+   "fond": "creme",
+   "image": "dashboard-{L}.png",
+   "zone": [
+    1430,
+    590,
+    2390,
+    1260
+   ],
+   "surligne": [
+    1610,
+    1030,
+    2350,
+    1255
+   ],
+   "titre": {
+    "fr": "Tout votre parc.|*Un seul écran.*",
+    "de": "Ihr ganzes Portfolio.|*Ein Bildschirm.*"
+   }
+  },
+  {
+   "type": "fin",
+   "d": 2.6,
+   "fond": "terra",
+   "offre": {
+    "fr": "Essai gratuit 30 jours|toutes les fonctions|sans carte bancaire",
+    "de": "30 Tage gratis testen|alle Funktionen|ohne Kreditkarte"
+   }
+  }
+ ]
+}

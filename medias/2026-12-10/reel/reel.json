@@ -1,0 +1,51 @@
+{
+ "scenes": [
+  {
+   "type": "choc",
+   "d": 1.6,
+   "fond": "rouge",
+   "lignes": {
+    "fr": [
+     "LOYER",
+     "EN *RETARD* ?"
+    ],
+    "de": [
+     "MIETE",
+     "*ÜBERFÄLLIG*?"
+    ]
+   },
+   "taille": 210
+  },
+  {
+   "type": "capture",
+   "d": 2.8,
+   "fond": "creme",
+   "image": "loyers-retard-{L}.png",
+   "zone": [
+    1300,
+    170,
+    2390,
+    1260
+   ],
+   "surligne": [
+    1950,
+    720,
+    2240,
+    1255
+   ],
+   "titre": {
+    "fr": "Vous le voyez *tout de suite.*|Le rappel est prêt.",
+    "de": "Sie sehen es *sofort.*|Die Mahnung ist bereit."
+   }
+  },
+  {
+   "type": "fin",
+   "d": 2.6,
+   "fond": "choco",
+   "offre": {
+    "fr": "Pro : CHF 25.– / mois|jusqu'à 10 locations|rappels compris",
+    "de": "Pro: CHF 25.– / Monat|bis 10 Vermietungen|Mahnungen inklusive"
+   }
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "scenes": [
+  {
+   "type": "choc",
+   "d": 2.0,
+   "fond": "terra",
+   "lignes": {
+    "fr": [
+     "RELEVÉ BANCAIRE",
+     "LIGNE PAR LIGNE ?"
+    ],
+    "de": [
+     "KONTOAUSZUG",
+     "ZEILE FÜR ZEILE?"
+    ]
+   },
+   "barre": {
+    "ligne": 1,
+    "t": 0.75,
+    "par": {
+     "fr": "*FINI.*",
+     "de": "*VORBEI.*"
+    }
+   }
+  },
+  {
+   "type": "capture",
+   "d": 2.8,
+   "fond": "creme",
+   "image": "rapprochement-file-{L}.png",
+   "zone": [
+    1030,
+    170,
+    2390,
+    980
+   ],
+   "surligne": [
+    1885,
+    190,
+    2355,
+    275
+   ],
+   "titre": {
+    "fr": "Votre relevé camt.|*Rapproché tout seul.*",
+    "de": "Ihr camt-Auszug.|*Automatisch abgeglichen.*"
+   },
+   "tampon": {
+    "fr": "✓ À JOUR",
+    "de": "✓ ERLEDIGT"
+   },
+   "tampon_t": 1.3
+  },
+  {
+   "type": "fin",
+   "d": 2.6,
+   "fond": "choco",
+   "offre": {
+    "fr": "Business : CHF 59.– / mois|30 locations comprises|puis CHF 0.50 par location",
+    "de": "Business: CHF 59.– / Monat|30 Vermietungen inbegriffen|danach CHF 0.50 je Vermietung"
+   }
+  }
+ ]
+}
