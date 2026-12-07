@@ -3,7 +3,7 @@
  "theme": "Du papier au temps libre : retard de loyer détecté",
  "personnage": "Femme suisse ~42 ans, cheveux châtain clair mi-longs, pull beige en maille torsadée",
  "portrait_prompt": "Photorealistic vertical portrait photo, natural window light, of a fictional Swiss woman about 42 years old, warm friendly face, shoulder-length light brown hair, subtle natural makeup, wearing a beige knit sweater over a white t-shirt, standing in a bright modern Swiss apartment kitchen, looking at the camera with a gentle smile. Shot on 50mm, shallow depth of field, realistic skin texture, no text.",
- "references": ["personnage-claire.png"],
+ "references": ["exemple-portrait.png"],
  "plans": [
   {"id": "p1-papiers", "duree": 6,
    "prompt": "Realistic cinematic shot, natural light. The woman from the reference image sits at a wooden kitchen table in a bright Swiss apartment, overwhelmed by piles of paper letters, envelopes, invoices and binders. She rubs her forehead and sighs. Handheld, shallow depth of field. Ambient room sound only, no speech, no music. Keep the exact same woman as in the reference image. No on-screen text, no subtitles, no logos.",

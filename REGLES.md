@@ -103,6 +103,8 @@ Chaque post est écrit pour être trouvé, pas seulement lu.
 - **Scène d'ambiance, jamais un témoignage** : le personnage ne dit jamais « j'utilise Gestorent », ne porte pas de nom présenté comme celui d'une cliente, ne parle pas à l'écran. La voix off est Vivienne (phonème « Gestorent » garanti).
 - **Mention IA obligatoire** : « Scène fictive · IA » / « Fiktive Szene · KI » à l'écran pendant les plans, et « Scène fictive générée par IA » sur l'image de fin ; activer aussi l'étiquette « contenu généré par IA » de TikTok, Instagram et YouTube quand Metricool le permet.
 - **Jamais d'interface inventée** : tout écran de l'app est une vraie capture du compte démo, dans la langue de la vidéo, incrustée au montage ; les textes de notification reprennent mot pour mot `messages/fr.json` / `messages/de.json`.
-- Personnage récurrent `outils/histoires/personnage-claire.png` (femme ~42 ans) ; enfants filmés de dos ou de loin ; aucune personne réelle reconnaissable.
+- **Chaque jour une histoire et des personnages différents** (décision de Gabriel du 07.12.2026) : femmes, hommes, couples, personnes âgées, jeunes propriétaires ; un portrait de référence par histoire (`omni.py portrait`), jamais deux jours de suite le même profil ni le même thème. Le but est de donner envie d'utiliser l'app. Enfants filmés de dos ou de loin ; aucune personne réelle reconnaissable.
+- **Sept histoires par semaine**, produites avec le lot du dimanche et validées par Gabriel en même temps ; publiées un soir chacune, FR puis DE, sur tous les réseaux (Reel Instagram et Facebook, TikTok, Short YouTube, LinkedIn, texte sur la fiche Google), titre et description selon le § 5 ter.
+- Captures : écran rempli seulement ; un écran vide ou un bandeau « Lecture seule » se recadre ou se remplace.
 - Une reprise au plus par plan ; secondes générées notées au journal (`secondes_ia`).
 

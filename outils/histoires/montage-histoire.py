@@ -73,8 +73,11 @@ n = len(segs); ins += ["-loop","1","-t",f"{dfin:.2f}","-i",f"{TMP}/fin.png"]
 f.append(f"[{n}:v]scale=1080:1920,fps=25,format=yuv420p,fade=t=in:st=0:d=0.4[v{n}];anullsrc=r=48000:cl=stereo,atrim=0:{dfin:.2f}[a{n}]")
 f.append("".join(f"[v{i}][a{i}]" for i in range(n+1)) + f"concat=n={n+1}:v=1:a=1[vb][ab]")
 k = n + 1; cur = "vb"
-ins += ["-loop","1","-framerate","25","-i",os.path.join(ICI,"logo.png")]
-f.append(f"[{k}:v]scale=420:-1,format=rgba[lg];[{cur}][lg]overlay=x=(W-w)/2:y=110:enable='lt(t,3)'[o{k}]"); cur = f"o{k}"; k += 1
+lg = Image.open(os.path.join(ICI,"logo.png")).convert("RGBA"); lg = lg.resize((420, int(420*lg.size[1]/lg.size[0])))
+pas = Image.new("RGBA", (lg.size[0]+64, lg.size[1]+36), (255,255,255,0)); ImageDraw.Draw(pas).rounded_rectangle((0,0,pas.size[0]-1,pas.size[1]-1), radius=(lg.size[1]+36)//2, fill=(255,255,255,235))
+pas.paste(lg, (32,18), lg); pas.save(f"{TMP}/logo-pastille.png")
+ins += ["-loop","1","-framerate","25","-i",f"{TMP}/logo-pastille.png"]
+f.append(f"[{k}:v]format=rgba[lg];[{cur}][lg]overlay=x=(W-w)/2:y=100:enable='lt(t,3)'[o{k}]"); cur = f"o{k}"; k += 1
 for s in segs:
     inc = s["p"].get("incrustation")
     if not inc: continue
