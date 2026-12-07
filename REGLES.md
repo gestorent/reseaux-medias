@@ -97,3 +97,12 @@ Chaque post est écrit pour être trouvé, pas seulement lu.
 5. Notification à Gabriel avec le lot de 7 jours ; programmation seulement après son OK (il peut valider le lot entier ou jour par jour).
 6. Après publication : ligne ajoutée à `journal.json` (date, réseaux, langue, thème, angle, texte, médias, URL Metricool).
 7. Accord permanent de Gabriel (06.12.2026) : la voix Azure Vivienne peut être générée par un agent pour toutes les vidéos des réseaux sociaux, sans redemander à chaque lot.
+
+## 7. Histoires vidéo générées par IA (décision de Gabriel du 07.12.2026)
+
+- **Scène d'ambiance, jamais un témoignage** : le personnage ne dit jamais « j'utilise Gestorent », ne porte pas de nom présenté comme celui d'une cliente, ne parle pas à l'écran. La voix off est Vivienne (phonème « Gestorent » garanti).
+- **Mention IA obligatoire** : « Scène fictive · IA » / « Fiktive Szene · KI » à l'écran pendant les plans, et « Scène fictive générée par IA » sur l'image de fin ; activer aussi l'étiquette « contenu généré par IA » de TikTok, Instagram et YouTube quand Metricool le permet.
+- **Jamais d'interface inventée** : tout écran de l'app est une vraie capture du compte démo, dans la langue de la vidéo, incrustée au montage ; les textes de notification reprennent mot pour mot `messages/fr.json` / `messages/de.json`.
+- Personnage récurrent `outils/histoires/personnage-claire.png` (femme ~42 ans) ; enfants filmés de dos ou de loin ; aucune personne réelle reconnaissable.
+- Une reprise au plus par plan ; secondes générées notées au journal (`secondes_ia`).
+

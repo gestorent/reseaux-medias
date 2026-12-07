@@ -51,6 +51,7 @@ Tu orchestres des sous-agents (**modèle sonnet, jamais Opus**, décision perman
   `node --env-file=.env scripts/videos-voix.mts <texte.txt> <sortie.mp3> [--langue de]`
   Textes et MP3 dans `gestorent-nuit/reseaux/AAAA-MM-JJ/`. Aucun secret en ligne de commande, jamais.
 - **Captures d'écran** : uniquement le compte de démonstration, jamais de vraies données.
+- **Histoires vidéo réalistes** (décision de Gabriel du 07.12.2026) : une mini-histoire IA par jour en plus de la vidéo diapos, FR + DE, générée par `gemini-omni-1.2-flash` (API Gemini, clé `GEMINI_API_KEY` dans le `.env` du Mac, crédits prépayés). Mode d'emploi complet, coûts et garde-fous : `outils/histoires/LISEZMOI.md`.
 
 ## 5. Formats
 
@@ -68,7 +69,7 @@ Liens : `gestorent.ch` (FR), `gestorent.ch/de` (DE).
 ## 6. Le circuit hebdomadaire
 
 1. Chaque **dimanche** (tâche planifiée) : lire `journal.json`, choisir **7 thèmes neufs** (un par jour, lundi → dimanche de la semaine suivante) (guides, fonctions, saison : décomptes de charges en début d'année, hausses de loyer, fin de bail…).
-2. Rédacteur + visuel/vidéo produisent FR et DE ; voix générées ; vidéos montées.
+2. Rédacteur + visuel/vidéo produisent FR et DE ; voix générées ; vidéos montées. Pour chaque jour, une **histoire réaliste** en plus (`outils/histoires/`), publiée le soir en Reel Instagram/Facebook, TikTok et Short YouTube.
 3. Relecteur en chef : grille complète, verdict écrit.
 4. Médias poussés dans `reseaux-medias`, posts créés **en brouillon** dans Metricool aux meilleures heures (`getBestTimeToPostByNetwork`).
 5. Notification à Gabriel avec un récapitulatif court du lot de 7 jours (aperçus, textes, horaires) ; il valide le lot en une fois, le dimanche.
