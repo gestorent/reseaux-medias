@@ -27,13 +27,19 @@ def notif(titre, ligne, sortie):
     ic = arrondi(Image.open(os.path.join(ICI,"icone.png")).convert("RGBA").resize((96,96)), 22); im.paste(ic, (32,34), ic)
     d.text((150,34), "GESTORENT · E-MAIL", font=font("SemiBold",28), fill=(110,100,92))
     d.text((W-200,34), {"fr":"maintenant","de":"jetzt"}[L], font=font("Regular",28), fill=(130,120,112))
-    d.text((150,78), titre, font=font("Bold",40), fill=CHOCO); d.text((150,134), ligne, font=font("Regular",32), fill=(60,52,46))
+    d.text((150,78), titre, font=font("Bold",40), fill=CHOCO)
+    fl = font("Regular",30); mots = ligne.split(); l1 = ""
+    while mots and d.textlength((l1 + " " + mots[0]).strip(), font=fl) <= W - 190: l1 = (l1 + " " + mots.pop(0)).strip()
+    d.text((150,132), l1, font=fl, fill=(60,52,46)); d.text((150,170), " ".join(mots), font=fl, fill=(60,52,46))
     ombre(arrondi(im,44), 44).save(sortie)
 def fin(sortie):
     W, H = 1080, 1920; im = Image.new("RGB", (W,H), CREME); d = ImageDraw.Draw(im)
     lg = Image.open(os.path.join(ICI,"logo.png")).convert("RGBA"); lg = lg.resize((640, int(640*lg.size[1]/lg.size[0]))); im.paste(lg, ((W-640)//2,700), lg)
-    for txt, f, y, c in [(h["fin"][L]["titre"], font("Bold",64), 880, CHOCO), (h["fin"][L]["lien"], font("Bold",56), 980, TERRA),
-                         ({"fr":"Scène fictive générée par IA","de":"Fiktive, KI-generierte Szene"}[L], font("Regular",34), 1760, (120,100,85))]:
+    det = [x for x in h["fin"][L].get("detail","").split("|") if x]
+    lignes = [(h["fin"][L]["titre"], font("Bold",64), 880, CHOCO)] + [(x, font("Regular",42), 975 + 56*i, CHOCO) for i, x in enumerate(det)]
+    lignes += [(h["fin"][L]["lien"], font("Bold",56), 980 + (56*len(det) + 30 if det else 0), TERRA),
+               ({"fr":"Scène fictive générée par IA","de":"Fiktive, KI-generierte Szene"}[L], font("Regular",34), 1760, (120,100,85))]
+    for txt, f, y, c in lignes:
         d.text(((W-d.textlength(txt, font=f))/2, y), txt, font=f, fill=c)
     im.save(sortie)
 
@@ -83,7 +89,7 @@ for s in segs:
     if not inc: continue
     a, b = s["t"] + 0.3, s["t"] + s["d"] - 0.2; img = f"{TMP}/inc-{s['p']['id']}.png"
     if inc["type"] == "capture": carte_capture(inc["capture"].replace("{langue}", L), img); y = "330"
-    else: notif(inc["titre"][L], inc["ligne"][L], img); y = f"if(lt(t,{a+0.3:.2f}),180-({a+0.3:.2f}-t)*800,180)"
+    else: a = max(a, 3.1); notif(inc["titre"][L], inc["ligne"][L], img); y = f"if(lt(t,{a+0.3:.2f}),180-({a+0.3:.2f}-t)*800,180)"
     ins += ["-loop","1","-framerate","25","-i",img]
     f.append(f"[{k}:v]format=rgba[i{k}];[{cur}][i{k}]overlay=x=(W-w)/2:y='{y}':enable='between(t,{a:.2f},{b:.2f})'[o{k}]"); cur = f"o{k}"; k += 1
 f.append(f"[{cur}]ass={TMP}/s.ass[v]")
