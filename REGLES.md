@@ -108,3 +108,13 @@ Chaque post est écrit pour être trouvé, pas seulement lu.
 - Captures : écran rempli seulement ; un écran vide ou un bandeau « Lecture seule » se recadre ou se remplace.
 - Une reprise au plus par plan ; secondes générées notées au journal (`secondes_ia`).
 
+
+## 8. Reels « choc » quotidiens (décision de Gabriel du 07.12.2026)
+
+- **En plus** du post du jour et de l'histoire du soir : un Reel court (7 à 10 s), percutant dès la première image, qui donne envie de cliquer. Chaque jour, FR et DE, sur Reel Instagram et Facebook, TikTok, Short YouTube et LinkedIn.
+- Typographie géante et animée, coupes rapides au rythme, vraie capture du compte démo (même règle qu'au § 7), logo et `gestorent.ch` sur l'image finale. Thèmes et angles différents chaque jour, sans répéter l'histoire du même soir.
+- Montage par `outils/reels/reel.py` (aucun coût d'IA). Si un plan généré par IA y entre, la mention IA du § 7 s'applique.
+
+## 9. Lot du dimanche : tout le contenu de la semaine (décision de Gabriel du 07.12.2026)
+
+Chaque **dimanche**, tout le contenu de la semaine suivante (lundi → dimanche) est **produit en entier** puis soumis à Gabriel pour une validation groupée : les 7 posts du jour (visuel + vidéo, § 6), les **7 histoires vidéo** (§ 7) et les **7 Reels choc** (§ 8), en FR et en DE. Rien n'est programmé dans Metricool avant son OK.
