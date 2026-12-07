@@ -1,334 +1,510 @@
 {
-  "version": 1,
-  "regle": "Une entrée par post publié. Thème et angle non répétés pendant 6 semaines (REGLES.md § 3).",
-  "publications": [
-    {
-      "date": "2026-12-06T20:30:00+01:00",
-      "reseau": "linkedin",
-      "langue": "fr",
-      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
-      "angle": "Vos loyers suivis, sans tableur",
-      "theme_visuel": "chocolat",
-      "texte": "Gestion locative en Suisse : encore un tableur pour vos loyers ?\n\nGestorent, le logiciel suisse de gestion locative, prépare vos QR-factures, rapproche vos relevés bancaires camt et établit vos décomptes de charges selon le droit suisse du bail.\n\nEssai gratuit de 30 jours, sans carte bancaire. Ensuite : gratuit pour une location, CHF 25.– par mois jusqu'à 10 locations.\n\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #immobiliersuisse #qrfacture",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-social-fr.png"
-      ],
-      "url_publication": "https://linkedin.com/feed/update/urn:li:share:7535425770203303936",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=7379592231506495170"
-    },
-    {
-      "date": "2026-12-06T20:30:00+01:00",
-      "reseau": "facebook",
-      "langue": "fr",
-      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
-      "angle": "Vos loyers suivis, sans tableur",
-      "theme_visuel": "chocolat",
-      "texte": "Gestion locative en Suisse : encore un tableur pour vos loyers ?\n\nGestorent, le logiciel suisse de gestion locative, prépare vos QR-factures, rapproche vos relevés bancaires camt et établit vos décomptes de charges selon le droit suisse du bail.\n\nEssai gratuit de 30 jours, sans carte bancaire. Ensuite : gratuit pour une location, CHF 25.– par mois jusqu'à 10 locations.\n\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #immobiliersuisse #qrfacture",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-social-fr.png"
-      ],
-      "url_publication": "https://facebook.com/1248935938308514/posts/122129490639455883",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=7379592231506495170"
-    },
-    {
-      "date": "2026-12-06T20:30:00+01:00",
-      "reseau": "instagram",
-      "langue": "fr",
-      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
-      "angle": "Vos loyers suivis, sans tableur",
-      "theme_visuel": "chocolat",
-      "texte": "Gestion locative en Suisse : encore un tableur pour vos loyers ?\n\nGestorent, le logiciel suisse de gestion locative, prépare vos QR-factures, rapproche vos relevés bancaires camt et établit vos décomptes de charges selon le droit suisse du bail.\n\nEssai gratuit de 30 jours, sans carte bancaire. Ensuite : gratuit pour une location, CHF 25.– par mois jusqu'à 10 locations.\n\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #immobiliersuisse #qrfacture",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-short-fr.mp4"
-      ],
-      "url_publication": "https://www.instagram.com/reel/DgnnGk9uzwZ/",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=1654069655229712323"
-    },
-    {
-      "date": "2026-12-06T20:30:00+01:00",
-      "reseau": "tiktok",
-      "langue": "fr",
-      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
-      "angle": "Vos loyers suivis, sans tableur",
-      "theme_visuel": "chocolat",
-      "texte": "Gestion locative en Suisse : encore un tableur pour vos loyers ?\n\nGestorent, le logiciel suisse de gestion locative, prépare vos QR-factures, rapproche vos relevés bancaires camt et établit vos décomptes de charges selon le droit suisse du bail.\n\nEssai gratuit de 30 jours, sans carte bancaire. Ensuite : gratuit pour une location, CHF 25.– par mois jusqu'à 10 locations.\n\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #immobiliersuisse #qrfacture",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-short-fr.mp4"
-      ],
-      "url_publication": "https://www.tiktok.com/@gestorent/video/7716276123750911265",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=1654069655229712323"
-    },
-    {
-      "date": "2026-12-06T20:30:00+01:00",
-      "reseau": "youtube",
-      "langue": "fr",
-      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
-      "angle": "Vos loyers suivis, sans tableur",
-      "theme_visuel": "chocolat",
-      "texte": "Logiciel de gestion locative en Suisse | Gestorent\n\nPropriétaire en Suisse ? Gestorent, le logiciel suisse de gestion locative, prépare vos QR-factures, rapproche vos relevés bancaires camt et établit vos décomptes de charges selon le droit suisse du bail. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch #gestionlocative #proprietaire #immobiliersuisse",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-short-fr.mp4"
-      ],
-      "url_publication": "https://www.youtube.com/shorts/NlRIYqyFs2w",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-3478151505217109769"
-    },
-    {
-      "date": "2026-12-06T20:30:00+01:00",
-      "reseau": "gmb",
-      "langue": "fr",
-      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
-      "angle": "Vos loyers suivis, sans tableur",
-      "theme_visuel": null,
-      "texte": "Gestion locative en Suisse : Gestorent, le logiciel suisse de gestion locative pour propriétaires privés. QR-factures en un clic, rapprochement des paiements à partir de vos relevés camt, décomptes de charges selon le droit suisse du bail. Essai gratuit de 30 jours, sans carte bancaire ; ensuite gratuit pour une location, CHF 25.– par mois jusqu'à 10 locations. https://gestorent.ch",
-      "medias": [],
-      "url_publication": "https://local.google.com/place?id=8478736257818487843&use=posts&lpsid=CAIQACoeChxtc3BfaDpvSFRKcEhSRVRGVnFrWDVQdTNpamtB",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-7413273733787596384"
-    },
-    {
-      "date": "2026-12-06T20:40:00+01:00",
-      "reseau": "linkedin",
-      "langue": "de",
-      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
-      "angle": "Vos loyers suivis, sans tableur",
-      "theme_visuel": "chocolat",
-      "texte": "Mietverwaltung in der Schweiz: immer noch Excel für die Mietzinse?\n\nGestorent, die Schweizer Software für die Mietverwaltung, erstellt Ihre QR-Rechnungen, gleicht Ihre camt-Bankauszüge ab und bereitet Ihre Nebenkostenabrechnung nach Schweizer Mietrecht vor.\n\n30 Tage gratis testen, ohne Kreditkarte. Danach: gratis für eine Vermietung, CHF 25.– pro Monat bis 10 Vermietungen.\n\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #ImmobilienSchweiz #Nebenkostenabrechnung",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-social-de.png"
-      ],
-      "url_publication": "https://linkedin.com/feed/update/urn:li:share:7535427999672766464",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-8202883301805504739"
-    },
-    {
-      "date": "2026-12-06T20:40:00+01:00",
-      "reseau": "facebook",
-      "langue": "de",
-      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
-      "angle": "Vos loyers suivis, sans tableur",
-      "theme_visuel": "chocolat",
-      "texte": "Mietverwaltung in der Schweiz: immer noch Excel für die Mietzinse?\n\nGestorent, die Schweizer Software für die Mietverwaltung, erstellt Ihre QR-Rechnungen, gleicht Ihre camt-Bankauszüge ab und bereitet Ihre Nebenkostenabrechnung nach Schweizer Mietrecht vor.\n\n30 Tage gratis testen, ohne Kreditkarte. Danach: gratis für eine Vermietung, CHF 25.– pro Monat bis 10 Vermietungen.\n\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #ImmobilienSchweiz #Nebenkostenabrechnung",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-social-de.png"
-      ],
-      "url_publication": "https://facebook.com/1248935938308514/posts/122129491857455883",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-8202883301805504739"
-    },
-    {
-      "date": "2026-12-06T20:40:00+01:00",
-      "reseau": "instagram",
-      "langue": "de",
-      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
-      "angle": "Vos loyers suivis, sans tableur",
-      "theme_visuel": "chocolat",
-      "texte": "Mietverwaltung in der Schweiz: immer noch Excel für die Mietzinse?\n\nGestorent, die Schweizer Software für die Mietverwaltung, erstellt Ihre QR-Rechnungen, gleicht Ihre camt-Bankauszüge ab und bereitet Ihre Nebenkostenabrechnung nach Schweizer Mietrecht vor.\n\n30 Tage gratis testen, ohne Kreditkarte. Danach: gratis für eine Vermietung, CHF 25.– pro Monat bis 10 Vermietungen.\n\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #ImmobilienSchweiz #Nebenkostenabrechnung",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-short-de.mp4"
-      ],
-      "url_publication": "https://www.instagram.com/reel/DgnoIf8t9iI/",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=4478018388149357605"
-    },
-    {
-      "date": "2026-12-06T20:40:00+01:00",
-      "reseau": "tiktok",
-      "langue": "de",
-      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
-      "angle": "Vos loyers suivis, sans tableur",
-      "theme_visuel": "chocolat",
-      "texte": "Mietverwaltung in der Schweiz: immer noch Excel für die Mietzinse?\n\nGestorent, die Schweizer Software für die Mietverwaltung, erstellt Ihre QR-Rechnungen, gleicht Ihre camt-Bankauszüge ab und bereitet Ihre Nebenkostenabrechnung nach Schweizer Mietrecht vor.\n\n30 Tage gratis testen, ohne Kreditkarte. Danach: gratis für eine Vermietung, CHF 25.– pro Monat bis 10 Vermietungen.\n\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #ImmobilienSchweiz #Nebenkostenabrechnung",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-short-de.mp4"
-      ],
-      "url_publication": "https://www.tiktok.com/@gestorent/video/7716278503586549031",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=4478018388149357605"
-    },
-    {
-      "date": "2026-12-06T20:40:00+01:00",
-      "reseau": "youtube",
-      "langue": "de",
-      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
-      "angle": "Vos loyers suivis, sans tableur",
-      "theme_visuel": "chocolat",
-      "texte": "Mietverwaltung Software Schweiz | Gestorent\n\nVermieter in der Schweiz? Gestorent, die Schweizer Software für die Mietverwaltung, erstellt Ihre QR-Rechnungen, gleicht Ihre camt-Bankauszüge ab und bereitet Ihre Nebenkostenabrechnung nach Schweizer Mietrecht vor. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de #Mietverwaltung #Vermieter #ImmobilienSchweiz",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-short-de.mp4"
-      ],
-      "url_publication": "https://www.youtube.com/shorts/WhlgoQ97UHw",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-1481272772978324766"
-    },
-    {
-      "date": "2026-12-06T20:40:00+01:00",
-      "reseau": "gmb",
-      "langue": "de",
-      "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
-      "angle": "Vos loyers suivis, sans tableur",
-      "theme_visuel": null,
-      "texte": "Mietverwaltung in der Schweiz: Gestorent, die Schweizer Software für private Vermieter. QR-Rechnungen mit einem Klick, Zahlungsabgleich aus Ihren camt-Auszügen, Nebenkostenabrechnung nach Schweizer Mietrecht. 30 Tage gratis testen, ohne Kreditkarte; danach gratis für eine Vermietung, CHF 25.– pro Monat bis 10 Vermietungen. https://gestorent.ch/de",
-      "medias": [],
-      "url_publication": "https://local.google.com/place?id=8478736257818487843&use=posts&lpsid=CAIQACoeChxtc3BfaDo2V25ZSmNfWk1IcGZXUUZXYXpfRmd3",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-1581245241385073059"
-    },
-    {
-      "date": "2026-12-07T12:00:00+01:00",
-      "reseau": "linkedin",
-      "langue": "fr",
-      "theme": "rappels de loyer",
-      "angle": "Loyer en retard : le rappel est prêt",
-      "theme_visuel": "clair",
-      "texte": "Rappel de loyer en Suisse : vous comptez encore les jours de retard à la main ?\n\nAvec Gestorent, le logiciel suisse de gestion locative, le loyer en retard apparaît dès que vous importez votre relevé bancaire. Le rappel est préparé trois jours après l'échéance par défaut, un délai que vous réglez. Si le rappel reste sans effet, la mise en demeure de l'art. 257d CO est préparée elle aussi.\n\nRien ne part sans votre clic.\n\nEssai gratuit de 30 jours, sans carte bancaire.\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #loyerimpaye",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-fr.png"
-      ],
-      "url_publication": "https://linkedin.com/feed/update/urn:li:share:7535661209346428929",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=448657509926191856"
-    },
-    {
-      "date": "2026-12-07T12:00:00+01:00",
-      "reseau": "facebook",
-      "langue": "fr",
-      "theme": "rappels de loyer",
-      "angle": "Loyer en retard : le rappel est prêt",
-      "theme_visuel": "clair",
-      "texte": "Rappel de loyer en Suisse : vous comptez encore les jours de retard à la main ?\n\nAvec Gestorent, le logiciel suisse de gestion locative, le loyer en retard apparaît dès que vous importez votre relevé bancaire. Le rappel est préparé trois jours après l'échéance par défaut, un délai que vous réglez. Si le rappel reste sans effet, la mise en demeure de l'art. 257d CO est préparée elle aussi.\n\nRien ne part sans votre clic.\n\nEssai gratuit de 30 jours, sans carte bancaire.\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #loyerimpaye",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-fr.png"
-      ],
-      "url_publication": "https://facebook.com/122129485239455883/posts/122129582925455883",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=448657509926191856"
-    },
-    {
-      "date": "2026-12-07T12:00:00+01:00",
-      "reseau": "gmb",
-      "langue": "fr",
-      "theme": "rappels de loyer",
-      "angle": "Loyer en retard : le rappel est prêt",
-      "theme_visuel": null,
-      "texte": "Rappel de loyer en Suisse : avec Gestorent, le logiciel suisse de gestion locative, le loyer en retard apparaît dès l'import de votre relevé bancaire camt. Le rappel est préparé trois jours après l'échéance par défaut (délai réglable), puis la mise en demeure de l'art. 257d CO si nécessaire. Rien ne part sans votre clic. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch",
-      "medias": [],
-      "url_publication": "https://local.google.com/place?id=8478736257818487843&use=posts&lpsid=CAIQACoeChxtc3BfaDpQTThqOXFtb3M5SHNqZlg2Ti00UWV3",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-7683597221442862562"
-    },
-    {
-      "date": "2026-12-07T12:00:00+01:00",
-      "reseau": "instagram",
-      "langue": "fr",
-      "theme": "rappels de loyer",
-      "angle": "Loyer en retard : le rappel est prêt",
-      "theme_visuel": null,
-      "texte": "Rappel de loyer en Suisse : vous comptez encore les jours de retard à la main ?\n\nAvec Gestorent, le logiciel suisse de gestion locative, le loyer en retard apparaît dès que vous importez votre relevé bancaire. Le rappel est préparé trois jours après l'échéance par défaut, un délai que vous réglez. Si le rappel reste sans effet, la mise en demeure de l'art. 257d CO est préparée elle aussi.\n\nRien ne part sans votre clic.\n\nEssai gratuit de 30 jours, sans carte bancaire.\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #loyerimpaye #immobiliersuisse",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-fr.mp4"
-      ],
-      "url_publication": "https://www.instagram.com/reel/DgpSKMkvn2T/",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-824119476040810227"
-    },
-    {
-      "date": "2026-12-07T12:00:00+01:00",
-      "reseau": "tiktok",
-      "langue": "fr",
-      "theme": "rappels de loyer",
-      "angle": "Loyer en retard : le rappel est prêt",
-      "theme_visuel": null,
-      "texte": "Rappel de loyer en Suisse : vous comptez encore les jours de retard à la main ?\n\nAvec Gestorent, le logiciel suisse de gestion locative, le loyer en retard apparaît dès que vous importez votre relevé bancaire. Le rappel est préparé trois jours après l'échéance par défaut, un délai que vous réglez. Si le rappel reste sans effet, la mise en demeure de l'art. 257d CO est préparée elle aussi.\n\nRien ne part sans votre clic.\n\nEssai gratuit de 30 jours, sans carte bancaire.\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #loyerimpaye #immobiliersuisse",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-fr.mp4"
-      ],
-      "url_publication": "https://www.tiktok.com/@gestorent/video/7716517132099521825",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-824119476040810227"
-    },
-    {
-      "date": "2026-12-07T12:00:00+01:00",
-      "reseau": "youtube",
-      "langue": "fr",
-      "theme": "rappels de loyer",
-      "angle": "Loyer en retard : le rappel est prêt",
-      "theme_visuel": null,
-      "texte": "Rappel de loyer en Suisse : vous comptez encore les jours de retard à la main ? Avec Gestorent, le logiciel suisse de gestion locative, le loyer en retard apparaît dès que vous importez votre relevé bancaire. Le rappel est préparé trois jours après l'échéance par défaut, un délai que vous réglez. Si le rappel reste sans effet, la mise en demeure de l'art. 257d CO est préparée elle aussi. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch #rappeldeloyer #gestionlocative #immobiliersuisse",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-fr.mp4"
-      ],
-      "url_publication": "https://www.youtube.com/shorts/1QC7DmsspDY",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=2148040768967952719"
-    },
-    {
-      "date": "2026-12-07T12:10:00+01:00",
-      "reseau": "linkedin",
-      "langue": "de",
-      "theme": "rappels de loyer",
-      "angle": "Loyer en retard : le rappel est prêt",
-      "theme_visuel": "clair",
-      "texte": "Mahnung für den Mietzins in der Schweiz: zählen Sie die Verzugstage noch von Hand?\n\nMit Gestorent, der Schweizer Software für die Mietverwaltung, sehen Sie einen ausstehenden Mietzins, sobald Sie Ihren Kontoauszug importieren. Die erste Mahnung wird standardmässig drei Tage nach Fälligkeit vorbereitet; die Frist stellen Sie selbst ein. Bleibt sie ohne Wirkung, wird auch die Inverzugsetzung nach Art. 257d OR vorbereitet.\n\nNichts geht ohne Ihren Klick raus.\n\n30 Tage gratis testen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #Mahnung",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-de.png"
-      ],
-      "url_publication": "https://linkedin.com/feed/update/urn:li:share:7535662054414663680",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=2457909072722348512"
-    },
-    {
-      "date": "2026-12-07T12:10:00+01:00",
-      "reseau": "facebook",
-      "langue": "de",
-      "theme": "rappels de loyer",
-      "angle": "Loyer en retard : le rappel est prêt",
-      "theme_visuel": "clair",
-      "texte": "Mahnung für den Mietzins in der Schweiz: zählen Sie die Verzugstage noch von Hand?\n\nMit Gestorent, der Schweizer Software für die Mietverwaltung, sehen Sie einen ausstehenden Mietzins, sobald Sie Ihren Kontoauszug importieren. Die erste Mahnung wird standardmässig drei Tage nach Fälligkeit vorbereitet; die Frist stellen Sie selbst ein. Bleibt sie ohne Wirkung, wird auch die Inverzugsetzung nach Art. 257d OR vorbereitet.\n\nNichts geht ohne Ihren Klick raus.\n\n30 Tage gratis testen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #Mahnung",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-de.png"
-      ],
-      "url_publication": "https://facebook.com/122129485239455883/posts/122129583549455883",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=2457909072722348512"
-    },
-    {
-      "date": "2026-12-07T12:10:00+01:00",
-      "reseau": "gmb",
-      "langue": "de",
-      "theme": "rappels de loyer",
-      "angle": "Loyer en retard : le rappel est prêt",
-      "theme_visuel": null,
-      "texte": "Mahnung für den Mietzins in der Schweiz: Mit Gestorent, der Schweizer Software für die Mietverwaltung, sehen Sie einen ausstehenden Mietzins, sobald Ihr camt-Kontoauszug importiert ist. Die erste Mahnung wird standardmässig drei Tage nach Fälligkeit vorbereitet (Frist einstellbar), danach bei Bedarf die Inverzugsetzung nach Art. 257d OR. Nichts geht ohne Ihren Klick raus. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de",
-      "medias": [],
-      "url_publication": "https://local.google.com/place?id=8478736257818487843&use=posts&lpsid=CAIQACoeChxtc3BfaDpmWnVWVXlvY0dqRkVfY0h0V214THN3",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=6645900203083122305"
-    },
-    {
-      "date": "2026-12-07T12:10:00+01:00",
-      "reseau": "instagram",
-      "langue": "de",
-      "theme": "rappels de loyer",
-      "angle": "Loyer en retard : le rappel est prêt",
-      "theme_visuel": null,
-      "texte": "Mahnung für den Mietzins in der Schweiz: zählen Sie die Verzugstage noch von Hand?\n\nMit Gestorent, der Schweizer Software für die Mietverwaltung, sehen Sie einen ausstehenden Mietzins, sobald Sie Ihren Kontoauszug importieren. Die erste Mahnung wird standardmässig drei Tage nach Fälligkeit vorbereitet; die Frist stellen Sie selbst ein. Bleibt sie ohne Wirkung, wird auch die Inverzugsetzung nach Art. 257d OR vorbereitet.\n\nNichts geht ohne Ihren Klick raus.\n\n30 Tage gratis testen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #Mahnung #ImmobilienSchweiz",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-de.mp4"
-      ],
-      "url_publication": "https://www.instagram.com/reel/DgpSkqKyH1S/",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-2443804875588614496"
-    },
-    {
-      "date": "2026-12-07T12:10:00+01:00",
-      "reseau": "tiktok",
-      "langue": "de",
-      "theme": "rappels de loyer",
-      "angle": "Loyer en retard : le rappel est prêt",
-      "theme_visuel": null,
-      "texte": "Mahnung für den Mietzins in der Schweiz: zählen Sie die Verzugstage noch von Hand?\n\nMit Gestorent, der Schweizer Software für die Mietverwaltung, sehen Sie einen ausstehenden Mietzins, sobald Sie Ihren Kontoauszug importieren. Die erste Mahnung wird standardmässig drei Tage nach Fälligkeit vorbereitet; die Frist stellen Sie selbst ein. Bleibt sie ohne Wirkung, wird auch die Inverzugsetzung nach Art. 257d OR vorbereitet.\n\nNichts geht ohne Ihren Klick raus.\n\n30 Tage gratis testen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #Mahnung #ImmobilienSchweiz",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-de.mp4"
-      ],
-      "url_publication": "https://www.tiktok.com/@gestorent/video/7716518095849868583",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-2443804875588614496"
-    },
-    {
-      "date": "2026-12-07T12:10:00+01:00",
-      "reseau": "youtube",
-      "langue": "de",
-      "theme": "rappels de loyer",
-      "angle": "Loyer en retard : le rappel est prêt",
-      "theme_visuel": null,
-      "texte": "Mahnung für den Mietzins in der Schweiz: zählen Sie die Verzugstage noch von Hand? Mit Gestorent, der Schweizer Software für die Mietverwaltung, sehen Sie einen ausstehenden Mietzins, sobald Sie Ihren Kontoauszug importieren. Die erste Mahnung wird standardmässig drei Tage nach Fälligkeit vorbereitet; die Frist stellen Sie selbst ein. Bleibt sie ohne Wirkung, wird auch die Inverzugsetzung nach Art. 257d OR vorbereitet. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de #Mahnung #Mietverwaltung #ImmobilienSchweiz",
-      "medias": [
-        "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-de.mp4"
-      ],
-      "url_publication": "https://www.youtube.com/shorts/O1eIVxmTq3w",
-      "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-4604372198400834692"
-    }
-  ]
+ "version": 1,
+ "regle": "Une entrée par post publié. Thème et angle non répétés pendant 6 semaines (REGLES.md § 3).",
+ "publications": [
+  {
+   "date": "2026-12-06T20:30:00+01:00",
+   "reseau": "linkedin",
+   "langue": "fr",
+   "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+   "angle": "Vos loyers suivis, sans tableur",
+   "theme_visuel": "chocolat",
+   "texte": "Gestion locative en Suisse : encore un tableur pour vos loyers ?\n\nGestorent, le logiciel suisse de gestion locative, prépare vos QR-factures, rapproche vos relevés bancaires camt et établit vos décomptes de charges selon le droit suisse du bail.\n\nEssai gratuit de 30 jours, sans carte bancaire. Ensuite : gratuit pour une location, CHF 25.– par mois jusqu'à 10 locations.\n\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #immobiliersuisse #qrfacture",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-social-fr.png"
+   ],
+   "url_publication": "https://linkedin.com/feed/update/urn:li:share:7535425770203303936",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=7379592231506495170"
+  },
+  {
+   "date": "2026-12-06T20:30:00+01:00",
+   "reseau": "facebook",
+   "langue": "fr",
+   "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+   "angle": "Vos loyers suivis, sans tableur",
+   "theme_visuel": "chocolat",
+   "texte": "Gestion locative en Suisse : encore un tableur pour vos loyers ?\n\nGestorent, le logiciel suisse de gestion locative, prépare vos QR-factures, rapproche vos relevés bancaires camt et établit vos décomptes de charges selon le droit suisse du bail.\n\nEssai gratuit de 30 jours, sans carte bancaire. Ensuite : gratuit pour une location, CHF 25.– par mois jusqu'à 10 locations.\n\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #immobiliersuisse #qrfacture",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-social-fr.png"
+   ],
+   "url_publication": "https://facebook.com/1248935938308514/posts/122129490639455883",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=7379592231506495170"
+  },
+  {
+   "date": "2026-12-06T20:30:00+01:00",
+   "reseau": "instagram",
+   "langue": "fr",
+   "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+   "angle": "Vos loyers suivis, sans tableur",
+   "theme_visuel": "chocolat",
+   "texte": "Gestion locative en Suisse : encore un tableur pour vos loyers ?\n\nGestorent, le logiciel suisse de gestion locative, prépare vos QR-factures, rapproche vos relevés bancaires camt et établit vos décomptes de charges selon le droit suisse du bail.\n\nEssai gratuit de 30 jours, sans carte bancaire. Ensuite : gratuit pour une location, CHF 25.– par mois jusqu'à 10 locations.\n\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #immobiliersuisse #qrfacture",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-short-fr.mp4"
+   ],
+   "url_publication": "https://www.instagram.com/reel/DgnnGk9uzwZ/",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=1654069655229712323"
+  },
+  {
+   "date": "2026-12-06T20:30:00+01:00",
+   "reseau": "tiktok",
+   "langue": "fr",
+   "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+   "angle": "Vos loyers suivis, sans tableur",
+   "theme_visuel": "chocolat",
+   "texte": "Gestion locative en Suisse : encore un tableur pour vos loyers ?\n\nGestorent, le logiciel suisse de gestion locative, prépare vos QR-factures, rapproche vos relevés bancaires camt et établit vos décomptes de charges selon le droit suisse du bail.\n\nEssai gratuit de 30 jours, sans carte bancaire. Ensuite : gratuit pour une location, CHF 25.– par mois jusqu'à 10 locations.\n\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #immobiliersuisse #qrfacture",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-short-fr.mp4"
+   ],
+   "url_publication": "https://www.tiktok.com/@gestorent/video/7716276123750911265",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=1654069655229712323"
+  },
+  {
+   "date": "2026-12-06T20:30:00+01:00",
+   "reseau": "youtube",
+   "langue": "fr",
+   "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+   "angle": "Vos loyers suivis, sans tableur",
+   "theme_visuel": "chocolat",
+   "texte": "Logiciel de gestion locative en Suisse | Gestorent\n\nPropriétaire en Suisse ? Gestorent, le logiciel suisse de gestion locative, prépare vos QR-factures, rapproche vos relevés bancaires camt et établit vos décomptes de charges selon le droit suisse du bail. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch #gestionlocative #proprietaire #immobiliersuisse",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-short-fr.mp4"
+   ],
+   "url_publication": "https://www.youtube.com/shorts/NlRIYqyFs2w",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-3478151505217109769"
+  },
+  {
+   "date": "2026-12-06T20:30:00+01:00",
+   "reseau": "gmb",
+   "langue": "fr",
+   "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+   "angle": "Vos loyers suivis, sans tableur",
+   "theme_visuel": null,
+   "texte": "Gestion locative en Suisse : Gestorent, le logiciel suisse de gestion locative pour propriétaires privés. QR-factures en un clic, rapprochement des paiements à partir de vos relevés camt, décomptes de charges selon le droit suisse du bail. Essai gratuit de 30 jours, sans carte bancaire ; ensuite gratuit pour une location, CHF 25.– par mois jusqu'à 10 locations. https://gestorent.ch",
+   "medias": [],
+   "url_publication": "https://local.google.com/place?id=8478736257818487843&use=posts&lpsid=CAIQACoeChxtc3BfaDpvSFRKcEhSRVRGVnFrWDVQdTNpamtB",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-7413273733787596384"
+  },
+  {
+   "date": "2026-12-06T20:40:00+01:00",
+   "reseau": "linkedin",
+   "langue": "de",
+   "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+   "angle": "Vos loyers suivis, sans tableur",
+   "theme_visuel": "chocolat",
+   "texte": "Mietverwaltung in der Schweiz: immer noch Excel für die Mietzinse?\n\nGestorent, die Schweizer Software für die Mietverwaltung, erstellt Ihre QR-Rechnungen, gleicht Ihre camt-Bankauszüge ab und bereitet Ihre Nebenkostenabrechnung nach Schweizer Mietrecht vor.\n\n30 Tage gratis testen, ohne Kreditkarte. Danach: gratis für eine Vermietung, CHF 25.– pro Monat bis 10 Vermietungen.\n\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #ImmobilienSchweiz #Nebenkostenabrechnung",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-social-de.png"
+   ],
+   "url_publication": "https://linkedin.com/feed/update/urn:li:share:7535427999672766464",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-8202883301805504739"
+  },
+  {
+   "date": "2026-12-06T20:40:00+01:00",
+   "reseau": "facebook",
+   "langue": "de",
+   "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+   "angle": "Vos loyers suivis, sans tableur",
+   "theme_visuel": "chocolat",
+   "texte": "Mietverwaltung in der Schweiz: immer noch Excel für die Mietzinse?\n\nGestorent, die Schweizer Software für die Mietverwaltung, erstellt Ihre QR-Rechnungen, gleicht Ihre camt-Bankauszüge ab und bereitet Ihre Nebenkostenabrechnung nach Schweizer Mietrecht vor.\n\n30 Tage gratis testen, ohne Kreditkarte. Danach: gratis für eine Vermietung, CHF 25.– pro Monat bis 10 Vermietungen.\n\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #ImmobilienSchweiz #Nebenkostenabrechnung",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-social-de.png"
+   ],
+   "url_publication": "https://facebook.com/1248935938308514/posts/122129491857455883",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-8202883301805504739"
+  },
+  {
+   "date": "2026-12-06T20:40:00+01:00",
+   "reseau": "instagram",
+   "langue": "de",
+   "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+   "angle": "Vos loyers suivis, sans tableur",
+   "theme_visuel": "chocolat",
+   "texte": "Mietverwaltung in der Schweiz: immer noch Excel für die Mietzinse?\n\nGestorent, die Schweizer Software für die Mietverwaltung, erstellt Ihre QR-Rechnungen, gleicht Ihre camt-Bankauszüge ab und bereitet Ihre Nebenkostenabrechnung nach Schweizer Mietrecht vor.\n\n30 Tage gratis testen, ohne Kreditkarte. Danach: gratis für eine Vermietung, CHF 25.– pro Monat bis 10 Vermietungen.\n\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #ImmobilienSchweiz #Nebenkostenabrechnung",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-short-de.mp4"
+   ],
+   "url_publication": "https://www.instagram.com/reel/DgnoIf8t9iI/",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=4478018388149357605"
+  },
+  {
+   "date": "2026-12-06T20:40:00+01:00",
+   "reseau": "tiktok",
+   "langue": "de",
+   "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+   "angle": "Vos loyers suivis, sans tableur",
+   "theme_visuel": "chocolat",
+   "texte": "Mietverwaltung in der Schweiz: immer noch Excel für die Mietzinse?\n\nGestorent, die Schweizer Software für die Mietverwaltung, erstellt Ihre QR-Rechnungen, gleicht Ihre camt-Bankauszüge ab und bereitet Ihre Nebenkostenabrechnung nach Schweizer Mietrecht vor.\n\n30 Tage gratis testen, ohne Kreditkarte. Danach: gratis für eine Vermietung, CHF 25.– pro Monat bis 10 Vermietungen.\n\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #ImmobilienSchweiz #Nebenkostenabrechnung",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-short-de.mp4"
+   ],
+   "url_publication": "https://www.tiktok.com/@gestorent/video/7716278503586549031",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=4478018388149357605"
+  },
+  {
+   "date": "2026-12-06T20:40:00+01:00",
+   "reseau": "youtube",
+   "langue": "de",
+   "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+   "angle": "Vos loyers suivis, sans tableur",
+   "theme_visuel": "chocolat",
+   "texte": "Mietverwaltung Software Schweiz | Gestorent\n\nVermieter in der Schweiz? Gestorent, die Schweizer Software für die Mietverwaltung, erstellt Ihre QR-Rechnungen, gleicht Ihre camt-Bankauszüge ab und bereitet Ihre Nebenkostenabrechnung nach Schweizer Mietrecht vor. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de #Mietverwaltung #Vermieter #ImmobilienSchweiz",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-06/gestorent-short-de.mp4"
+   ],
+   "url_publication": "https://www.youtube.com/shorts/WhlgoQ97UHw",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-1481272772978324766"
+  },
+  {
+   "date": "2026-12-06T20:40:00+01:00",
+   "reseau": "gmb",
+   "langue": "de",
+   "theme": "vue d'ensemble : QR-factures, rapprochement camt, décomptes de charges",
+   "angle": "Vos loyers suivis, sans tableur",
+   "theme_visuel": null,
+   "texte": "Mietverwaltung in der Schweiz: Gestorent, die Schweizer Software für private Vermieter. QR-Rechnungen mit einem Klick, Zahlungsabgleich aus Ihren camt-Auszügen, Nebenkostenabrechnung nach Schweizer Mietrecht. 30 Tage gratis testen, ohne Kreditkarte; danach gratis für eine Vermietung, CHF 25.– pro Monat bis 10 Vermietungen. https://gestorent.ch/de",
+   "medias": [],
+   "url_publication": "https://local.google.com/place?id=8478736257818487843&use=posts&lpsid=CAIQACoeChxtc3BfaDo2V25ZSmNfWk1IcGZXUUZXYXpfRmd3",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-1581245241385073059"
+  },
+  {
+   "date": "2026-12-07T12:00:00+01:00",
+   "reseau": "linkedin",
+   "langue": "fr",
+   "theme": "rappels de loyer",
+   "angle": "Loyer en retard : le rappel est prêt",
+   "theme_visuel": "clair",
+   "texte": "Rappel de loyer en Suisse : vous comptez encore les jours de retard à la main ?\n\nAvec Gestorent, le logiciel suisse de gestion locative, le loyer en retard apparaît dès que vous importez votre relevé bancaire. Le rappel est préparé trois jours après l'échéance par défaut, un délai que vous réglez. Si le rappel reste sans effet, la mise en demeure de l'art. 257d CO est préparée elle aussi.\n\nRien ne part sans votre clic.\n\nEssai gratuit de 30 jours, sans carte bancaire.\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #loyerimpaye",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-fr.png"
+   ],
+   "url_publication": "https://linkedin.com/feed/update/urn:li:share:7535661209346428929",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=448657509926191856"
+  },
+  {
+   "date": "2026-12-07T12:00:00+01:00",
+   "reseau": "facebook",
+   "langue": "fr",
+   "theme": "rappels de loyer",
+   "angle": "Loyer en retard : le rappel est prêt",
+   "theme_visuel": "clair",
+   "texte": "Rappel de loyer en Suisse : vous comptez encore les jours de retard à la main ?\n\nAvec Gestorent, le logiciel suisse de gestion locative, le loyer en retard apparaît dès que vous importez votre relevé bancaire. Le rappel est préparé trois jours après l'échéance par défaut, un délai que vous réglez. Si le rappel reste sans effet, la mise en demeure de l'art. 257d CO est préparée elle aussi.\n\nRien ne part sans votre clic.\n\nEssai gratuit de 30 jours, sans carte bancaire.\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #loyerimpaye",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-fr.png"
+   ],
+   "url_publication": "https://facebook.com/122129485239455883/posts/122129582925455883",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=448657509926191856"
+  },
+  {
+   "date": "2026-12-07T12:00:00+01:00",
+   "reseau": "gmb",
+   "langue": "fr",
+   "theme": "rappels de loyer",
+   "angle": "Loyer en retard : le rappel est prêt",
+   "theme_visuel": null,
+   "texte": "Rappel de loyer en Suisse : avec Gestorent, le logiciel suisse de gestion locative, le loyer en retard apparaît dès l'import de votre relevé bancaire camt. Le rappel est préparé trois jours après l'échéance par défaut (délai réglable), puis la mise en demeure de l'art. 257d CO si nécessaire. Rien ne part sans votre clic. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch",
+   "medias": [],
+   "url_publication": "https://local.google.com/place?id=8478736257818487843&use=posts&lpsid=CAIQACoeChxtc3BfaDpQTThqOXFtb3M5SHNqZlg2Ti00UWV3",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-7683597221442862562"
+  },
+  {
+   "date": "2026-12-07T12:00:00+01:00",
+   "reseau": "instagram",
+   "langue": "fr",
+   "theme": "rappels de loyer",
+   "angle": "Loyer en retard : le rappel est prêt",
+   "theme_visuel": null,
+   "texte": "Rappel de loyer en Suisse : vous comptez encore les jours de retard à la main ?\n\nAvec Gestorent, le logiciel suisse de gestion locative, le loyer en retard apparaît dès que vous importez votre relevé bancaire. Le rappel est préparé trois jours après l'échéance par défaut, un délai que vous réglez. Si le rappel reste sans effet, la mise en demeure de l'art. 257d CO est préparée elle aussi.\n\nRien ne part sans votre clic.\n\nEssai gratuit de 30 jours, sans carte bancaire.\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #loyerimpaye #immobiliersuisse",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-fr.mp4"
+   ],
+   "url_publication": "https://www.instagram.com/reel/DgpSKMkvn2T/",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-824119476040810227"
+  },
+  {
+   "date": "2026-12-07T12:00:00+01:00",
+   "reseau": "tiktok",
+   "langue": "fr",
+   "theme": "rappels de loyer",
+   "angle": "Loyer en retard : le rappel est prêt",
+   "theme_visuel": null,
+   "texte": "Rappel de loyer en Suisse : vous comptez encore les jours de retard à la main ?\n\nAvec Gestorent, le logiciel suisse de gestion locative, le loyer en retard apparaît dès que vous importez votre relevé bancaire. Le rappel est préparé trois jours après l'échéance par défaut, un délai que vous réglez. Si le rappel reste sans effet, la mise en demeure de l'art. 257d CO est préparée elle aussi.\n\nRien ne part sans votre clic.\n\nEssai gratuit de 30 jours, sans carte bancaire.\n👉 gestorent.ch\n\n#gestionlocative #proprietaire #loyerimpaye #immobiliersuisse",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-fr.mp4"
+   ],
+   "url_publication": "https://www.tiktok.com/@gestorent/video/7716517132099521825",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-824119476040810227"
+  },
+  {
+   "date": "2026-12-07T12:00:00+01:00",
+   "reseau": "youtube",
+   "langue": "fr",
+   "theme": "rappels de loyer",
+   "angle": "Loyer en retard : le rappel est prêt",
+   "theme_visuel": null,
+   "texte": "Rappel de loyer en Suisse : vous comptez encore les jours de retard à la main ? Avec Gestorent, le logiciel suisse de gestion locative, le loyer en retard apparaît dès que vous importez votre relevé bancaire. Le rappel est préparé trois jours après l'échéance par défaut, un délai que vous réglez. Si le rappel reste sans effet, la mise en demeure de l'art. 257d CO est préparée elle aussi. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch #rappeldeloyer #gestionlocative #immobiliersuisse",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-fr.mp4"
+   ],
+   "url_publication": "https://www.youtube.com/shorts/1QC7DmsspDY",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=2148040768967952719"
+  },
+  {
+   "date": "2026-12-07T12:10:00+01:00",
+   "reseau": "linkedin",
+   "langue": "de",
+   "theme": "rappels de loyer",
+   "angle": "Loyer en retard : le rappel est prêt",
+   "theme_visuel": "clair",
+   "texte": "Mahnung für den Mietzins in der Schweiz: zählen Sie die Verzugstage noch von Hand?\n\nMit Gestorent, der Schweizer Software für die Mietverwaltung, sehen Sie einen ausstehenden Mietzins, sobald Sie Ihren Kontoauszug importieren. Die erste Mahnung wird standardmässig drei Tage nach Fälligkeit vorbereitet; die Frist stellen Sie selbst ein. Bleibt sie ohne Wirkung, wird auch die Inverzugsetzung nach Art. 257d OR vorbereitet.\n\nNichts geht ohne Ihren Klick raus.\n\n30 Tage gratis testen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #Mahnung",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-de.png"
+   ],
+   "url_publication": "https://linkedin.com/feed/update/urn:li:share:7535662054414663680",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=2457909072722348512"
+  },
+  {
+   "date": "2026-12-07T12:10:00+01:00",
+   "reseau": "facebook",
+   "langue": "de",
+   "theme": "rappels de loyer",
+   "angle": "Loyer en retard : le rappel est prêt",
+   "theme_visuel": "clair",
+   "texte": "Mahnung für den Mietzins in der Schweiz: zählen Sie die Verzugstage noch von Hand?\n\nMit Gestorent, der Schweizer Software für die Mietverwaltung, sehen Sie einen ausstehenden Mietzins, sobald Sie Ihren Kontoauszug importieren. Die erste Mahnung wird standardmässig drei Tage nach Fälligkeit vorbereitet; die Frist stellen Sie selbst ein. Bleibt sie ohne Wirkung, wird auch die Inverzugsetzung nach Art. 257d OR vorbereitet.\n\nNichts geht ohne Ihren Klick raus.\n\n30 Tage gratis testen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #Mahnung",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-de.png"
+   ],
+   "url_publication": "https://facebook.com/122129485239455883/posts/122129583549455883",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=2457909072722348512"
+  },
+  {
+   "date": "2026-12-07T12:10:00+01:00",
+   "reseau": "gmb",
+   "langue": "de",
+   "theme": "rappels de loyer",
+   "angle": "Loyer en retard : le rappel est prêt",
+   "theme_visuel": null,
+   "texte": "Mahnung für den Mietzins in der Schweiz: Mit Gestorent, der Schweizer Software für die Mietverwaltung, sehen Sie einen ausstehenden Mietzins, sobald Ihr camt-Kontoauszug importiert ist. Die erste Mahnung wird standardmässig drei Tage nach Fälligkeit vorbereitet (Frist einstellbar), danach bei Bedarf die Inverzugsetzung nach Art. 257d OR. Nichts geht ohne Ihren Klick raus. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de",
+   "medias": [],
+   "url_publication": "https://local.google.com/place?id=8478736257818487843&use=posts&lpsid=CAIQACoeChxtc3BfaDpmWnVWVXlvY0dqRkVfY0h0V214THN3",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=6645900203083122305"
+  },
+  {
+   "date": "2026-12-07T12:10:00+01:00",
+   "reseau": "instagram",
+   "langue": "de",
+   "theme": "rappels de loyer",
+   "angle": "Loyer en retard : le rappel est prêt",
+   "theme_visuel": null,
+   "texte": "Mahnung für den Mietzins in der Schweiz: zählen Sie die Verzugstage noch von Hand?\n\nMit Gestorent, der Schweizer Software für die Mietverwaltung, sehen Sie einen ausstehenden Mietzins, sobald Sie Ihren Kontoauszug importieren. Die erste Mahnung wird standardmässig drei Tage nach Fälligkeit vorbereitet; die Frist stellen Sie selbst ein. Bleibt sie ohne Wirkung, wird auch die Inverzugsetzung nach Art. 257d OR vorbereitet.\n\nNichts geht ohne Ihren Klick raus.\n\n30 Tage gratis testen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #Mahnung #ImmobilienSchweiz",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-de.mp4"
+   ],
+   "url_publication": "https://www.instagram.com/reel/DgpSkqKyH1S/",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-2443804875588614496"
+  },
+  {
+   "date": "2026-12-07T12:10:00+01:00",
+   "reseau": "tiktok",
+   "langue": "de",
+   "theme": "rappels de loyer",
+   "angle": "Loyer en retard : le rappel est prêt",
+   "theme_visuel": null,
+   "texte": "Mahnung für den Mietzins in der Schweiz: zählen Sie die Verzugstage noch von Hand?\n\nMit Gestorent, der Schweizer Software für die Mietverwaltung, sehen Sie einen ausstehenden Mietzins, sobald Sie Ihren Kontoauszug importieren. Die erste Mahnung wird standardmässig drei Tage nach Fälligkeit vorbereitet; die Frist stellen Sie selbst ein. Bleibt sie ohne Wirkung, wird auch die Inverzugsetzung nach Art. 257d OR vorbereitet.\n\nNichts geht ohne Ihren Klick raus.\n\n30 Tage gratis testen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #Mahnung #ImmobilienSchweiz",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-de.mp4"
+   ],
+   "url_publication": "https://www.tiktok.com/@gestorent/video/7716518095849868583",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-2443804875588614496"
+  },
+  {
+   "date": "2026-12-07T12:10:00+01:00",
+   "reseau": "youtube",
+   "langue": "de",
+   "theme": "rappels de loyer",
+   "angle": "Loyer en retard : le rappel est prêt",
+   "theme_visuel": null,
+   "texte": "Mahnung für den Mietzins in der Schweiz: zählen Sie die Verzugstage noch von Hand? Mit Gestorent, der Schweizer Software für die Mietverwaltung, sehen Sie einen ausstehenden Mietzins, sobald Sie Ihren Kontoauszug importieren. Die erste Mahnung wird standardmässig drei Tage nach Fälligkeit vorbereitet; die Frist stellen Sie selbst ein. Bleibt sie ohne Wirkung, wird auch die Inverzugsetzung nach Art. 257d OR vorbereitet. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de #Mahnung #Mietverwaltung #ImmobilienSchweiz",
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-07/gestorent-2026-12-07-de.mp4"
+   ],
+   "url_publication": "https://www.youtube.com/shorts/O1eIVxmTq3w",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-4604372198400834692"
+  },
+  {
+   "date": "2026-12-07T23:20:00+01:00",
+   "reseau": "instagram",
+   "langue": "fr",
+   "theme": "histoire vidéo IA",
+   "angle": "Histoire 01 : des piles de papier au temps retrouvé",
+   "theme_visuel": "histoire-ia",
+   "texte": null,
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/claude/project-thread-0cob5p/medias/2026-12-07/histoire/histoire-01-fr.mp4"
+   ],
+   "secondes_ia": 21,
+   "url_publication": "https://www.instagram.com/reel/DgqfPZ_Ogu7/",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-3852897337087277977"
+  },
+  {
+   "date": "2026-12-07T23:20:00+01:00",
+   "reseau": "tiktok",
+   "langue": "fr",
+   "theme": "histoire vidéo IA",
+   "angle": "Histoire 01 : des piles de papier au temps retrouvé",
+   "theme_visuel": "histoire-ia",
+   "texte": null,
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/claude/project-thread-0cob5p/medias/2026-12-07/histoire/histoire-01-fr.mp4"
+   ],
+   "secondes_ia": 21,
+   "url_publication": "https://www.tiktok.com/@gestorent/video/7716690751266114855",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-3852897337087277977"
+  },
+  {
+   "date": "2026-12-07T23:20:00+01:00",
+   "reseau": "facebook",
+   "langue": "fr",
+   "theme": "histoire vidéo IA",
+   "angle": "Histoire 01 : des piles de papier au temps retrouvé",
+   "theme_visuel": "histoire-ia",
+   "texte": null,
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/claude/project-thread-0cob5p/medias/2026-12-07/histoire/histoire-01-fr.mp4"
+   ],
+   "secondes_ia": 21,
+   "url_publication": "https://facebook.com/reel/1834451684470957",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-11582664347269732"
+  },
+  {
+   "date": "2026-12-07T23:20:00+01:00",
+   "reseau": "linkedin",
+   "langue": "fr",
+   "theme": "histoire vidéo IA",
+   "angle": "Histoire 01 : des piles de papier au temps retrouvé",
+   "theme_visuel": "histoire-ia",
+   "texte": null,
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/claude/project-thread-0cob5p/medias/2026-12-07/histoire/histoire-01-fr.mp4"
+   ],
+   "secondes_ia": 21,
+   "url_publication": "https://linkedin.com/feed/update/urn:li:ugcPost:7535830862324629504",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-11582664347269732"
+  },
+  {
+   "date": "2026-12-07T23:20:00+01:00",
+   "reseau": "youtube",
+   "langue": "fr",
+   "theme": "histoire vidéo IA",
+   "angle": "Histoire 01 : des piles de papier au temps retrouvé",
+   "theme_visuel": "histoire-ia",
+   "texte": null,
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/claude/project-thread-0cob5p/medias/2026-12-07/histoire/histoire-01-fr.mp4"
+   ],
+   "secondes_ia": 21,
+   "url_publication": "https://www.youtube.com/shorts/gkmCx6Gl7VI",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=-8024247082056334064"
+  },
+  {
+   "date": "2026-12-07T23:20:00+01:00",
+   "reseau": "gmb",
+   "langue": "fr",
+   "theme": "histoire vidéo IA",
+   "angle": "Histoire 01 : des piles de papier au temps retrouvé",
+   "theme_visuel": "histoire-ia",
+   "texte": null,
+   "medias": [],
+   "secondes_ia": 21,
+   "url_publication": "https://local.google.com/place?id=8478736257818487843&use=posts&lpsid=CAIQACoeChxtc3BfaDptZHBXLXBPYlI1M19mWDd3Q2EtQ2dR",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=5884304860479440044"
+  },
+  {
+   "date": "2026-12-07T23:30:00+01:00",
+   "reseau": "instagram",
+   "langue": "de",
+   "theme": "histoire vidéo IA",
+   "angle": "Histoire 01 : des piles de papier au temps retrouvé",
+   "theme_visuel": "histoire-ia",
+   "texte": null,
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/claude/project-thread-0cob5p/medias/2026-12-07/histoire/histoire-01-de.mp4"
+   ],
+   "secondes_ia": 21,
+   "url_publication": "https://www.instagram.com/reel/Dgqgc26BDB8/",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=2907911282026562273"
+  },
+  {
+   "date": "2026-12-07T23:30:00+01:00",
+   "reseau": "tiktok",
+   "langue": "de",
+   "theme": "histoire vidéo IA",
+   "angle": "Histoire 01 : des piles de papier au temps retrouvé",
+   "theme_visuel": "histoire-ia",
+   "texte": null,
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/claude/project-thread-0cob5p/medias/2026-12-07/histoire/histoire-01-de.mp4"
+   ],
+   "secondes_ia": 21,
+   "url_publication": "https://www.tiktok.com/@gestorent/video/7716693454851525927",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=2907911282026562273"
+  },
+  {
+   "date": "2026-12-07T23:30:00+01:00",
+   "reseau": "facebook",
+   "langue": "de",
+   "theme": "histoire vidéo IA",
+   "angle": "Histoire 01 : des piles de papier au temps retrouvé",
+   "theme_visuel": "histoire-ia",
+   "texte": null,
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/claude/project-thread-0cob5p/medias/2026-12-07/histoire/histoire-01-de.mp4"
+   ],
+   "secondes_ia": 21,
+   "url_publication": "https://facebook.com/reel/1746520343682139",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=5066415383563486591"
+  },
+  {
+   "date": "2026-12-07T23:30:00+01:00",
+   "reseau": "linkedin",
+   "langue": "de",
+   "theme": "histoire vidéo IA",
+   "angle": "Histoire 01 : des piles de papier au temps retrouvé",
+   "theme_visuel": "histoire-ia",
+   "texte": null,
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/claude/project-thread-0cob5p/medias/2026-12-07/histoire/histoire-01-de.mp4"
+   ],
+   "secondes_ia": 21,
+   "url_publication": "https://linkedin.com/feed/update/urn:li:ugcPost:7535833524105318401",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=5066415383563486591"
+  },
+  {
+   "date": "2026-12-07T23:30:00+01:00",
+   "reseau": "youtube",
+   "langue": "de",
+   "theme": "histoire vidéo IA",
+   "angle": "Histoire 01 : des piles de papier au temps retrouvé",
+   "theme_visuel": "histoire-ia",
+   "texte": null,
+   "medias": [
+    "https://raw.githubusercontent.com/gestorent/reseaux-medias/claude/project-thread-0cob5p/medias/2026-12-07/histoire/histoire-01-de.mp4"
+   ],
+   "secondes_ia": 21,
+   "url_publication": "https://www.youtube.com/shorts/xNcVTKg8G28",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=1405898318658488492"
+  },
+  {
+   "date": "2026-12-07T23:30:00+01:00",
+   "reseau": "gmb",
+   "langue": "de",
+   "theme": "histoire vidéo IA",
+   "angle": "Histoire 01 : des piles de papier au temps retrouvé",
+   "theme_visuel": "histoire-ia",
+   "texte": null,
+   "medias": [],
+   "secondes_ia": 21,
+   "url_publication": "https://local.google.com/place?id=8478736257818487843&use=posts&lpsid=CAIQACoeChxtc3BfaDpmN2ptMFc4QktacXlaek11b21mSTR3",
+   "url_metricool": "https://app.metricool.com/planner/calendar?blogId=8628323&openWithPostUuid=6769486207421140641"
+  }
+ ]
 }
