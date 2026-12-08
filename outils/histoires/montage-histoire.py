@@ -50,24 +50,37 @@ for p in h["plans"]:
     dp = duree(os.path.join(DP, f"{p['id']}.mp4")); d = max(dp, dv + 0.7)
     segs.append(dict(p=p, v=v if dv else None, dv=dv, dp=dp, d=d, t=t)); t += d
 vf = os.path.join(DV, f"fin-{L}.mp3"); dfin = max(3.0, duree(vf) + 0.8); total = t + dfin
-def ts(x): return f"0:{int(x//60):02d}:{x%60:05.2f}"
-ev = [f"Dialogue: 0,{ts(0)},{ts(t)},Ia,,0,0,0,,{ {'fr':'Scène fictive · IA','de':'Fiktive Szene · KI'}[L] }"]
+# Sous-titres et mention IA dessinés avec Pillow puis incrustés (overlay) : le ffmpeg de Homebrew n'a ni libass ni drawtext.
+def bandeau(lignes, f, coul, fond, marge, bas=None, haut=None, droite=None):
+    im = Image.new("RGBA", (1080,1920), (0,0,0,0)); d = ImageDraw.Draw(im); asc, desc = f.getmetrics(); hl = asc + desc
+    y = haut if bas is None else 1920 - bas - hl*len(lignes)
+    for i, l in enumerate(lignes):
+        w = d.textlength(l, font=f); x = (1080 - w)/2 if droite is None else 1080 - droite - w
+        d.rectangle((x-marge, y+hl*i-marge, x+w+marge, y+hl*(i+1)+marge), fill=fond)
+    for i, l in enumerate(lignes):
+        w = d.textlength(l, font=f); x = (1080 - w)/2 if droite is None else 1080 - droite - w
+        d.text((x, y+hl*i), l, font=f, fill=coul)
+    return im
+def couper(txt, f, larg=900):
+    out = []
+    for bloc in txt.split("|"):
+        mots = bloc.split(); l = ""
+        for m in mots:
+            if l and ImageDraw.Draw(Image.new("L",(1,1))).textlength(l + " " + m, font=f) > larg: out.append(l); l = m
+            else: l = (l + " " + m).strip()
+        if l: out.append(l)
+    return out
+textes = []  # (image, début, fin)
+bandeau([{'fr':'Scène fictive · IA','de':'Fiktive Szene · KI'}[L]], font("Regular",27), (255,255,255,255), (0,0,0,105), 10, haut=60, droite=40).save(f"{TMP}/st-ia.png")
+textes.append((f"{TMP}/st-ia.png", 0, t))
 for s in segs:
     st = s["p"].get("sous_titres", {}).get(L)
-    if st and s["v"]: ev.append(f"Dialogue: 0,{ts(s['t']+0.3)},{ts(s['t']+0.3+s['dv']+0.2)},Sub,,0,0,0,,{st.replace('|', chr(92)+'N')}")
-open(f"{TMP}/s.ass","w",encoding="utf-8").write("""[Script Info]
-ScriptType: v4.00+
-PlayResX: 1080
-PlayResY: 1920
-
-[V4+ Styles]
-Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Sub,Inter,60,&H00DBE8F1,&H00DBE8F1,&H00102A3D,&H64102A3D,-1,0,0,0,100,100,0,0,3,20,0,2,70,70,260,1
-Style: Ia,Inter,32,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,3,10,0,9,40,40,60,1
-
-[Events]
-Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-""" + "\n".join(ev) + "\n")
+    if st and s["v"]:
+        img = f"{TMP}/st-{s['p']['id']}.png"; mes = ImageDraw.Draw(Image.new("L",(1,1))); c = 50  # corps réduit jusqu'à 40 pour garder les coupures « | » voulues
+        while c > 40 and max(mes.textlength(x, font=font("Bold",c)) for x in st.split("|")) > 900: c -= 2
+        fs = font("Bold",c)
+        bandeau(couper(st, fs), fs, (*CREME,255), (61,42,16,255), 20, bas=260).save(img)
+        textes.append((img, s["t"]+0.3, s["t"]+0.3+s["dv"]+0.2))
 fin(f"{TMP}/fin.png")
 ins, f = [], []
 for i, s in enumerate(segs):
@@ -92,7 +105,10 @@ for s in segs:
     else: a = max(a, 3.1); notif(inc["titre"][L], inc["ligne"][L], img); y = f"if(lt(t,{a+0.3:.2f}),180-({a+0.3:.2f}-t)*800,180)"
     ins += ["-loop","1","-framerate","25","-i",img]
     f.append(f"[{k}:v]format=rgba[i{k}];[{cur}][i{k}]overlay=x=(W-w)/2:y='{y}':enable='between(t,{a:.2f},{b:.2f})'[o{k}]"); cur = f"o{k}"; k += 1
-f.append(f"[{cur}]ass={TMP}/s.ass[v]")
+for img, a, b in textes:
+    ins += ["-loop","1","-framerate","25","-i",img]
+    f.append(f"[{k}:v]format=rgba[t{k}];[{cur}][t{k}]overlay=0:0:enable='between(t,{a:.2f},{b:.2f})'[o{k}]"); cur = f"o{k}"; k += 1
+f.append(f"[{cur}]null[v]")
 voix = []
 for s in segs + [dict(v=vf, t=t)]:
     if not s.get("v"): continue
