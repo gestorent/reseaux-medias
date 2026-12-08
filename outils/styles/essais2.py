@@ -10,12 +10,12 @@ import json, math, os, re, subprocess, sys, tempfile
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-ICI = os.path.dirname(os.path.abspath(__file__)); RES = "/mnt/project-files/reseaux"
-CAP = f"{RES}/histoires/captures"; AV = f"{RES}/styles/avatars/plans"; W, H, FPS = 1080, 1920, 30
+ICI = os.path.dirname(os.path.abspath(__file__)); RES = os.environ.get("RESEAUX", os.path.abspath(os.path.join(ICI, "..", "..", "..")))
+CAP = os.environ.get("CAPTURES", f"{RES}/captures"); AV = f"{RES}/styles/avatars/plans"; W, H, FPS = 1080, 1920, 30
 CHOCO, CREME, TERRA, TERRA_C = (61, 36, 16), (241, 232, 219), (196, 106, 58), (224, 154, 110)
 FOND, GR = (38, 24, 12), (56, 38, 22)
-def inter(n, s): return ImageFont.truetype(f"/usr/share/fonts/opentype/inter/{n}.otf", s)
-def serif(s, it=False): return ImageFont.truetype(os.path.join(ICI, "polices", f"InstrumentSerif-{'Italic' if it else 'Regular'}.woff"), s)
+def inter(n, s): return ImageFont.truetype(os.path.join(ICI, "..", "polices", f"{n}.otf"), s)
+def serif(s, it=False): return ImageFont.truetype(os.path.join(ICI, "..", "polices", f"InstrumentSerif-{'Italic' if it else 'Regular'}.woff"), s)
 def ease(x): x = min(max(x, 0), 1); return 1 - (1 - x) ** 3
 def pop(x):
     x = min(max(x, 0), 1); c = 1.70158; return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2
@@ -253,7 +253,7 @@ def essai_g():
                 coller(im, b, x, y + b.size[1] / 2 + 30 * (1 - a), s, a); y += b.size[1] + 28
                 if b is bulles[4][2] and t > 6.8:  # réaction
                     hr = Image.new("RGBA", (70, 70)); hd = ImageDraw.Draw(hr); hd.ellipse((0, 0, 69, 69), fill="white", outline=(225, 215, 205), width=2)
-                    hd.text((35, 37), "♥", font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 40), fill=(220, 60, 70), anchor="mm")
+                    hd.text((35, 37), "♥", font=ImageFont.truetype(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "polices", "DejaVuSans.ttf"), 40), fill=(220, 60, 70), anchor="mm")
                     coller(im, hr, x + b.size[0] / 2 - 10, y - 30, pop((t - 6.8) / 0.3) if t < 7.1 else 1)
             # indicateur de saisie avant les messages de droite
             for t0, c, b in bulles:

@@ -13,7 +13,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 R = json.load(open(sys.argv[1], encoding="utf-8")); L = sys.argv[2]; DC = sys.argv[3]; OUT = sys.argv[4]
 ICI = os.path.dirname(os.path.abspath(__file__)); W, H, FPS = 1080, 1920, 30
-F = "/usr/share/fonts/opentype/inter/%s.otf"
+F = os.path.join(ICI, "..", "polices", "%s.otf")
 def font(n, s): return ImageFont.truetype(F % n, s)
 FONDS = {"terra": ((196,106,58), (255,247,238), (61,36,16)),
          "choco": ((61,36,16), (241,232,219), (224,154,110)),

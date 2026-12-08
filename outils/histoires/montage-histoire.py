@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 h = json.load(open(sys.argv[1], encoding="utf-8")); L = sys.argv[2]
 DP, DV, DC, OUT = sys.argv[3:7]
 ICI = os.path.dirname(os.path.abspath(__file__)); TMP = tempfile.mkdtemp()
-F = "/usr/share/fonts/opentype/inter/Inter-%s.otf"
+F = os.path.join(ICI, "..", "polices", "Inter-%s.otf")
 def font(w, s): return ImageFont.truetype(F % w, s)
 CHOCO, CREME, TERRA = (61,36,16), (241,232,219), (196,106,58)
 def duree(f): return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",f]).decode())

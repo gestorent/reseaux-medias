@@ -105,7 +105,7 @@ def style_g():
                 coller(im, b, x, y + b.size[1] / 2 + 30 * (1 - a), s, a); y += b.size[1] + 28
                 if reac and k == reac["message"] and t > reac["t"]:
                     hr = Image.new("RGBA", (70, 70)); hd = ImageDraw.Draw(hr); hd.ellipse((0, 0, 69, 69), fill="white", outline=(225, 215, 205), width=2)
-                    hd.text((35, 37), "♥", font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 40), fill=(220, 60, 70), anchor="mm")
+                    hd.text((35, 37), "♥", font=ImageFont.truetype(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "polices", "DejaVuSans.ttf"), 40), fill=(220, 60, 70), anchor="mm")
                     coller(im, hr, x + b.size[0] / 2 - 10, y - 30, pop((t - reac["t"]) / 0.3) if t < reac["t"] + 0.3 else 1)
             for t0, c, b in bulles:
                 if c == "d" and t0 - 0.6 < t < t0:
