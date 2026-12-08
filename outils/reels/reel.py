@@ -192,7 +192,8 @@ ff.stdin.close(); ff.wait()
 SR = 48000; N = int(total * SR) + SR; a = np.zeros(N); rng = np.random.default_rng(7)
 bpm = R.get("bpm", 124); beat = 60 / bpm
 def add(sig, t):
-    i = int(t * SR); j = min(N, i + len(sig)); a[i:j] += sig[: j - i]
+    i = int(t * SR); j = min(N, i + len(sig))
+    if j > i: a[i:j] += sig[: j - i]
 def kick():
     tt = np.arange(int(0.35 * SR)) / SR; f = 45 + 110 * np.exp(-tt * 28)
     return 0.9 * np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-tt * 9)
@@ -211,13 +212,110 @@ def souffle(d=0.35):
 def basse(freq, d):
     tt = np.arange(int(d * SR)) / SR; s = np.sign(np.sin(2 * np.pi * freq * tt)) * 0.5 + np.sin(2 * np.pi * freq * tt)
     s = np.convolve(s, np.ones(30) / 30, "same"); return 0.16 * s * np.exp(-tt * 3)
-notes = [55.0, 43.65, 65.41, 49.0]
-t, b = 0.0, 0
-while t < total - 0.05:
-    add(kick(), t); add(hat(), t + beat / 2)
-    if b % 2: add(clap(), t)
-    if b % 4 == 0: add(basse(notes[(b // 4) % 4], beat * 3.5), t)
-    t += beat; b += 1
+# ---- styles musicaux : un par Reel (champ "musique" du JSON) ----
+def mf(m): return 440 * 2 ** ((m - 69) / 12)
+def env(n, dec, att=0.003):
+    tt = np.arange(n) / SR; e = np.exp(-tt * dec); k = int(att * SR); e[:k] *= np.linspace(0, 1, k); return e
+def lp(x, al):
+    y = np.zeros_like(x); v = 0.0
+    for i in range(len(x)): v += al * (x[i] - v); y[i] = v
+    return y
+def saw(f, n, det=0.0):
+    tt = np.arange(n) / SR; o = 0
+    for d in ([0] if not det else [-det, 0, det]): o = o + 2 * ((tt * f * (1 + d)) % 1) - 1
+    return o / (1 if not det else 3)
+def snare(dec=18, ton=185):
+    n = int(0.3 * SR); tt = np.arange(n) / SR
+    return 0.28 * (rng.standard_normal(n) * env(n, dec) + 0.6 * np.sin(2 * np.pi * ton * tt) * env(n, 30))
+def rim():
+    n = int(0.06 * SR); tt = np.arange(n) / SR; return 0.22 * np.sin(2 * np.pi * 1700 * tt) * env(n, 90)
+def shaker():
+    n = int(0.07 * SR); x = np.diff(rng.standard_normal(n + 1)); return 0.07 * x * np.sin(np.linspace(0, np.pi, n)) ** 2
+def ohat():
+    n = int(0.25 * SR); x = np.diff(rng.standard_normal(n + 1)); return 0.09 * x * env(n, 12)
+def tom(f):
+    n = int(0.3 * SR); tt = np.arange(n) / SR; return 0.35 * np.sin(2 * np.pi * np.cumsum(f * (1 + 0.6 * np.exp(-tt * 20))) / SR) * env(n, 10)
+def sub808(f, d):
+    n = int(d * SR); tt = np.arange(n) / SR; ph = 2 * np.pi * np.cumsum(f * (1 + 1.5 * np.exp(-tt * 30))) / SR
+    return 0.55 * np.tanh(1.8 * np.sin(ph)) * env(n, 1.6)
+def slap(f, d=0.22):
+    n = int(d * SR); tt = np.arange(n) / SR
+    return 0.32 * (np.sin(2 * np.pi * f * tt) + 0.5 * np.sin(4 * np.pi * f * tt) * env(n, 25)) * env(n, 9)
+def pluck(f, d=0.35, br=0.995):
+    n = int(d * SR); N_ = max(2, int(SR / f)); y = np.zeros(n + N_); y[:N_] = rng.uniform(-1, 1, N_)
+    for i in range(N_, n + N_, N_):
+        blk = y[i - N_:i]; nb = br * 0.5 * (blk + np.roll(blk, 1)); m = min(N_, n + N_ - i); y[i:i + m] = nb[:m]
+    return 0.22 * y[N_:]
+def piano(f, d=0.9):
+    n = int(d * SR); tt = np.arange(n) / SR; o = 0
+    for h, g in [(1, 1), (2, 0.45), (3, 0.22), (4, 0.12), (5, 0.06)]: o = o + g * np.sin(2 * np.pi * f * h * tt) * env(n, 2.5 + 1.8 * h)
+    return 0.13 * o
+def bell(f, d=0.7):
+    n = int(d * SR); tt = np.arange(n) / SR
+    return 0.12 * (np.sin(2 * np.pi * f * tt) + 0.4 * np.sin(2 * np.pi * f * 2.76 * tt) * env(n, 9)) * env(n, 4)
+def marimba(f, d=0.35):
+    n = int(d * SR); tt = np.arange(n) / SR
+    return 0.2 * (np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(2 * np.pi * f * 4 * tt) * env(n, 40)) * env(n, 11)
+def pad(fs, d):
+    n = int(d * SR); o = sum(saw(f, n, 0.006) for f in fs) / len(fs); o = lp(o, 0.06)
+    e = np.minimum(1, np.arange(n) / (0.15 * SR)) * np.minimum(1, (n - np.arange(n)) / (0.1 * SR)); return 0.16 * o * e
+def acid(f, d, cut):
+    n = int(d * SR); x = saw(f, n); y = np.zeros(n); v1 = v2 = 0.0; e = env(n, 14)
+    for i in range(n):
+        al = 0.03 + cut * e[i]; v1 += al * (x[i] - v1 + 0.6 * (v1 - v2)); v2 += al * (v1 - v2); y[i] = v2
+    return 0.18 * np.tanh(2 * y) * env(n, 6)
+def bassesaw(f, d):
+    n = int(d * SR); return 0.2 * lp(saw(f, n), 0.08) * env(n, 4)
+def motif(p): return [i for i, c in enumerate(p) if c == "x"]
+
+style = R.get("musique", "house"); BPM = {"house": 124, "synthwave": 100, "trap": 140, "funk": 106, "techno": 130, "pianopop": 118}
+bpm = R.get("bpm", BPM.get(style, 124)); beat = 60 / bpm; st = beat / 4; mesure = 16 * st
+nb = int(math.ceil(total / mesure)) + 1
+for m in range(nb):
+    t0 = m * mesure
+    if style == "house":
+        notes = [55.0, 43.65, 65.41, 49.0]
+        for i in range(4):
+            add(kick(), t0 + i * beat); add(hat(), t0 + i * beat + beat / 2)
+            if i % 2: add(clap(), t0 + i * beat)
+        add(basse(notes[m % 4], beat * 3.5), t0)
+    elif style == "synthwave":
+        ch = [[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]][m % 4]
+        for i in motif("x...x...x...x..."): add(kick(), t0 + i * st)
+        for i in motif("....x.......x..."): add(snare(9, 200), t0 + i * st)
+        for i in range(0, 16, 2): add(hat(), t0 + i * st)
+        for i in range(8): add(bassesaw(mf(ch[0] - 24 + (12 if i % 2 else 0)), st * 2), t0 + i * 2 * st)
+        add(pad([mf(x) for x in ch], mesure), t0)
+        for i in range(16): add(0.5 * pluck(mf(ch[i % 3] + 12 + (12 if i % 8 >= 4 else 0)), 0.18, 0.99), t0 + i * st)
+    elif style == "trap":
+        r = [48, 48, 51, 46][m % 4]
+        for i in motif("x.........x....."): add(kick(), t0 + i * st)
+        add(sub808(mf(r - 12), 1.0), t0); add(sub808(mf(r - 12 + (3 if m % 2 else -2)), 0.6), t0 + 10 * st)
+        add(clap(), t0 + 8 * st); add(snare(14, 220), t0 + 8 * st)
+        for i in range(16):
+            if i >= 12 and m % 2: add(hat(), t0 + i * st); add(0.7 * hat(), t0 + (i + 0.5) * st)
+            else: add(hat(), t0 + i * st)
+        for i, n_ in zip(motif("x..x..x...x.x..."), [0, 3, 7, 10, 7]): add(bell(mf(r + 24 + n_)), t0 + i * st)
+    elif style == "funk":
+        for i in motif("x.....x...x....."): add(kick(), t0 + i * st)
+        for i in motif("....x.......x..x"): add(snare(20, 190), t0 + i * st)
+        for i in range(16): add((1.3 if i % 4 == 2 else 0.6) * hat(), t0 + i * st)
+        for i, n_ in zip(motif("x..x..x.x.x..x.."), [40, 40, 43, 45, 47, 45, 43]): add(slap(mf(n_)), t0 + i * st)
+        for i in motif("..x...x...x...x."): [add(pluck(mf(x), 0.16, 0.97), t0 + i * st) for x in (64, 67, 71, 74)]
+    elif style == "techno":
+        for i in range(4):
+            add(kick(), t0 + i * beat); add(0.6 * sub808(mf(33), beat * 0.45), t0 + i * beat + beat / 2); add(ohat(), t0 + i * beat + beat / 2)
+        for i in motif("..x.......x..x.."): add(rim(), t0 + i * st)
+        seq = [45, 45, 57, 45, 48, 45, 57, 52, 45, 45, 57, 45, 50, 48, 57, 55]
+        for i, n_ in enumerate(seq): add(acid(mf(n_), st * 0.95, 0.05 + 0.35 * ((i + m * 5) % 7) / 7), t0 + i * st)
+    elif style == "pianopop":
+        ch = [[60, 64, 67], [55, 59, 62], [57, 60, 64], [53, 57, 60]][m % 4]
+        for i in motif("x.......x......."): add(0.8 * kick(), t0 + i * st)
+        for i in motif("....x.......x..."): add(clap(), t0 + i * st)
+        for i in range(16): add(shaker(), t0 + i * st)
+        for i in motif("x..x..x.x..x..x."): [add(piano(mf(x)), t0 + i * st) for x in ch]
+        add(0.8 * sub808(mf(ch[0] - 24), mesure * 0.9), t0)
+        for i, n_ in zip(motif("x.....x...x....."), [ch[2] + 12, ch[1] + 12, ch[0] + 12]): add(marimba(mf(n_)), t0 + i * st)
 for c in coupes:
     add(impact(), c)
     if c > 0.4: add(souffle(), c - 0.35)
