@@ -132,7 +132,7 @@ Les histoires (§ 7) et les Reels (§ 8) **alternent les styles** pour varier le
 | E | Film de lancement sur les vrais écrans (étapes numérotées, curseur, clic) | `essais2.py e` |
 | F | Avatar réaliste + transcription surlignée mot à mot | `essais2.py f` |
 | G | Conversation verticale façon messagerie | `formats.py g` |
-| H | Présentation de l'app, de temps en temps : fond chaud, cartes centrées, sous-titre en pastille, voix off d'homme (Gemini TTS, `tts.py`) et musique douce | `presentation.py` |
+| H | Présentation de l'app (validée par Gabriel le 08.12.2026, référence `/mnt/project-files/reseaux/styles/essai-h3-baux.mp4`), au moins une fois par semaine : fond chaud, cartes centrées, sous-titre en pastille, voix off d'homme (Gemini TTS, `tts.py`) et musique douce | `presentation.py <dossier-voix> <sortie> <general\|baux>` (programmes à compléter) |
 | Histoire | Mini-histoire réaliste en plusieurs plans (§ 7) | `montage-histoire.py` |
 | Choc | Typographie géante, coupes rapides (§ 8) | `reel.py` |
 
