@@ -1,0 +1,34 @@
+{
+ "id": "histoire-01",
+ "theme": "Du papier au temps libre : retard de loyer détecté",
+ "personnage": "Femme suisse ~42 ans, cheveux châtain clair mi-longs, pull beige en maille torsadée",
+ "portrait_prompt": "Photorealistic vertical portrait photo, natural window light, of a fictional Swiss woman about 42 years old, warm friendly face, shoulder-length light brown hair, subtle natural makeup, wearing a beige knit sweater over a white t-shirt, standing in a bright modern Swiss apartment kitchen, looking at the camera with a gentle smile. Shot on 50mm, shallow depth of field, realistic skin texture, no text.",
+ "references": ["exemple-portrait.png"],
+ "plans": [
+  {"id": "p1-papiers", "duree": 6,
+   "prompt": "Realistic cinematic shot, natural light. The woman from the reference image sits at a wooden kitchen table in a bright Swiss apartment, overwhelmed by piles of paper letters, envelopes, invoices and binders. She rubs her forehead and sighs. Handheld, shallow depth of field. Ambient room sound only, no speech, no music. Keep the exact same woman as in the reference image. No on-screen text, no subtitles, no logos.",
+   "voix": {"fr": "Loyers, rappels, décomptes… tout sur papier ?", "de": "Mietzinse, Mahnungen, Abrechnungen, alles auf Papier?"},
+   "sous_titres": {"fr": "Loyers, rappels, décomptes…|tout sur papier ?", "de": "Mietzinse, Mahnungen, Abrechnungen,|alles auf Papier?"}},
+  {"id": "p2-ordinateur", "duree": 4,
+   "prompt": "Realistic shot. The same woman, at the same kitchen table now cleared of paper, opens a silver laptop and smiles with relief. Camera behind her shoulder, laptop screen softly out of focus, nothing readable. Ambient sound only, no speech, no music. Keep the exact same woman as in the reference image. No on-screen text, no logos.",
+   "voix": {"fr": "Avec Gestorent, tout est au même endroit.", "de": "Mit Gestorent ist alles an einem Ort."},
+   "sous_titres": {"fr": "Avec Gestorent,|tout est au même endroit.", "de": "Mit Gestorent ist alles|an einem Ort."},
+   "incrustation": {"type": "capture", "capture": "dashboard-{langue}.png"}},
+  {"id": "p3-enfants", "duree": 6,
+   "prompt": "Realistic shot, golden hour in a green garden of a Swiss house. The same woman laughs and plays catch with a ball with two children seen mostly from behind. Ambient garden sound and laughter, no speech, no music. Keep the exact same woman as in the reference image. No on-screen text, no logos.",
+   "voix": {"fr": "Les paiements sont rapprochés depuis votre relevé bancaire.", "de": "Zahlungen werden mit Ihrem Bankauszug abgeglichen."},
+   "sous_titres": {"fr": "Les paiements sont rapprochés|depuis votre relevé bancaire.", "de": "Zahlungen werden mit Ihrem|Bankauszug abgeglichen."}},
+  {"id": "p4-telephone", "duree": 5,
+   "prompt": "Realistic close-up in the same garden at golden hour. The same woman takes her smartphone from her pocket after it vibrates, glances at it calmly and nods. Phone screen plain bright, nothing readable. Ambient sound only, no speech, no music. Keep the exact same woman as in the reference image. No on-screen text, no logos.",
+   "voix": {"fr": "Un loyer en retard ? Le rappel est déjà prêt.", "de": "Eine Miete im Rückstand? Die Mahnung ist schon bereit."},
+   "sous_titres": {"fr": "Un loyer en retard ?|Le rappel est déjà prêt.", "de": "Eine Miete im Rückstand?|Die Mahnung ist schon bereit."},
+   "incrustation": {"type": "notification",
+     "titre": {"fr": "Paiement en retard", "de": "Zahlung überfällig"},
+     "ligne": {"fr": "Le loyer de Chemin de l'Exemple 12 est en retard", "de": "Die Miete von Chemin de l'Exemple 12 ist überfällig"}}}
+ ],
+ "fin": {
+  "voix": {"fr": "Essai gratuit de trente jours, sur gestorent point c h.", "de": "Dreissig Tage gratis testen, auf gestorent punkt c h."},
+  "fr": {"titre": "Essai gratuit 30 jours", "lien": "gestorent.ch"},
+  "de": {"titre": "30 Tage gratis testen", "lien": "gestorent.ch/de"}
+ }
+}
