@@ -13,7 +13,7 @@ Version du 08.12.2026. Ce dossier contient tout ce qu'il faut pour reprendre la 
 5. [`captures/`](captures/) : 19 captures du compte de démonstration en français (`fr/`) et les mêmes en allemand (`de/`). Liste et usages dans [`captures/LISTE.md`](captures/LISTE.md).
 6. [`exemples-videos/`](exemples-videos/) : un exemple de chaque style vidéo en rotation (B à H). Voir `passation.md` § 5.
 7. [`../outils/LISEZMOI.md`](../outils/LISEZMOI.md) : refaire soi-même une voix, une histoire, un Reel ou une présentation, depuis le Mac.
-8. [`marche-a-suivre-gabriel.md`](marche-a-suivre-gabriel.md) : les accès que Gabriel te donne (GitHub, Metricool).
+8. [`marche-a-suivre-gabriel.md`](marche-a-suivre-gabriel.md) : comment tu accèdes à tout (Mac et compte Claude de Gabriel).
 
 ## Les autres fichiers du dépôt
 

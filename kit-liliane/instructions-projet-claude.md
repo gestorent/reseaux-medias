@@ -2,7 +2,7 @@
 
 Dans Claude : ouvre le projet « Réseaux Gestorent », puis **Instructions du projet** (ou « Set project instructions »), et colle tout le bloc ci-dessous.
 
-Dans les **connaissances du projet**, ajoute le dépôt GitHub `gestorent/reseaux-medias` (bouton « + » puis GitHub). Coche au moins : `REGLES.md`, `journal.json`, le dossier `kit-liliane/` (sans les vidéos) et le dossier `a-publier/`. Pense à cliquer « Sync » quand le dépôt a changé (chaque dimanche après le dépôt du lot). Ajoute aussi le connecteur **Metricool** (Paramètres → Connecteurs).
+Le projet est déjà relié au dépôt `gestorent/reseaux-medias`, au dossier `~/Documents/gestorent-nuit/reseaux` du Mac et au connecteur Metricool. Vérifie que les connaissances du projet contiennent au moins `REGLES.md`, `journal.json`, le dossier `kit-liliane/` (sans les vidéos) et le dossier `a-publier/`, et clique « Sync » quand le dépôt a changé (chaque dimanche après le dépôt du lot).
 
 ---
 
