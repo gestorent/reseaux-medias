@@ -29,6 +29,6 @@ Option la plus simple, un collaborateur limité à la marque Gestorent :
 
 Liliane connecte ensuite le connecteur Metricool dans son propre Claude, avec son propre compte Metricool.
 
-## 4. Le circuit du dimanche
+## 4. Le circuit (décidé le 08.12.2026)
 
-Proposé dans `passation.md` § 6 : la production continue côté Gabriel (outils et clés sur son Mac), dépose le lot dans `a-publier/` et en brouillon dans Metricool ; Liliane relit, corrige et valide ; les médias à refaire passent par `a-publier/demandes.md`. Gabriel confirme ce circuit, ou dit ce qui change.
+La production automatique du dimanche reste dans le projet « SaaS Gestorent ». Liliane peut tout refaire elle-même depuis le projet « Réseaux Gestorent » : les outils et leurs clés vivent dans `~/Documents/gestorent-nuit/reseaux` sur le Mac (voir `outils/LISEZMOI.md`), sans le dépôt de l'app. Le Mac doit être allumé quand elle refait une vidéo.

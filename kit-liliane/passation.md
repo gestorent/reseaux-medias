@@ -24,7 +24,7 @@ Regroupements qui marchent dans Metricool : LinkedIn + Facebook (image) · Insta
 | 08.12.2026 | En plus : un **Reel court et percutant par jour** (7 à 10 s, accroche dès la 1re seconde), FR + DE, avec une **musique différente** chaque jour de la semaine. |
 | 08.12.2026 | **Styles en rotation** (avatars réalistes, messagerie, chiffre clé, animé…) et **voix variées** : Vivienne seulement de temps en temps. Jamais le même style deux jours de suite pour le même format. |
 | 08.12.2026 | **Vidéo de présentation hebdomadaire** (style H) validée : fond pêche, cartes, voix off d'homme, musique douce, sur les **baux, avis de fixation du loyer initial, calcul des hausses de loyer et formules officielles**. Au moins une fois par semaine. Référence : `exemples-videos/style-h3-baux.mp4`. |
-| 08.12.2026 | À partir du 13.12.2026, **Liliane valide et retravaille** les publications depuis son propre projet Claude. |
+| 08.12.2026 | À partir du 13.12.2026, **Liliane valide, retravaille et peut refaire** les publications depuis le projet Claude « Réseaux Gestorent ». |
 
 ## 3. Le rythme d'une journée (depuis le 08.12.2026)
 
@@ -66,12 +66,12 @@ Règles des avatars et des histoires : personnes fictives, profils variés (âge
 
 ## 6. Qui fait quoi à partir du 13.12.2026
 
-- **La production** (images, voix, vidéos IA, montage) continue de tourner côté Gabriel : elle a besoin de clés et d'outils installés sur son Mac. Chaque dimanche après-midi, le lot de la semaine suivante est déposé dans `../a-publier/` (textes FR + DE) et dans `../medias/` (images, vidéos), puis en **brouillon** dans Metricool.
-- **Toi (Liliane)** : tu relis le lot avec la grille de `../REGLES.md` § 4, tu corriges les textes (directement dans le brouillon Metricool ou dans le fichier du lot), tu demandes ce qui doit être refait, puis tu valides.
-- **Demander une correction de média** (refaire une vidéo, changer une voix, une capture) : écris-la dans `../a-publier/demandes.md` (une ligne par demande : date, jour concerné, ce qui ne va pas). La production la lit et refait le média.
-- **Rien ne part sans validation.**
+Décision de Gabriel du 08.12.2026 : **Liliane peut tout gérer et tout refaire** depuis le projet « Réseaux Gestorent ».
 
-Ce circuit est une proposition à confirmer avec Gabriel (voir `marche-a-suivre-gabriel.md`).
+- **La production automatique du dimanche** continue dans le projet « SaaS Gestorent » : le lot de la semaine suivante est déposé dans `../a-publier/` (textes FR + DE) et `../medias/` (images, vidéos), puis en **brouillon** dans Metricool.
+- **Toi (Liliane)** : tu relis le lot avec la grille de `../REGLES.md` § 4, tu corriges les textes, et tu **fais refaire toi-même** ce qui ne va pas (voix, histoire, Reel, présentation, nouvelle capture) : ton Claude lance les outils sur le Mac, dans `~/Documents/gestorent-nuit/reseaux`, avec les clés de ce dossier (`../outils/LISEZMOI.md`). Puis tu valides et tu programmes.
+- `../a-publier/demandes.md` reste disponible pour garder une trace d'une demande, ou pour la laisser au lot automatique du dimanche suivant.
+- **Rien ne part sans validation.**
 
 ## 7. Pièges déjà rencontrés
 
