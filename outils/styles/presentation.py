@@ -127,9 +127,9 @@ def rendre(gen, total, musique, coupes, voix, OUT):
     for im in gen: ff.stdin.write(im.convert("RGB").tobytes())
     ff.stdin.close(); ff.wait()
     sc = [{"type": "choc", "d": b - a, "fond": "choco", "lignes": {"fr": ["."]}, "logo": False} for a, b in zip(coupes, coupes[1:] + [total])]
-    json.dump({"scenes": sc, "musique": musique}, open(f"{tmp2}/m.json", "w"))
+    json.dump({"scenes": sc, "musique": musique, "impacts": False}, open(f"{tmp2}/m.json", "w"))
     subprocess.run([sys.executable, os.path.join(E.ICI, "..", "reels", "reel.py"), f"{tmp2}/m.json", "fr", CAP, f"{tmp2}/m.mp4"], check=True, capture_output=True)
-    flt = f"[1:a]volume=0.13,atrim=0:{total},lowpass=f=5000[m];[2:a]volume=1.5[v];[m][v]amix=inputs=2:duration=first:normalize=0[a]"
+    flt = f"[1:a]volume=0.18,atrim=0:{total},lowpass=f=6000,afade=t=in:d=0.6[m];[2:a]volume=1.25[v];[m][v]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89[a]"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", muet, "-i", f"{tmp2}/m.mp4", "-i", voix, "-filter_complex", flt, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", OUT], check=True)
     print(OUT, f"{total:.1f} s")
-rendre(gen(), total, "pianopop", [0], voix, OUT)
+rendre(gen(), total, "doux", [0], voix, OUT)

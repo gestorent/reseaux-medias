@@ -268,7 +268,7 @@ def bassesaw(f, d):
     n = int(d * SR); return 0.2 * lp(saw(f, n), 0.08) * env(n, 4)
 def motif(p): return [i for i, c in enumerate(p) if c == "x"]
 
-style = R.get("musique", "house"); BPM = {"house": 124, "synthwave": 100, "trap": 140, "funk": 106, "techno": 130, "pianopop": 118}
+style = R.get("musique", "house"); BPM = {"house": 124, "synthwave": 100, "trap": 140, "funk": 106, "techno": 130, "pianopop": 118, "doux": 84}
 bpm = R.get("bpm", BPM.get(style, 124)); beat = 60 / bpm; st = beat / 4; mesure = 16 * st
 nb = int(math.ceil(total / mesure)) + 1
 for m in range(nb):
@@ -316,7 +316,12 @@ for m in range(nb):
         for i in motif("x..x..x.x..x..x."): [add(piano(mf(x)), t0 + i * st) for x in ch]
         add(0.8 * sub808(mf(ch[0] - 24), mesure * 0.9), t0)
         for i, n_ in zip(motif("x.....x...x....."), [ch[2] + 12, ch[1] + 12, ch[0] + 12]): add(marimba(mf(n_)), t0 + i * st)
-for c in coupes:
+    elif style == "doux":  # fond discret sous une voix off : accords tenus et piano, sans percussion bruitée
+        ch = [[60, 64, 67], [57, 60, 64], [53, 57, 60], [55, 59, 62]][m % 4]
+        add(0.7 * pad([mf(x) for x in ch], mesure), t0)
+        for i in motif("x.......x......."): [add(0.7 * piano(mf(x), 1.6), t0 + i * st) for x in ch]
+        for i, n_ in zip(motif("..x...x...x...x."), [ch[2] + 12, ch[1] + 12, ch[0] + 12, ch[1] + 12]): add(0.35 * piano(mf(n_), 1.0), t0 + i * st)
+for c in (coupes if R.get("impacts", True) else []):
     add(impact(), c)
     if c > 0.4: add(souffle(), c - 0.35)
 fin = int(total * SR); a = a[:fin]; a[-int(0.4 * SR):] *= np.linspace(1, 0, int(0.4 * SR))
