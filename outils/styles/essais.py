@@ -7,11 +7,11 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 ESSAI, OUT = sys.argv[1], sys.argv[2]
-ICI = os.path.dirname(os.path.abspath(__file__)); RES = "/mnt/project-files/reseaux"
-CAP = f"{RES}/histoires/captures"; W, H, FPS = 1080, 1920, 30
+ICI = os.path.dirname(os.path.abspath(__file__)); RES = os.environ.get("RESEAUX", os.path.abspath(os.path.join(ICI, "..", "..", "..")))
+CAP = os.environ.get("CAPTURES", f"{RES}/captures"); W, H, FPS = 1080, 1920, 30
 CHOCO, CREME, TERRA, TERRA_C = (61, 36, 16), (241, 232, 219), (196, 106, 58), (224, 154, 110)
-def inter(n, s): return ImageFont.truetype(f"/usr/share/fonts/opentype/inter/{n}.otf", s)
-def serif(s, it=False): return ImageFont.truetype(os.path.join(ICI, "polices", f"InstrumentSerif-{'Italic' if it else 'Regular'}.woff"), s)
+def inter(n, s): return ImageFont.truetype(os.path.join(ICI, "..", "polices", f"{n}.otf"), s)
+def serif(s, it=False): return ImageFont.truetype(os.path.join(ICI, "..", "polices", f"InstrumentSerif-{'Italic' if it else 'Regular'}.woff"), s)
 def ease(x): x = min(max(x, 0), 1); return 1 - (1 - x) ** 3
 def pop(x):
     x = min(max(x, 0), 1); c = 1.70158; return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2
