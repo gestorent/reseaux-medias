@@ -132,6 +132,7 @@ Les histoires (§ 7) et les Reels (§ 8) **alternent les styles** pour varier le
 | E | Film de lancement sur les vrais écrans (étapes numérotées, curseur, clic) | `essais2.py e` |
 | F | Avatar réaliste + transcription surlignée mot à mot | `essais2.py f` |
 | G | Conversation verticale façon messagerie | `formats.py g` |
+| H | Présentation de l'app, de temps en temps : fond chaud, cartes centrées, sous-titre en pastille, voix off d'homme (Gemini TTS, `tts.py`) et musique douce | `presentation.py` |
 | Histoire | Mini-histoire réaliste en plusieurs plans (§ 7) | `montage-histoire.py` |
 | Choc | Typographie géante, coupes rapides (§ 8) | `reel.py` |
 
