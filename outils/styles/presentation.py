@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Style H : présentation de l'app, fond chaud dégradé, cartes centrées, sous-titre en pastille,
 voix off (Gemini TTS, voix d'homme ou autre que Vivienne) et petite musique douce dessous.
-Usage : presentation.py <dossier> <sortie.mp4>
-Le dossier contient v1.wav … v7.wav (une phrase par plan, voir PHRASES)."""
+Usage : presentation.py <dossier> <sortie.mp4> [programme]
+Le dossier contient v1.wav … vN.wav (une phrase par plan, voir PROGRAMMES)."""
 import os, subprocess, sys, math, tempfile, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import essais2 as E
@@ -11,15 +11,27 @@ from PIL import Image, ImageDraw, ImageFilter
 
 DOS, OUT = sys.argv[1], sys.argv[2]
 CAP = E.CAP
-PHRASES = ["Vous êtes propriétaire. Pas secrétaire.",
-           "Pourtant, chaque loyer se suit encore à la main.",
-           "Voici l'application suisse de gestion locative.",
-           "Déposez un document : l'IA suisse le lit et remplit les champs. Vous validez.",
-           "QR-factures, rappels, décompte de charges : le reste se fait presque sans vous.",
-           "Une location gratuite, sans limite de durée.",
-           "Essayez gratuitement."]
+PROGRAMMES = {
+ "general": [("titre", "Vous êtes propriétaire. Pas secrétaire."),
+             ("papiers", "Pourtant, chaque loyer se suit encore à la main."),
+             ("logo", "Voici l'application suisse de gestion locative."),
+             ("ia", "Déposez un document : l'IA suisse le lit et remplit les champs. Vous validez."),
+             ("suite", "QR-factures, rappels, décompte de charges : le reste se fait presque sans vous."),
+             ("offre", "Une location gratuite, sans limite de durée."),
+             ("fin", "Essayez gratuitement.")],
+ "baux": [("titre", "Vous êtes propriétaire. Pas juriste."),
+          ("papiers", "Pourtant, baux, avis officiels et hausses de loyer se préparent encore à la main."),
+          ("logo", "Voici l'application suisse de gestion locative."),
+          ("baux", "Vos baux à loyer, tous au même endroit, avec leurs avis officiels."),
+          ("fixation", "L'avis de fixation du loyer initial se prépare en trois étapes."),
+          ("hausse", "Une hausse de loyer ? Taux de référence, renchérissement, coûts : le calcul se fait en direct."),
+          ("formules", "La formule officielle est remplie. Vous vérifiez, puis vous l'envoyez."),
+          ("offre", "Une location gratuite, sans limite de durée."),
+          ("fin", "Essayez gratuitement.")]}
+PROG = sys.argv[3] if len(sys.argv) > 3 else "general"
+SEQ = [k for k, _ in PROGRAMMES[PROG]]; PHRASES = [p for _, p in PROGRAMMES[PROG]]; NP = len(SEQ)
 def duree(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
-D = [duree(f"{DOS}/v{i + 1}.wav") + 0.45 for i in range(7)]; D[-1] += 1.6
+D = [duree(f"{DOS}/v{i + 1}.wav") + 0.45 for i in range(NP)]; D[-1] += 1.6
 
 # fond : dégradé pêche qui respire doucement
 yy, xx = [a.astype("float32") for a in __import__("numpy").mgrid[0:H, 0:W]]
@@ -54,18 +66,26 @@ def papier(k):
 
 DOCS = cap("documents-carte-fr.png", None, 940); DEC = cap("decompte-carte-fr.png", None, 900); LOY = cap("loyers-fr.png", (1300, 170, 2390, 1260), 760)
 DASH = cap("dashboard-fr.png", None, 1500).filter(ImageFilter.GaussianBlur(6))
+def pastille(im, s, fondc, cx, cy, tt):
+    f = inter("Inter-Bold", 40); w = tl(s, f); c = Image.new("RGBA", (int(w) + 70, 84)); dd = ImageDraw.Draw(c)
+    dd.rounded_rectangle((0, 0, w + 69, 83), 42, fill=fondc + (255,)); dd.text((35, 42), s, font=f, fill="white", anchor="lm")
+    coller(im, c, cx, cy, pop(tt / 0.3) if tt < 0.3 else 1)
+BAUXL = cap("bail-liste-fr.png", (520, 180, 1900, 1150), 960); BAUXF = cap("bail-fiche-fr.png", (520, 180, 2370, 720), 960)
+FIX = cap("avis-fixation-fr.png", (330, 160, 1550, 1080), 980); HAU1 = cap("hausse-calcul-fr.png", (330, 100, 2080, 1160), 1000)
+HAU2 = cap("hausse-calcul-detail-fr.png", (370, 470, 1500, 840), 1000); FICHE = cap("bail-fiche-fr.png", (520, 180, 2370, 720), 960)
+BOUTONS = cap("bail-fiche-fr.png", (1200, 330, 2370, 430), 1000)
 def plan(k, t, T):
-    im = fd(T)
-    if k == 0:
+    im = fd(T); K = SEQ[k]
+    if K == "titre":
         l1 = mixte([("Vous êtes", inter("InterDisplay-Medium", 74), CHOCO)], CHOCO); coller(im, l1, W / 2, 780 + 30 * (1 - ease(t / 0.4)), 1, ease(t / 0.4))
         l2 = mixte([("propriétaire.", inter("InterDisplay-Black", 150), TERRA)], TERRA); coller(im, l2, W / 2, 910, 0.8 + 0.2 * (pop((t - 0.2) / 0.35) if t < 0.55 else 1), ease((t - 0.2) / 0.3))
-    elif k == 1:
+    elif K == "papiers":
         for j, (dx, rot) in enumerate([(-170, -9), (0, 3), (170, 11)]):
             tj = t - j * 0.25
             if tj > 0: p = papier(j).rotate(rot, expand=True, resample=Image.BICUBIC); coller(im, p, W / 2 + dx, 860 + 80 * (1 - ease(tj / 0.4)), 1, ease(tj / 0.3))
         if t > 1.2:
             d = ImageDraw.Draw(im); f = inter("InterDisplay-Black", 64); d.text((W / 2, 1300), "à la main", font=f, fill=CHOCO + (int(255 * ease((t - 1.2) / 0.3)),), anchor="mm")
-    elif k == 2:
+    elif K == "logo":
         bg = DASH.copy(); bg.putalpha(150); coller(im, arrondi(bg, 40), W / 2, 860, 1.0 + 0.03 * t)
         ov = Image.new("RGBA", (W, H), (60, 36, 18, 90)); im.alpha_composite(ov)
         lg = logo(560); pl = arrondi(Image.new("RGBA", (lg.size[0] + 120, lg.size[1] + 90), (255, 255, 255, 250)), 40); pl.alpha_composite(lg, (60, 45))
@@ -73,7 +93,7 @@ def plan(k, t, T):
         if t > 0.6:
             f = inter("Inter-SemiBold", 44); s = "La gestion locative en Suisse"; w = tl(s, f); c = Image.new("RGBA", (int(w) + 70, 90)); dd = ImageDraw.Draw(c)
             dd.rounded_rectangle((0, 0, w + 69, 89), 45, fill=(255, 250, 244, 245)); dd.text((35, 45), s, font=f, fill=CHOCO, anchor="lm"); coller(im, c, W / 2, 1010, 1, ease((t - 0.6) / 0.3))
-    elif k == 3:
+    elif K == "ia":
         a = ease(t / 0.4); coller(im, carte(DOCS), W / 2, 860 + 60 * (1 - a), 0.96 + 0.04 * a + 0.01 * t, a)
         if t > 1.0:  # pastille « lu par l'IA suisse »
             f = inter("Inter-Bold", 38); s = "IA suisse · lu et rempli"; w = tl(s, f); c = Image.new("RGBA", (int(w) + 70, 80)); dd = ImageDraw.Draw(c)
@@ -81,7 +101,7 @@ def plan(k, t, T):
         if t > 2.6:
             f = inter("Inter-Bold", 38); s = "✓ Vous validez"; w = tl(s, f); c = Image.new("RGBA", (int(w) + 70, 80)); dd = ImageDraw.Draw(c)
             dd.rounded_rectangle((0, 0, w + 69, 79), 40, fill=(60, 130, 80, 255)); dd.text((35, 40), s, font=f, fill="white", anchor="lm"); coller(im, c, W / 2 - 200, 1150, pop((t - 2.6) / 0.3) if t < 2.9 else 1)
-    elif k == 4:
+    elif K == "suite":
         sl = [(LOY, -150, 760, -5), (DEC, 120, 980, 4)]
         for j, (img, dx, y, rot) in enumerate(sl):
             tj = t - j * 0.9
@@ -92,11 +112,30 @@ def plan(k, t, T):
                 f = inter("Inter-Bold", 40); w = tl(s, f); c = Image.new("RGBA", (int(w) + 70, 84)); dd = ImageDraw.Draw(c)
                 dd.rounded_rectangle((0, 0, w + 69, 83), 42, fill=(255, 250, 244, 250), outline=TERRA_C + (255,), width=3); dd.text((35, 42), s, font=f, fill=CHOCO, anchor="lm")
                 coller(im, c, 120 + c.size[0] / 2, 380 + j * 100, pop(tj / 0.3) if tj < 0.3 else 1)
-    elif k == 5:
+    elif K == "offre":
         c = arrondi(Image.new("RGBA", (900, 520), (255, 255, 255, 255)), 40); d = ImageDraw.Draw(c)
         d.text((450, 170), "Une location", font=inter("InterDisplay-Black", 84), fill=CHOCO, anchor="mm"); d.text((450, 270), "gratuite", font=inter("InterDisplay-Black", 84), fill=TERRA, anchor="mm")
         f = inter("Inter-SemiBold", 40); s = "sans limite de durée"; w = tl(s, f); d.rounded_rectangle((450 - w / 2 - 30, 350, 450 + w / 2 + 30, 420), 35, fill=(250, 226, 208)); d.text((450, 385), s, font=f, fill=TERRA, anchor="mm")
         coller(im, ombre(c, 40, a=70), W / 2, 880 + 50 * (1 - ease(t / 0.4)), 1, ease(t / 0.35))
+    elif K == "baux":
+        a = ease(t / 0.4); coller(im, carte(BAUXL), W / 2, 640 + 60 * (1 - a), 1, a)
+        tb = t - 1.3
+        if tb > 0: b = carte(BAUXF).rotate(-2, expand=True, resample=Image.BICUBIC); coller(im, b, W / 2, 1230 + 60 * (1 - ease(tb / 0.4)), 1, ease(tb / 0.3))
+    elif K == "fixation":
+        a = ease(t / 0.4); coller(im, carte(FIX), W / 2, 860 + 60 * (1 - a), 0.97 + 0.03 * a + 0.01 * t, a)
+        if t > 1.0: pastille(im, "Étape 1 sur 3", TERRA, W / 2 + 230, 520, t - 1.0)
+    elif K == "hausse":
+        a = ease(t / 0.4); coller(im, carte(HAU1), W / 2, 640 + 60 * (1 - a), 1, a)
+        tb = t - 1.6
+        if tb > 0: coller(im, carte(HAU2), W / 2, 1200 + 50 * (1 - ease(tb / 0.4)), 1.0, ease(tb / 0.3))
+        if t > 3.2: pastille(im, "Loyer justifié calculé", (60, 130, 80), W / 2, 1440, t - 3.2)
+    elif K == "formules":
+        a = ease(t / 0.4); coller(im, carte(FICHE), W / 2, 640 + 60 * (1 - a), 1, a)
+        if t > 0.3: coller(im, carte(BOUTONS, 24), W / 2, 1000 + 40 * (1 - ease((t - 0.3) / 0.4)), 1, ease((t - 0.3) / 0.3))
+        for j, s_ in enumerate(["Avis de fixation", "Avis de hausse", "Résiliation"]):
+            tj = t - 0.5 - j * 0.45
+            if tj > 0: pastille(im, s_, TERRA if j == 0 else CHOCO, W / 2, 1180 + j * 95, tj)
+        if t > 2.4: pastille(im, "✓ Vous vérifiez et envoyez", (60, 130, 80), W / 2, 1480, t - 2.4)
     else:
         c = arrondi(Image.new("RGBA", (900, 560), (255, 255, 255, 255)), 40); d = ImageDraw.Draw(c); lg = logo(520); c.alpha_composite(lg, (190, 90))
         d.text((450, 300), "Essayez gratuitement", font=inter("InterDisplay-Bold", 66), fill=CHOCO, anchor="mm")
@@ -104,7 +143,7 @@ def plan(k, t, T):
         d.text((450, 440), "gestorent.ch", font=inter("Inter-SemiBold", 52), fill=TERRA, anchor="mm")
         coller(im, ombre(c, 40, a=70), W / 2, 880, 0.94 + 0.06 * ease(t / 0.4), ease(t / 0.3))
         d2 = ImageDraw.Draw(im); d2.text((W / 2, 1800), "Voix off générée par IA", font=inter("Inter-Regular", 28), fill=(140, 110, 90), anchor="mm")
-    if k < 6: legende(im, PHRASES[k], t)
+    if K != "fin": legende(im, PHRASES[k], t)
     return im
 
 def gen():
@@ -113,11 +152,11 @@ def gen():
         for i in range(int(dk * FPS)):
             t = i / FPS; yield plan(k, t, T + t)
         T += dk
-total = sum(D); coupes = [sum(D[:k]) for k in range(7)]
+total = sum(D); coupes = [sum(D[:k]) for k in range(NP)]
 # voix : chaque phrase posée au début de son plan
 tmp = tempfile.mkdtemp(); voix = f"{tmp}/voix.wav"
-ins = sum([["-i", f"{DOS}/v{i + 1}.wav"] for i in range(7)], [])
-flt = "".join(f"[{i}:a]adelay={int((coupes[i] + 0.15) * 1000)}|{int((coupes[i] + 0.15) * 1000)}[a{i}];" for i in range(7)) + "".join(f"[a{i}]" for i in range(7)) + f"amix=inputs=7:normalize=0,apad,atrim=0:{total}[v]"
+ins = sum([["-i", f"{DOS}/v{i + 1}.wav"] for i in range(NP)], [])
+flt = "".join(f"[{i}:a]adelay={int((coupes[i] + 0.15) * 1000)}|{int((coupes[i] + 0.15) * 1000)}[a{i}];" for i in range(NP)) + "".join(f"[a{i}]" for i in range(NP)) + f"amix=inputs={NP}:normalize=0,apad,atrim=0:{total}[v]"
 subprocess.run(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", flt, "-map", "[v]", "-ac", "1", voix], check=True)
 # rendre() de essais2 mixe la voix (8 s par défaut) : on lui passe une voix déjà calée sur toute la durée
 E_rendre_src = E.rendre
