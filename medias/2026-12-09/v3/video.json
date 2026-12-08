@@ -1,0 +1,20 @@
+{
+ "style": "d",
+ "musique": "pianopop",
+ "avatar": "plans/avatar-{L}.mp4",
+ "cadrage": [40, 250, 1040, 1290],
+ "nom": "Monique",
+ "role": {"fr": "Présentatrice virtuelle · IA", "de": "Virtuelle Moderatorin · KI"},
+ "texte": {"fr": "Pointer chaque loyer sur les relevés, ligne par ligne ? Plus besoin : l'application lit le relevé de votre banque.",
+           "de": "Jede Miete auf dem Kontoauszug abhaken? Nicht mehr nötig: Die App liest den Auszug Ihrer Bank."},
+ "chiffre": "0",
+ "chiffre_moment": 0.5,
+ "chiffre_lignes": {"fr": ["ligne à pointer", "à la main."], "de": ["Zeilen von Hand", "abhaken."]},
+ "pastilles": {"fr": ["Relevé bancaire", "Loyers", "Rappels"], "de": ["Kontoauszug", "Mieten", "Mahnungen"]},
+ "capture": {"image": "rapprochement-{L}.png", "zone": [1060, 690, 2370, 1260], "surligne": [2060, 760, 2290, 1260]},
+ "capture_texte": {"fr": [["Chaque loyer est ", "reconnu."], "Et s'il manque, le rappel est prêt."],
+                   "de": [["Jede Miete wird ", "erkannt."], "Und fehlt sie, ist die Mahnung bereit."]},
+ "offre": {"fr": ["Gratuit pour 1 location", "sans limite de durée", "Données hébergées en Suisse"],
+           "de": ["Gratis für 1 Vermietung", "ohne zeitliche Begrenzung", "Daten in der Schweiz gehostet"]},
+ "lien": {"fr": "gestorent.ch", "de": "gestorent.ch/de"}
+}

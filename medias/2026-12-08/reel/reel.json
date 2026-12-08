@@ -1,0 +1,52 @@
+{
+ "scenes": [
+  {
+   "type": "choc",
+   "d": 1.8,
+   "fond": "terra",
+   "lignes": {
+    "fr": [
+     "QR-FACTURES",
+     "DE LOYER",
+     "EN *1 CLIC.*"
+    ],
+    "de": [
+     "QR-RECHNUNGEN",
+     "FÜR DIE MIETE",
+     "MIT *1 KLICK.*"
+    ]
+   }
+  },
+  {
+   "type": "capture",
+   "d": 2.8,
+   "fond": "creme",
+   "image": "loyers-{L}.png",
+   "zone": [
+    1300,
+    170,
+    2390,
+    1260
+   ],
+   "surligne": [
+    2170,
+    190,
+    2355,
+    275
+   ],
+   "titre": {
+    "fr": "Tous les loyers du mois|*générés d'un coup.*",
+    "de": "Alle Mieten des Monats|*auf einen Schlag.*"
+   }
+  },
+  {
+   "type": "fin",
+   "d": 2.6,
+   "fond": "choco",
+   "offre": {
+    "fr": "Gratuit pour 1 location|sans limite de durée|QR-factures comprises",
+    "de": "Gratis für 1 Vermietung|ohne zeitliche Begrenzung|QR-Rechnungen inklusive"
+   }
+  }
+ ]
+}

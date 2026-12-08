@@ -99,3 +99,46 @@ Chaque post est écrit pour être trouvé, pas seulement lu.
 5. Notification à Gabriel avec le lot de 7 jours ; programmation seulement après son OK (il peut valider le lot entier ou jour par jour).
 6. Après publication : ligne ajoutée à `journal.json` (date, réseaux, langue, thème, angle, texte, médias, URL Metricool).
 7. Accord permanent de Gabriel (06.12.2026) : la voix Azure Vivienne peut être générée par un agent pour toutes les vidéos des réseaux sociaux, sans redemander à chaque lot.
+
+## 7. Histoires vidéo générées par IA (décision de Gabriel du 07.12.2026)
+
+- **Scène d'ambiance, jamais un témoignage** : le personnage ne dit jamais « j'utilise Gestorent » et ne porte pas de nom présenté comme celui d'une cliente. Il ne parle à l'écran que dans les styles « présentateur virtuel » du § 10 (D, F), étiqueté comme tel. Voix : voir § 10 (Vivienne n'est plus la seule voix).
+- **Mention IA obligatoire** : « Scène fictive · IA » / « Fiktive Szene · KI » à l'écran pendant les plans, et « Scène fictive générée par IA » sur l'image de fin ; activer aussi l'étiquette « contenu généré par IA » de TikTok, Instagram et YouTube quand Metricool le permet.
+- **Jamais d'interface inventée** : tout écran de l'app est une vraie capture du compte démo, dans la langue de la vidéo, incrustée au montage ; les textes de notification reprennent mot pour mot `messages/fr.json` / `messages/de.json`.
+- **Chaque jour une histoire et des personnages différents** (décision de Gabriel du 07.12.2026) : femmes, hommes, couples, personnes âgées, jeunes propriétaires ; un portrait de référence par histoire (`omni.py portrait`), jamais deux jours de suite le même profil ni le même thème. Le but est de donner envie d'utiliser l'app. Enfants filmés de dos ou de loin ; aucune personne réelle reconnaissable.
+- **Sept histoires par semaine**, produites avec le lot du dimanche et validées par Gabriel en même temps ; publiées un soir chacune, FR puis DE, sur tous les réseaux (Reel Instagram et Facebook, TikTok, Short YouTube, LinkedIn, texte sur la fiche Google), titre et description selon le § 5 ter.
+- Captures : écran rempli seulement ; un écran vide ou un bandeau « Lecture seule » se recadre ou se remplace.
+- Une reprise au plus par plan ; secondes générées notées au journal (`secondes_ia`).
+
+
+## 8. Reels « choc » quotidiens (décision de Gabriel du 07.12.2026)
+
+- **En plus** du post du jour et de l'histoire du soir : un Reel court (7 à 10 s), percutant dès la première image, qui donne envie de cliquer. Chaque jour, FR et DE, sur Reel Instagram et Facebook, TikTok, Short YouTube et LinkedIn.
+- Typographie géante et animée, coupes rapides au rythme, vraie capture du compte démo (même règle qu'au § 7), logo et `gestorent.ch` sur l'image finale. Thèmes et angles différents chaque jour, sans répéter l'histoire du même soir.
+- Montage par `outils/reels/reel.py` (aucun coût d'IA). Si un plan généré par IA y entre, la mention IA du § 7 s'applique.
+
+## 9. Lot du dimanche : tout le contenu de la semaine (décision de Gabriel du 07.12.2026)
+
+Chaque **dimanche**, tout le contenu de la semaine suivante (lundi → dimanche) est **produit en entier** puis soumis à Gabriel pour une validation groupée : les 7 posts du jour (visuel + vidéo, § 6), les **7 histoires vidéo** (§ 7) et les **7 Reels choc** (§ 8), en FR et en DE. Rien n'est programmé dans Metricool avant son OK.
+
+## 10. Styles vidéo en rotation et voix variées (décision de Gabriel du 08.12.2026)
+
+Les histoires (§ 7) et les Reels (§ 8) **alternent les styles** pour varier le fil ; jamais le même style deux jours de suite pour le même format, et l'histoire et le Reel d'un même jour n'utilisent pas le même style. Outils : `outils/styles/` (essais de référence dans `/mnt/project-files/reseaux/styles/essai-*.mp4`).
+
+| Style | Description | Outil |
+|---|---|---|
+| A | Animé 3D (personnage animé), à utiliser **parfois** seulement | `essais.py a` |
+| B | Scène filmée dans un cadre stylé + gros chiffre clé + pastilles | `essais.py b` |
+| C | Motion graphics (formes, icône, typographie) | `essais.py c` |
+| D | Avatar réaliste face caméra dans un cadre, chiffre clé, bandeau nom | `formats.py d` |
+| E | Film de lancement sur les vrais écrans (étapes numérotées, curseur, clic) | `essais2.py e` |
+| F | Avatar réaliste + transcription surlignée mot à mot | `essais2.py f` |
+| G | Conversation verticale façon messagerie | `formats.py g` |
+| H | Présentation de l'app (validée par Gabriel le 08.12.2026, référence `/mnt/project-files/reseaux/styles/essai-h3-baux.mp4`), au moins une fois par semaine : fond chaud, cartes centrées, sous-titre en pastille, voix off d'homme (Gemini TTS, `tts.py`) et musique douce | `presentation.py <dossier-voix> <sortie> <general\|baux>` (programmes à compléter) |
+| Histoire | Mini-histoire réaliste en plusieurs plans (§ 7) | `montage-histoire.py` |
+| Choc | Typographie géante, coupes rapides (§ 8) | `reel.py` |
+
+- **Avatars** : personnes fictives générées par IA (`omni.py`), réalistes, profils variés (âge, genre), bandeau « Présentatrice / Présentateur virtuel · IA » (DE « Virtuelle Moderatorin / Virtueller Moderator · KI ») visible tout le temps qu'il parle. Il parle en présentateur, jamais en client ; jamais « j'utilise », jamais de chiffre client. Une conversation de messagerie porte « Conversation fictive » / « Fiktiver Chat ».
+- **Voix variées** : ne pas utiliser tout le temps la voix des vidéos d'aide (Vivienne). Alterner la voix propre de l'avatar (générée avec la vidéo, FR et DE), d'autres voix, ou musique seule. La voix d'un avatar ne prononce pas « Gestorent » (le nom s'affiche à l'écran) ; Vivienne reste la voix quand le nom doit être prononcé.
+- **Sujets des vidéos de présentation (style H et autres présentations, décision de Gabriel du 08.12.2026)** : ne pas montrer que loyers, rapprochement et décompte. Faire tourner aussi les **baux à loyer**, les **avis de fixation du loyer initial**, le **calcul des hausses de loyer** (taux de référence, IPC, coûts) et **toutes les formules officielles** que l'app propose (avis de hausse, avis de défauts, etc.), avec les vraies captures du compte démo dans la langue de la vidéo. Rester factuel : l'app prépare la formule, le propriétaire la vérifie et l'envoie ; aucune promesse juridique.
+- Le style et la voix utilisés sont notés au journal (`style`, `voix`) pour ne pas répéter.

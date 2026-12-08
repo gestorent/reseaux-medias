@@ -1,0 +1,19 @@
+{
+ "style": "g",
+ "musique": "synthwave",
+ "contact": {"fr": "Nadia (associée)", "de": "Nadia (Partnerin)"},
+ "mention": {"fr": "Conversation fictive", "de": "Fiktiver Chat"},
+ "capture": {"image": "dashboard-{L}.png", "zone": [990, 600, 2350, 1200]},
+ "duree_conversation": 8.2,
+ "messages": [
+  {"t": 0.3, "cote": "g", "texte": {"fr": "Tu peux m'envoyer le fichier Excel des loyers ?", "de": "Kannst du mir die Excel-Liste der Mieten schicken?"}},
+  {"t": 1.7, "cote": "d", "texte": {"fr": "Plus d'Excel. Regarde :", "de": "Kein Excel mehr. Schau:"}},
+  {"t": 2.8, "cote": "d", "type": "capture"},
+  {"t": 4.3, "cote": "d", "texte": {"fr": "Tout le parc, sur un seul écran.", "de": "Das ganze Portfolio, auf einem Bildschirm."}},
+  {"t": 5.9, "cote": "g", "texte": {"fr": "Ah, c'est beaucoup plus clair !", "de": "Wow, viel übersichtlicher!"}}
+ ],
+ "reaction": {"message": 4, "t": 6.6},
+ "offre": {"fr": ["Tout votre parc", "sur un seul écran", "Gratuit pour 1 location, sans limite de durée"],
+           "de": ["Ihr ganzes Portfolio", "auf einem Bildschirm", "Gratis für 1 Vermietung, ohne zeitliche Begrenzung"]},
+ "lien": {"fr": "gestorent.ch", "de": "gestorent.ch/de"}
+}

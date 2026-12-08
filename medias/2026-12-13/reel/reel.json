@@ -1,0 +1,53 @@
+{
+ "scenes": [
+  {
+   "type": "choc",
+   "d": 1.8,
+   "fond": "choco",
+   "lignes": {
+    "fr": [
+     "TAUX FIXE.",
+     "*SARON.*",
+     "ÉCHÉANCE ?"
+    ],
+    "de": [
+     "FESTZINS.",
+     "*SARON.*",
+     "FÄLLIGKEIT?"
+    ]
+   }
+  },
+  {
+   "type": "capture",
+   "d": 2.8,
+   "fond": "creme",
+   "image": "hypotheques-tranches-{L}.png",
+   "zone": [
+    1050,
+    500,
+    2400,
+    1200
+   ],
+   "surligne": [
+    1530,
+    690,
+    2350,
+    1030
+   ],
+   "titre": {
+    "fr": "Chaque tranche suivie,|*taux et échéance.*",
+    "de": "Jede Tranche im Blick,|*Zins und Fälligkeit.*"
+   }
+  },
+  {
+   "type": "fin",
+   "d": 2.6,
+   "fond": "terra",
+   "offre": {
+    "fr": "CHF 99.– / mois|pour les petits|gestionnaires immobiliers|50 locations comprises",
+    "de": "CHF 99.– / Monat|für kleine|Immobilienverwalter|50 Vermietungen inbegriffen"
+   }
+  }
+ ],
+ "musique": "techno"
+}
