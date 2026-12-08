@@ -6,4 +6,6 @@ Médias publics des publications Gestorent sur les réseaux sociaux (Metricool l
 - `journal.json` : ce qui a été publié, pour ne pas se répéter.
 - `medias/AAAA-MM-JJ/` : images et vidéos, une version par langue.
 
+- `kit-liliane/` : kit de passation pour Liliane (historique, charte, logos, captures du compte démo, fonctions de l'app, instructions de projet Claude).
+
 Aucune donnée réelle de client, aucun secret.
