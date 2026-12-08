@@ -10,7 +10,6 @@ import json, math, os, re, subprocess, sys, tempfile
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-ESSAI, OUT = sys.argv[1], sys.argv[2]
 ICI = os.path.dirname(os.path.abspath(__file__)); RES = "/mnt/project-files/reseaux"
 CAP = f"{RES}/histoires/captures"; AV = f"{RES}/styles/avatars/plans"; W, H, FPS = 1080, 1920, 30
 CHOCO, CREME, TERRA, TERRA_C = (61, 36, 16), (241, 232, 219), (196, 106, 58), (224, 154, 110)
@@ -268,20 +267,24 @@ def essai_g():
         for i in range(int(2.8 * FPS)): yield fin_carte(i / FPS, offre, CREME)
     return gen(), total_c + 2.8, "pianopop", [0, total_c], None
 
-gen, total, musique, coupes, voix = {"d": essai_d, "e": essai_e, "f": essai_f, "g": essai_g}[ESSAI]()
-tmp = tempfile.mkdtemp(); muet = f"{tmp}/v.mp4"
-ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                       "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", muet], stdin=subprocess.PIPE)
-for im in gen: ff.stdin.write(im.convert("RGB").tobytes())
-ff.stdin.close(); ff.wait()
-sc = [{"type": "choc", "d": b - a, "fond": "choco", "lignes": {"fr": ["."]}, "logo": False} for a, b in zip(coupes, coupes[1:] + [total])]
-json.dump({"scenes": sc, "musique": musique}, open(f"{tmp}/m.json", "w"))
-subprocess.run([sys.executable, os.path.join(ICI, "..", "reels", "reel.py"), f"{tmp}/m.json", "fr", CAP, f"{tmp}/m.mp4"], check=True, capture_output=True)
-if voix:  # voix de l'avatar devant, musique basse dessous pendant qu'il parle
-    flt = f"[1:a]volume=0.22,atrim=0:{total}[m];[2:a]atrim=0:8,apad,atrim=0:{total},volume=1.6[v];[m][v]amix=inputs=2:duration=first:normalize=0[a]"
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", muet, "-i", f"{tmp}/m.mp4", "-i", voix, "-filter_complex", flt, "-map", "0:v", "-map", "[a]",
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", OUT], check=True)
-else:
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", muet, "-i", f"{tmp}/m.mp4", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac",
-                    "-b:a", "192k", "-af", "volume=0.8", "-shortest", "-movflags", "+faststart", OUT], check=True)
-print(OUT, f"{total:.1f} s")
+def rendre(gen, total, musique, coupes, voix, OUT, langue="fr"):
+    tmp = tempfile.mkdtemp(); muet = f"{tmp}/v.mp4"
+    ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                           "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", muet], stdin=subprocess.PIPE)
+    for im in gen: ff.stdin.write(im.convert("RGB").tobytes())
+    ff.stdin.close(); ff.wait()
+    sc = [{"type": "choc", "d": b - a, "fond": "choco", "lignes": {"fr": ["."], "de": ["."]}, "logo": False} for a, b in zip(coupes, coupes[1:] + [total])]
+    json.dump({"scenes": sc, "musique": musique}, open(f"{tmp}/m.json", "w"))
+    subprocess.run([sys.executable, os.path.join(ICI, "..", "reels", "reel.py"), f"{tmp}/m.json", "fr", CAP, f"{tmp}/m.mp4"], check=True, capture_output=True)
+    if voix:  # voix de l'avatar devant, musique basse dessous pendant qu'il parle
+        flt = f"[1:a]volume=0.22,atrim=0:{total}[m];[2:a]atrim=0:8,apad,atrim=0:{total},volume=1.6[v];[m][v]amix=inputs=2:duration=first:normalize=0[a]"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", muet, "-i", f"{tmp}/m.mp4", "-i", voix, "-filter_complex", flt, "-map", "0:v", "-map", "[a]",
+                        "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", OUT], check=True)
+    else:
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", muet, "-i", f"{tmp}/m.mp4", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac",
+                        "-b:a", "192k", "-af", "volume=0.8", "-shortest", "-movflags", "+faststart", OUT], check=True)
+    print(OUT, f"{total:.1f} s")
+
+if __name__ == "__main__":
+    ESSAI, OUT = sys.argv[1], sys.argv[2]
+    rendre(*{"d": essai_d, "e": essai_e, "f": essai_f, "g": essai_g}[ESSAI](), OUT)

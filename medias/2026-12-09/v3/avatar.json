@@ -1,0 +1,17 @@
+{
+ "references": [
+  "ref.png"
+ ],
+ "plans": [
+  {
+   "id": "avatar-fr",
+   "duree": 8,
+   "prompt": "Photorealistic webcam-style vertical video, static camera, soft window light, cozy chalet-style living room. Only the woman from the reference image is in the shot, alone (short silver hair, glasses, teal cardigan, about 68 years old), sitting at a wooden table. She speaks directly to the camera, warm and confident, with natural small hand gestures, lips perfectly synchronized. She says exactly, in standard French with a neutral accent: \"Pointer chaque loyer sur les relevés, ligne par ligne ? Plus besoin : l'application lit le relevé de votre banque.\" Only her voice and a quiet room tone, no music. Keep the exact same face, hair and clothes as the woman in the reference image. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "id": "avatar-de",
+   "duree": 8,
+   "prompt": "Photorealistic webcam-style vertical video, static camera, soft window light, cozy chalet-style living room. Only the woman from the reference image is in the shot, alone (short silver hair, glasses, teal cardigan, about 68 years old), sitting at a wooden table. She speaks directly to the camera, warm and confident, with natural small hand gestures, lips perfectly synchronized. She says exactly, in standard Swiss High German (Hochdeutsch) with a clear neutral accent: \"Jede Miete auf dem Kontoauszug abhaken? Nicht mehr nötig: Die App liest den Auszug Ihrer Bank.\" Only her voice and a quiet room tone, no music. Keep the exact same face, hair and clothes as the woman in the reference image. No on-screen text, no subtitles, no logos."
+  }
+ ]
+}
