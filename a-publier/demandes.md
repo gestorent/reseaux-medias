@@ -13,3 +13,7 @@ Une ligne par demande (la plus récente en bas). La production lit ce fichier et
 | 13.12.2026 | Mardi · Reel FR et DE (15.12) | Capture illisible, première bulle, offre | Gros plan des loyers encaissés, nouvelle bulle, offre gratuite (-v2) | ☑ |
 | 13.12.2026 | Mardi · histoire FR et DE (15.12) | Sous-titres qui débordent, capture mal recadrée, voix trop courte | Sous-titres raccourcis et recalés, capture nette, phrase finale, nouvel écran final (-v2) | ☑ |
 | 13.12.2026 | Vendredi · histoire DE (18.12) | Sous-titre qui déborde au début | Sous-titres raccourcis et recalés (-v2) | ☑ |
+| 13.12.2026 | Mercredi · vidéo de la publication FR et DE (16.12) | Écrans et voix à revoir | Nouveaux écrans et nouvelle voix (-v2) | ☑ |
+| 13.12.2026 | Mercredi · histoire FR et DE (16.12) | Trop longue (38 s), deux écrans de fin | Découpage resserré à 29 s, condition des cantons, écran final unique (-v2) | ☑ |
+| 13.12.2026 | Jeudi · Reel FR et DE (17.12) | Offre de l'écran final | Offre gratuite pour 1 location (-v2) | ☑ |
+| 13.12.2026 | Jeudi · histoire FR et DE (17.12) | Offre de l'écran final, « d'un clic », durée DE | Offre Business, « sur un écran », moins de 30 s (-v2) | ☑ |
