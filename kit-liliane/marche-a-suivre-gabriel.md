@@ -11,4 +11,4 @@ Il n'est pas relié au dépôt de l'app (`gestorent-app`).
 
 ## Le circuit
 
-La production automatique du dimanche reste dans le projet « SaaS Gestorent ». Liliane peut tout refaire elle-même depuis le projet « Réseaux Gestorent » : les outils et leurs clés vivent dans `~/Documents/gestorent-nuit/reseaux` sur le Mac (voir `outils/LISEZMOI.md`), sans le dépôt de l'app. Le Mac doit être allumé quand elle refait une vidéo.
+La production automatique (lundi soir, lot du mercredi au mardi prêt le mardi avant 8:00) reste dans le projet « SaaS Gestorent ». Liliane peut tout refaire elle-même depuis le projet « Réseaux Gestorent » : les outils et leurs clés vivent dans `~/Documents/gestorent-nuit/reseaux` sur le Mac (voir `outils/LISEZMOI.md`), sans le dépôt de l'app. Le Mac doit être allumé quand elle refait une vidéo.

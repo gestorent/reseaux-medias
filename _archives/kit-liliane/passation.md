@@ -18,6 +18,7 @@ Regroupements qui marchent dans Metricool : LinkedIn + Facebook (image) · Insta
 | 24.10.2026 | Première vidéo de présentation (45 s et Short) publiée sur tous les réseaux. Message : « 2 h de gestion par mois ramenées à 10 min ». Interdits posés : pas de ®, jamais « régie » ni « gérance » pour décrire Gestorent, aucun chiffre client ni avis, aucune promesse juridique, 2 émojis au plus. |
 | 06.12.2026 | Metricool choisi et relié aux 6 réseaux. Règles écrites dans `REGLES.md` (rôles, grille de relecture, formats). Premier post « Vos loyers suivis, sans tableur ». |
 | 06.12.2026 | **Une publication par jour**, 7 jours sur 7, dès le 07.12, FR + DE. Le contenu se produit **par lot de 7 jours** (lundi → dimanche) et se **valide en une fois le dimanche** pour la semaine suivante. |
+| 14.12.2026 | Lot de 7 jours **du mercredi au mardi**, produit le **lundi soir** (19:54), prêt le **mardi avant 8:00**, validé par Liliane le **mardi**. Transition : mini-lot 21 → 22.12, puis 23 → 29.12. |
 | 06.12.2026 | Chaque jour a son image ET sa vidéo 9:16 (voix off « Vivienne », la voix des vidéos d'aide). Gabriel veut tout voir produit avant de valider, vidéos comprises. Zéro geste manuel pour lui dans la chaîne. |
 | 07.12.2026 | En plus : une **histoire vidéo réaliste par soir** (scène fictive générée par IA, personnages différents chaque jour, mention IA obligatoire). Jamais un faux témoignage. |
 | 07.12.2026 | Retour sur la première série : **varier davantage les histoires** (pas toujours « papiers → écran → loisirs ») et **présenter tous les abonnements et toutes les fonctions**, pas seulement l'essai de 30 jours (voir § 4 et `fonctions-app.md`). |
@@ -68,9 +69,9 @@ Règles des avatars et des histoires : personnes fictives, profils variés (âge
 
 Décision de Gabriel du 08.12.2026 : **Liliane peut tout gérer et tout refaire** depuis le projet « Réseaux Gestorent ».
 
-- **La production automatique du dimanche** continue dans le projet « SaaS Gestorent » : le lot de la semaine suivante est déposé dans `../a-publier/` (textes FR + DE) et `../medias/` (images, vidéos), puis en **brouillon** dans Metricool.
+- **La production automatique du lundi soir** (lot du mercredi au mardi, validé le mardi, depuis le 14.12.2026) continue dans le projet « SaaS Gestorent » : le lot de la semaine suivante est déposé dans `../a-publier/` (textes FR + DE) et `../medias/` (images, vidéos), puis en **brouillon** dans Metricool.
 - **Toi (Liliane)** : tu relis le lot avec la grille de `../REGLES.md` § 4, tu corriges les textes, et tu **fais refaire toi-même** ce qui ne va pas (voix, histoire, Reel, présentation, nouvelle capture) : ton Claude lance les outils sur le Mac, dans `~/Documents/gestorent-nuit/reseaux`, avec les clés de ce dossier (`../outils/LISEZMOI.md`). Puis tu valides et tu programmes.
-- `../a-publier/demandes.md` reste disponible pour garder une trace d'une demande, ou pour la laisser au lot automatique du dimanche suivant.
+- `../a-publier/demandes.md` reste disponible pour garder une trace d'une demande, ou pour la laisser au lot automatique du lundi suivant.
 - **Rien ne part sans validation.**
 
 ## 7. Pièges déjà rencontrés

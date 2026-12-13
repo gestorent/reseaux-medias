@@ -1,6 +1,6 @@
 # Histoires vidéo réalistes (une par jour, FR + DE)
 
-Décision de Gabriel du 07.12.2026 : en plus de la vidéo diapos du jour, une **mini-histoire réaliste** de 12 à 29,5 s en 9:16, générée par IA, FR + DE. Modèle : une personne débordée découvre Gestorent, puis retrouve du temps. Chaque jour un thème et des personnages différents (`02-REGLES-MARQUE.md` § 5) ; 7 histoires produites avec le lot de la semaine (livré le mardi).
+Décision de Gabriel du 07.12.2026 : en plus de la vidéo diapos du jour, une **mini-histoire réaliste** de 12 à 29,5 s en 9:16, générée par IA, FR + DE. Modèle : une personne débordée découvre Gestorent, puis retrouve du temps. Chaque jour un thème et des personnages différents (`02-REGLES-MARQUE.md` § 5) ; 7 histoires produites le lundi soir avec le lot (mercredi → mardi), livré le mardi avant 8:00.
 
 ## Chaîne
 

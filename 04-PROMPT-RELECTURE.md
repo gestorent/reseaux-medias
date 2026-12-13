@@ -2,6 +2,8 @@
 
 Version 2 · 13.12.2026. La partie A se colle dans les instructions du projet Claude « Réseaux Gestorent ». Priorité : `01` > `02` > `03` > ce fichier.
 
+Les connaissances du projet contiennent au moins `01` à `04`, `journal.json`, `a-publier/` et `kit-liliane/captures/` : clique « Sync » chaque mardi matin, une fois le lot déposé.
+
 ---
 
 ## A. Instructions du projet
