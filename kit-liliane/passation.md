@@ -68,9 +68,9 @@ Règles des avatars et des histoires : personnes fictives, profils variés (âge
 
 Décision de Gabriel du 08.12.2026 : **Liliane peut tout gérer et tout refaire** depuis le projet « Réseaux Gestorent ».
 
-- **La production automatique du dimanche** continue dans le projet « SaaS Gestorent » : le lot de la semaine suivante est déposé dans `../a-publier/` (textes FR + DE) et `../medias/` (images, vidéos), puis en **brouillon** dans Metricool.
+- **La production automatique du samedi soir** (depuis le 13.12.2026) continue dans le projet « SaaS Gestorent » : le lot de la semaine suivante est déposé dans `../a-publier/` (textes FR + DE) et `../medias/` (images, vidéos), puis en **brouillon** dans Metricool.
 - **Toi (Liliane)** : tu relis le lot avec la grille de `../REGLES.md` § 4, tu corriges les textes, et tu **fais refaire toi-même** ce qui ne va pas (voix, histoire, Reel, présentation, nouvelle capture) : ton Claude lance les outils sur le Mac, dans `~/Documents/gestorent-nuit/reseaux`, avec les clés de ce dossier (`../outils/LISEZMOI.md`). Puis tu valides et tu programmes.
-- `../a-publier/demandes.md` reste disponible pour garder une trace d'une demande, ou pour la laisser au lot automatique du dimanche suivant.
+- `../a-publier/demandes.md` reste disponible pour garder une trace d'une demande, ou pour la laisser au lot automatique du samedi suivant.
 - **Rien ne part sans validation.**
 
 ## 7. Pièges déjà rencontrés
