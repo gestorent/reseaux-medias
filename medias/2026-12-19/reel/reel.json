@@ -1,0 +1,81 @@
+{
+ "style": "g",
+ "musique": "doux",
+ "contact": {
+  "fr": "Claire (ma sœur)",
+  "de": "Claire (meine Schwester)"
+ },
+ "mention": {
+  "fr": "Conversation fictive",
+  "de": "Fiktiver Chat"
+ },
+ "capture": {
+  "image": "hausse-calcul-{L}.png",
+  "zone": [
+   340,
+   520,
+   2060,
+   1420
+  ]
+ },
+ "duree_conversation": 8.8,
+ "messages": [
+  {
+   "t": 0.3,
+   "cote": "g",
+   "texte": {
+    "fr": "Si le taux de référence monte, on peut augmenter le loyer ?",
+    "de": "Wenn der Referenzzinssatz steigt, können wir den Mietzins erhöhen?"
+   }
+  },
+  {
+   "t": 2.1,
+   "cote": "d",
+   "texte": {
+    "fr": "L'app calcule la part due au taux et à l'IPC.",
+    "de": "Die App berechnet den Anteil aus Zinssatz und LIK."
+   }
+  },
+  {
+   "t": 3.4,
+   "cote": "d",
+   "type": "capture"
+  },
+  {
+   "t": 4.9,
+   "cote": "d",
+   "texte": {
+    "fr": "Puis je relis, je signe et j'envoie l'avis.",
+    "de": "Dann prüfe ich, unterschreibe und versende die Mitteilung."
+   }
+  },
+  {
+   "t": 6.6,
+   "cote": "g",
+   "texte": {
+    "fr": "Ah, c'est clair comme ça !",
+    "de": "Ah, so ist es klar!"
+   }
+  }
+ ],
+ "reaction": {
+  "message": 4,
+  "t": 7.3
+ },
+ "offre": {
+  "fr": [
+   "Hausse de loyer",
+   "taux de référence et IPC calculés",
+   "Essai gratuit 30 jours, sans carte bancaire"
+  ],
+  "de": [
+   "Mietzinserhöhung",
+   "Referenzzinssatz und LIK berechnet",
+   "30 Tage gratis testen, ohne Kreditkarte"
+  ]
+ },
+ "lien": {
+  "fr": "gestorent.ch",
+  "de": "gestorent.ch/de"
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "style": "g",
+ "musique": "funk",
+ "contact": {
+  "fr": "Sophie (associée)",
+  "de": "Sophie (Partnerin)"
+ },
+ "mention": {
+  "fr": "Conversation fictive",
+  "de": "Fiktiver Chat"
+ },
+ "capture": {
+  "image": "bail-fiche-loyer-{L}.png",
+  "zone": [
+   528,
+   490,
+   2352,
+   1100
+  ]
+ },
+ "duree_conversation": 8.6,
+ "messages": [
+  {
+   "t": 0.3,
+   "cote": "g",
+   "texte": {
+    "fr": "Le nouveau locataire entre le 15 janvier. Je facture comment ?",
+    "de": "Der neue Mieter zieht am 15. Januar ein. Wie verrechne ich das?"
+   }
+  },
+  {
+   "t": 2.0,
+   "cote": "d",
+   "texte": {
+    "fr": "Au prorata, au jour près.",
+    "de": "Pro rata, auf den Tag genau."
+   }
+  },
+  {
+   "t": 3.1,
+   "cote": "d",
+   "type": "capture"
+  },
+  {
+   "t": 4.6,
+   "cote": "d",
+   "texte": {
+    "fr": "La QR-facture est calculée toute seule.",
+    "de": "Die QR-Rechnung wird automatisch berechnet."
+   }
+  },
+  {
+   "t": 6.3,
+   "cote": "g",
+   "texte": {
+    "fr": "Génial, rien à calculer !",
+    "de": "Genial, nichts zu rechnen!"
+   }
+  }
+ ],
+ "reaction": {
+  "message": 4,
+  "t": 7.0
+ },
+ "offre": {
+  "fr": [
+   "Loyer au prorata",
+   "calculé au jour près",
+   "Pro : CHF 25.– / mois, jusqu'à 10 locations"
+  ],
+  "de": [
+   "Mietzins pro rata",
+   "auf den Tag genau berechnet",
+   "Pro: CHF 25.– / Monat, bis 10 Vermietungen"
+  ]
+ },
+ "lien": {
+  "fr": "gestorent.ch",
+  "de": "gestorent.ch/de"
+ }
+}

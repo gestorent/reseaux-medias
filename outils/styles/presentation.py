@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Style H : présentation de l'app, fond chaud dégradé, cartes centrées, sous-titre en pastille,
 voix off (Gemini TTS, voix d'homme ou autre que Vivienne) et petite musique douce dessous.
-Usage : presentation.py <dossier> <sortie.mp4> [programme]
+Usage : presentation.py <dossier> <sortie.mp4> [programme] [fr|de]
 Le dossier contient v1.wav … vN.wav (une phrase par plan, voir PROGRAMMES)."""
 import os, subprocess, sys, math, tempfile, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -28,8 +28,29 @@ PROGRAMMES = {
           ("formules", "La formule officielle est remplie. Vous vérifiez, puis vous l'envoyez."),
           ("offre", "Une location gratuite, sans limite de durée."),
           ("fin", "Essayez gratuitement.")]}
+PROGRAMMES["baux-de"] = [("titre", "Sie sind Vermieter. Kein Jurist."),
+          ("papiers", "Trotzdem werden Mietverträge, amtliche Formulare und Mietzinserhöhungen noch von Hand vorbereitet."),
+          ("logo", "Das ist die Schweizer App für Vermieter."),
+          ("baux", "Ihre Mietverträge an einem Ort, mit den amtlichen Formularen."),
+          ("fixation", "Die Mitteilung des Anfangsmietzinses ist in drei Schritten vorbereitet."),
+          ("hausse", "Eine Mietzinserhöhung? Referenzzinssatz, Teuerung, Kosten: Die Berechnung erfolgt direkt."),
+          ("formules", "Das amtliche Formular wird ausgefüllt. Sie prüfen und versenden es."),
+          ("offre", "Eine Vermietung gratis, ohne zeitliche Begrenzung."),
+          ("fin", "Jetzt kostenlos testen.")]
 PROG = sys.argv[3] if len(sys.argv) > 3 else "general"
+L = sys.argv[4] if len(sys.argv) > 4 else "fr"  # le DE n'existe que pour « baux » (programme baux-de)
+if L == "de": PROG = PROG + "-de"
 SEQ = [k for k, _ in PROGRAMMES[PROG]]; PHRASES = [p for _, p in PROGRAMMES[PROG]]; NP = len(SEQ)
+TX = {"fr": {"vous": "Vous êtes", "proprio": "propriétaire.", "main": "à la main", "slogan": "La gestion locative en Suisse",
+             "ia": "IA suisse · lu et rempli", "valide": "✓ Vous validez", "suite": ["QR-factures", "Rappels", "Décompte de charges"],
+             "loc": "Une location", "gratuit": "gratuite", "duree": "sans limite de durée", "etape": "Étape 1 sur 3",
+             "justifie": "Hausse calculée", "formules": ["Avis de fixation", "Avis de hausse", "Résiliation"],
+             "envoyez": "✓ Vous vérifiez et envoyez", "essai": "Essayez gratuitement", "mention": "Voix off générée par IA"},
+      "de": {"vous": "Sie sind", "proprio": "Vermieter.", "main": "von Hand", "slogan": "Die Schweizer App für Vermieter",
+             "ia": "Schweizer KI · gelesen und ausgefüllt", "valide": "✓ Sie bestätigen", "suite": ["QR-Rechnungen", "Mahnungen", "Nebenkostenabrechnung"],
+             "loc": "Eine Vermietung", "gratuit": "gratis", "duree": "ohne zeitliche Begrenzung", "etape": "Schritt 1 von 3",
+             "justifie": "Erhöhung berechnet", "formules": ["Anfangsmietzins", "Mietzinserhöhung", "Kündigung"],
+             "envoyez": "✓ Sie prüfen und versenden", "essai": "Kostenlos testen", "mention": "Sprecherstimme mit KI erzeugt"}}[L]
 def duree(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
 D = [duree(f"{DOS}/v{i + 1}.wav") + 0.45 for i in range(NP)]; D[-1] += 1.6
 
@@ -64,49 +85,49 @@ def papier(k):
     for j in range(14): d.rounded_rectangle((40, 60 + j * 34, 380 - (j * 37 % 120), 72 + j * 34), 5, fill=(222, 210, 196, 255))
     return ombre(p.rotate(0, expand=True), 8, pad=30, a=60)
 
-DOCS = cap("documents-carte-fr.png", None, 940); DEC = cap("decompte-carte-fr.png", None, 900); LOY = cap("loyers-fr.png", (1300, 170, 2390, 1260), 760)
-DASH = cap("dashboard-fr.png", None, 1500).filter(ImageFilter.GaussianBlur(6))
+DOCS = cap(f"documents-carte-{L}.png", None, 940); DEC = cap(f"decompte-carte-{L}.png", None, 900); LOY = cap(f"loyers-{L}.png", (1300, 170, 2390, 1260), 760)
+DASH = cap(f"dashboard-{L}.png", None, 1500).filter(ImageFilter.GaussianBlur(6))
 def pastille(im, s, fondc, cx, cy, tt):
     f = inter("Inter-Bold", 40); w = tl(s, f); c = Image.new("RGBA", (int(w) + 70, 84)); dd = ImageDraw.Draw(c)
     dd.rounded_rectangle((0, 0, w + 69, 83), 42, fill=fondc + (255,)); dd.text((35, 42), s, font=f, fill="white", anchor="lm")
     coller(im, c, cx, cy, pop(tt / 0.3) if tt < 0.3 else 1)
-BAUXL = cap("bail-liste-fr.png", (520, 180, 1900, 1150), 960); BAUXF = cap("bail-fiche-fr.png", (520, 180, 2370, 720), 960)
-FIX = cap("avis-fixation-fr.png", (330, 160, 1550, 1080), 980); HAU1 = cap("hausse-calcul-fr.png", (330, 100, 2080, 1160), 1000)
-HAU2 = cap("hausse-calcul-detail-fr.png", (370, 470, 1500, 840), 1000); FICHE = cap("bail-fiche-fr.png", (520, 180, 2370, 720), 960)
-BOUTONS = cap("bail-fiche-fr.png", (1200, 330, 2370, 430), 1000)
+BAUXL = cap(f"bail-liste-{L}.png", (520, 180, 1900, 1150), 960); BAUXF = cap(f"bail-fiche-{L}.png", (520, 180, 2370, 720), 960)
+FIX = cap(f"avis-fixation-{L}.png", (330, 160, 1550, 1080), 980); HAU1 = cap(f"hausse-calcul-{L}.png", (330, 100, 2080, 1160), 1000)
+HAU2 = cap(f"hausse-calcul-detail-{L}.png", (370, 470, 1500, 840), 1000); FICHE = cap(f"bail-fiche-{L}.png", (520, 180, 2370, 720), 960)
+BOUTONS = cap(f"bail-fiche-{L}.png", (1200, 330, 2370, 430), 1000)
 def plan(k, t, T):
     im = fd(T); K = SEQ[k]
     if K == "titre":
-        l1 = mixte([("Vous êtes", inter("InterDisplay-Medium", 74), CHOCO)], CHOCO); coller(im, l1, W / 2, 780 + 30 * (1 - ease(t / 0.4)), 1, ease(t / 0.4))
-        l2 = mixte([("propriétaire.", inter("InterDisplay-Black", 150), TERRA)], TERRA); coller(im, l2, W / 2, 910, 0.8 + 0.2 * (pop((t - 0.2) / 0.35) if t < 0.55 else 1), ease((t - 0.2) / 0.3))
+        l1 = mixte([(TX["vous"], inter("InterDisplay-Medium", 74), CHOCO)], CHOCO); coller(im, l1, W / 2, 780 + 30 * (1 - ease(t / 0.4)), 1, ease(t / 0.4))
+        l2 = mixte([(TX["proprio"], inter("InterDisplay-Black", 150), TERRA)], TERRA); coller(im, l2, W / 2, 910, 0.8 + 0.2 * (pop((t - 0.2) / 0.35) if t < 0.55 else 1), ease((t - 0.2) / 0.3))
     elif K == "papiers":
         for j, (dx, rot) in enumerate([(-170, -9), (0, 3), (170, 11)]):
             tj = t - j * 0.25
             if tj > 0: p = papier(j).rotate(rot, expand=True, resample=Image.BICUBIC); coller(im, p, W / 2 + dx, 860 + 80 * (1 - ease(tj / 0.4)), 1, ease(tj / 0.3))
         if t > 1.2:
-            d = ImageDraw.Draw(im); f = inter("InterDisplay-Black", 64); d.text((W / 2, 1300), "à la main", font=f, fill=CHOCO + (int(255 * ease((t - 1.2) / 0.3)),), anchor="mm")
+            d = ImageDraw.Draw(im); f = inter("InterDisplay-Black", 64); d.text((W / 2, 1300), TX["main"], font=f, fill=CHOCO + (int(255 * ease((t - 1.2) / 0.3)),), anchor="mm")
     elif K == "logo":
         bg = DASH.copy(); bg.putalpha(150); coller(im, arrondi(bg, 40), W / 2, 860, 1.0 + 0.03 * t)
         ov = Image.new("RGBA", (W, H), (60, 36, 18, 90)); im.alpha_composite(ov)
         lg = logo(560); pl = arrondi(Image.new("RGBA", (lg.size[0] + 120, lg.size[1] + 90), (255, 255, 255, 250)), 40); pl.alpha_composite(lg, (60, 45))
         coller(im, ombre(pl, 40, a=90), W / 2, 820, 0.85 + 0.15 * (pop(t / 0.4) if t < 0.4 else 1), ease(t / 0.3))
         if t > 0.6:
-            f = inter("Inter-SemiBold", 44); s = "La gestion locative en Suisse"; w = tl(s, f); c = Image.new("RGBA", (int(w) + 70, 90)); dd = ImageDraw.Draw(c)
+            f = inter("Inter-SemiBold", 44); s = TX["slogan"]; w = tl(s, f); c = Image.new("RGBA", (int(w) + 70, 90)); dd = ImageDraw.Draw(c)
             dd.rounded_rectangle((0, 0, w + 69, 89), 45, fill=(255, 250, 244, 245)); dd.text((35, 45), s, font=f, fill=CHOCO, anchor="lm"); coller(im, c, W / 2, 1010, 1, ease((t - 0.6) / 0.3))
     elif K == "ia":
         a = ease(t / 0.4); coller(im, carte(DOCS), W / 2, 860 + 60 * (1 - a), 0.96 + 0.04 * a + 0.01 * t, a)
         if t > 1.0:  # pastille « lu par l'IA suisse »
-            f = inter("Inter-Bold", 38); s = "IA suisse · lu et rempli"; w = tl(s, f); c = Image.new("RGBA", (int(w) + 70, 80)); dd = ImageDraw.Draw(c)
+            f = inter("Inter-Bold", 38); s = TX["ia"]; w = tl(s, f); c = Image.new("RGBA", (int(w) + 70, 80)); dd = ImageDraw.Draw(c)
             dd.rounded_rectangle((0, 0, w + 69, 79), 40, fill=TERRA + (255,)); dd.text((35, 40), s, font=f, fill="white", anchor="lm"); coller(im, c, W / 2 + 180, 560, pop((t - 1.0) / 0.3) if t < 1.3 else 1)
         if t > 2.6:
-            f = inter("Inter-Bold", 38); s = "✓ Vous validez"; w = tl(s, f); c = Image.new("RGBA", (int(w) + 70, 80)); dd = ImageDraw.Draw(c)
+            f = inter("Inter-Bold", 38); s = TX["valide"]; w = tl(s, f); c = Image.new("RGBA", (int(w) + 70, 80)); dd = ImageDraw.Draw(c)
             dd.rounded_rectangle((0, 0, w + 69, 79), 40, fill=(60, 130, 80, 255)); dd.text((35, 40), s, font=f, fill="white", anchor="lm"); coller(im, c, W / 2 - 200, 1150, pop((t - 2.6) / 0.3) if t < 2.9 else 1)
     elif K == "suite":
         sl = [(LOY, -150, 760, -5), (DEC, 120, 980, 4)]
         for j, (img, dx, y, rot) in enumerate(sl):
             tj = t - j * 0.9
             if tj > 0: c = carte(img).rotate(rot, expand=True, resample=Image.BICUBIC); coller(im, c, W / 2 + dx * ease(tj / 0.5), y + 60 * (1 - ease(tj / 0.4)), 0.8, ease(tj / 0.3))
-        for j, s in enumerate(["QR-factures", "Rappels", "Décompte de charges"]):
+        for j, s in enumerate(TX["suite"]):
             tj = t - 0.4 - j * 0.9
             if tj > 0:
                 f = inter("Inter-Bold", 40); w = tl(s, f); c = Image.new("RGBA", (int(w) + 70, 84)); dd = ImageDraw.Draw(c)
@@ -114,8 +135,8 @@ def plan(k, t, T):
                 coller(im, c, 120 + c.size[0] / 2, 380 + j * 100, pop(tj / 0.3) if tj < 0.3 else 1)
     elif K == "offre":
         c = arrondi(Image.new("RGBA", (900, 520), (255, 255, 255, 255)), 40); d = ImageDraw.Draw(c)
-        d.text((450, 170), "Une location", font=inter("InterDisplay-Black", 84), fill=CHOCO, anchor="mm"); d.text((450, 270), "gratuite", font=inter("InterDisplay-Black", 84), fill=TERRA, anchor="mm")
-        f = inter("Inter-SemiBold", 40); s = "sans limite de durée"; w = tl(s, f); d.rounded_rectangle((450 - w / 2 - 30, 350, 450 + w / 2 + 30, 420), 35, fill=(250, 226, 208)); d.text((450, 385), s, font=f, fill=TERRA, anchor="mm")
+        d.text((450, 170), TX["loc"], font=inter("InterDisplay-Black", 84), fill=CHOCO, anchor="mm"); d.text((450, 270), TX["gratuit"], font=inter("InterDisplay-Black", 84), fill=TERRA, anchor="mm")
+        f = inter("Inter-SemiBold", 40); s = TX["duree"]; w = tl(s, f); d.rounded_rectangle((450 - w / 2 - 30, 350, 450 + w / 2 + 30, 420), 35, fill=(250, 226, 208)); d.text((450, 385), s, font=f, fill=TERRA, anchor="mm")
         coller(im, ombre(c, 40, a=70), W / 2, 880 + 50 * (1 - ease(t / 0.4)), 1, ease(t / 0.35))
     elif K == "baux":
         a = ease(t / 0.4); coller(im, carte(BAUXL), W / 2, 640 + 60 * (1 - a), 1, a)
@@ -123,26 +144,26 @@ def plan(k, t, T):
         if tb > 0: b = carte(BAUXF).rotate(-2, expand=True, resample=Image.BICUBIC); coller(im, b, W / 2, 1230 + 60 * (1 - ease(tb / 0.4)), 1, ease(tb / 0.3))
     elif K == "fixation":
         a = ease(t / 0.4); coller(im, carte(FIX), W / 2, 860 + 60 * (1 - a), 0.97 + 0.03 * a + 0.01 * t, a)
-        if t > 1.0: pastille(im, "Étape 1 sur 3", TERRA, W / 2 + 230, 520, t - 1.0)
+        if t > 1.0: pastille(im, TX["etape"], TERRA, W / 2 + 230, 520, t - 1.0)
     elif K == "hausse":
         a = ease(t / 0.4); coller(im, carte(HAU1), W / 2, 640 + 60 * (1 - a), 1, a)
         tb = t - 1.6
         if tb > 0: coller(im, carte(HAU2), W / 2, 1200 + 50 * (1 - ease(tb / 0.4)), 1.0, ease(tb / 0.3))
-        if t > 3.2: pastille(im, "Loyer justifié calculé", (60, 130, 80), W / 2, 1440, t - 3.2)
+        if t > 3.2: pastille(im, TX["justifie"], (60, 130, 80), W / 2, 1440, t - 3.2)
     elif K == "formules":
         a = ease(t / 0.4); coller(im, carte(FICHE), W / 2, 640 + 60 * (1 - a), 1, a)
         if t > 0.3: coller(im, carte(BOUTONS, 24), W / 2, 1000 + 40 * (1 - ease((t - 0.3) / 0.4)), 1, ease((t - 0.3) / 0.3))
-        for j, s_ in enumerate(["Avis de fixation", "Avis de hausse", "Résiliation"]):
+        for j, s_ in enumerate(TX["formules"]):
             tj = t - 0.5 - j * 0.45
             if tj > 0: pastille(im, s_, TERRA if j == 0 else CHOCO, W / 2, 1180 + j * 95, tj)
-        if t > 2.4: pastille(im, "✓ Vous vérifiez et envoyez", (60, 130, 80), W / 2, 1480, t - 2.4)
+        if t > 2.4: pastille(im, TX["envoyez"], (60, 130, 80), W / 2, 1480, t - 2.4)
     else:
         c = arrondi(Image.new("RGBA", (900, 560), (255, 255, 255, 255)), 40); d = ImageDraw.Draw(c); lg = logo(520); c.alpha_composite(lg, (190, 90))
-        d.text((450, 300), "Essayez gratuitement", font=inter("InterDisplay-Bold", 66), fill=CHOCO, anchor="mm")
+        d.text((450, 300), TX["essai"], font=inter("InterDisplay-Bold", 66), fill=CHOCO, anchor="mm")
         if t > 0.5: d.line((450 - 330 * ease((t - 0.5) / 0.5), 350, 450 + 330 * ease((t - 0.5) / 0.5), 350), fill=TERRA, width=6)
         d.text((450, 440), "gestorent.ch", font=inter("Inter-SemiBold", 52), fill=TERRA, anchor="mm")
         coller(im, ombre(c, 40, a=70), W / 2, 880, 0.94 + 0.06 * ease(t / 0.4), ease(t / 0.3))
-        d2 = ImageDraw.Draw(im); d2.text((W / 2, 1800), "Voix off générée par IA", font=inter("Inter-Regular", 28), fill=(140, 110, 90), anchor="mm")
+        d2 = ImageDraw.Draw(im); d2.text((W / 2, 1800), TX["mention"], font=inter("Inter-Regular", 28), fill=(140, 110, 90), anchor="mm")
     if K != "fin": legende(im, PHRASES[k], t)
     return im
 

@@ -1,0 +1,75 @@
+{
+ "musique": "techno",
+ "scenes": [
+  {
+   "type": "choc",
+   "d": 1.4,
+   "fond": "terra",
+   "lignes": {
+    "fr": [
+     "30",
+     "*JOURS.*"
+    ],
+    "de": [
+     "30",
+     "*TAGE.*"
+    ]
+   }
+  },
+  {
+   "type": "choc",
+   "d": 1.6,
+   "fond": "choco",
+   "lignes": {
+    "fr": [
+     "*TOUT*",
+     "COMPRIS."
+    ],
+    "de": [
+     "*ALLES*",
+     "DABEI."
+    ]
+   }
+  },
+  {
+   "type": "choc",
+   "d": 1.6,
+   "fond": "rouge",
+   "lignes": {
+    "fr": [
+     "SANS",
+     "*CARTE.*"
+    ],
+    "de": [
+     "OHNE",
+     "*KREDITKARTE.*"
+    ]
+   }
+  },
+  {
+   "type": "capture",
+   "d": 2.4,
+   "fond": "creme",
+   "image": "dashboard-{L}.png",
+   "zone": [
+    500,
+    180,
+    2400,
+    1260
+   ],
+   "titre": {
+    "fr": "Toutes les fonctions,|*dès le premier jour.*",
+    "de": "Alle Funktionen,|*ab dem ersten Tag.*"
+   }
+  },
+  {
+   "type": "fin",
+   "d": 2.6,
+   "fond": "choco",
+   "offre": {
+    "fr": "Essai gratuit 30 jours|sans carte bancaire",
+    "de": "30 Tage gratis testen|ohne Kreditkarte"
+   }
+  }
+ ]
+}

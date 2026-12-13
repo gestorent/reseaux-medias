@@ -1,0 +1,1321 @@
+{
+ "semaine": "2026-12-14 → 2026-12-20",
+ "horaire": {
+  "lot": {
+   "fr": "12:00",
+   "de": "12:10"
+  },
+  "reel": {
+   "fr": "12:15",
+   "de": "12:25"
+  },
+  "histoire": {
+   "fr": "19:30",
+   "de": "19:40"
+  }
+ },
+ "statut": "À VALIDER par Gabriel (produit le 13.12.2026). Rien n'est programmé dans Metricool.",
+ "media_base": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/",
+ "reseaux": {
+  "lot": "image → LinkedIn, Facebook ; texte → fiche Google ; vidéo → Instagram REEL, TikTok, YouTube short",
+  "reel": "vidéo → Instagram REEL + TikTok + Facebook REEL + LinkedIn (1 appel), YouTube short ; vidéo FR en photo sur la fiche Google (sans texte)",
+  "histoire": "vidéo → Instagram REEL + TikTok + Facebook REEL + LinkedIn (1 appel), YouTube short ; fiche Google en texte ; mention IA cochée"
+ },
+ "jours": [
+  {
+   "date": "2026-12-14",
+   "theme": "contrat de bail à loyer",
+   "angle": "Le contrat de bail prêt en PDF, dès la formule gratuite",
+   "theme_visuel": "chocolat",
+   "voix": "Vivienne",
+   "cta": "gratuit",
+   "fr": {
+    "visuel": {
+     "k": "Contrat de bail à loyer",
+     "h": "Généré en PDF,<br>prêt à relire.",
+     "b": [
+      "Habitation ou locaux commerciaux",
+      "Avec ses conditions générales",
+      "Vous relisez, signez et envoyez"
+     ]
+    },
+    "texte": "Contrat de bail à loyer en Suisse : vous repartez encore d'un vieux modèle Word ?\n\nDans Gestorent, le logiciel suisse de gestion locative, le contrat de bail se génère en PDF à partir des données du bail : habitation ou locaux commerciaux, avec ses conditions générales. Vous le relisez, le signez et l'envoyez vous-même.\n\nLa rédaction des baux est comprise dans l'offre gratuite.\nGratuit pour 1 location, sans limite de durée.\n👉 gestorent.ch\n\n#bailaloyer #proprietaire #gestionlocative",
+    "alt": "Visuel Gestorent sur fond chocolat : Contrat de bail à loyer prêt en PDF. Habitation ou locaux commerciaux, avec conditions générales, vous relisez, signez et envoyez.",
+    "fiche_google": "Contrat de bail à loyer en Suisse : dans Gestorent, le logiciel suisse de gestion locative, le contrat de bail se génère en PDF à partir des données du bail, pour une habitation ou des locaux commerciaux, avec ses conditions générales. Vous le relisez, le signez et l'envoyez vous-même. Gratuit pour 1 location, sans limite de durée. https://gestorent.ch",
+    "titre_youtube": "Contrat de bail à loyer en PDF | Gestorent",
+    "tags_youtube": [
+     "contrat de bail",
+     "bail à loyer",
+     "propriétaire",
+     "Suisse",
+     "logiciel gestion locative"
+    ],
+    "hashtags_yt": "#bailaloyer #gestionlocative #immobiliersuisse",
+    "voix_off": "Propriétaire en Suisse, vous rédigez encore vos baux sur un vieux modèle ? Avec Gestorent, le contrat de bail à loyer se génère en PDF, pour une habitation ou des locaux commerciaux, avec ses conditions générales. Vous le relisez, le signez et l'envoyez vous-même. Et c'est gratuit pour une location, sans limite de durée, sur gestorent point c h.",
+    "diapos": [
+     {
+      "k": "Propriétaire en Suisse ?",
+      "h": "Vos baux sur un<br>vieux modèle ?"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Contrat<br>en PDF",
+      "s": "Généré à partir des données du bail"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Habitation<br>ou commerce",
+      "s": "Avec ses conditions générales"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Vous<br>décidez",
+      "s": "Vous relisez, signez et envoyez vous-même"
+     },
+     {
+      "k": "Compris dans l'offre gratuite",
+      "h": "Gratuit pour<br>1 location",
+      "s": "Sans limite de durée",
+      "u": "gestorent.ch"
+     }
+    ],
+    "cta_visuel": "Gratuit pour 1 location, sans limite de durée",
+    "description_youtube": "Contrat de bail à loyer en Suisse : dans Gestorent, le logiciel suisse de gestion locative, le contrat de bail se génère en PDF à partir des données du bail, pour une habitation ou des locaux commerciaux, avec ses conditions générales. Vous le relisez, le signez et l'envoyez vous-même. Gratuit pour 1 location, sans limite de durée. https://gestorent.ch #bailaloyer #gestionlocative #immobiliersuisse",
+    "media_image": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-14/gestorent-2026-12-14-fr.png",
+    "media_video": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-14/gestorent-2026-12-14-fr.mp4"
+   },
+   "de": {
+    "visuel": {
+     "k": "Mietvertrag",
+     "h": "Als PDF erstellt,<br>bereit zum Prüfen.",
+     "b": [
+      "Wohnung oder Geschäftsräume",
+      "Mit den Allgemeinen Bestimmungen",
+      "Sie prüfen, unterzeichnen und versenden"
+     ]
+    },
+    "texte": "Mietvertrag in der Schweiz: Fangen Sie immer noch mit einer alten Word-Vorlage an?\n\nIn Gestorent, der Schweizer Software für die Mietverwaltung, wird der Mietvertrag aus den Daten des Mietverhältnisses als PDF erstellt: für Wohnungen oder Geschäftsräume, mit den Allgemeinen Bestimmungen. Sie prüfen, unterzeichnen und versenden ihn selbst.\n\nDas Erstellen der Mietverträge ist im Gratis-Angebot enthalten.\nGratis für 1 Vermietung, ohne zeitliche Begrenzung.\n👉 gestorent.ch/de\n\n#Mietvertrag #Vermieter #Mietverwaltung",
+    "alt": "Gestorent-Visual auf schokoladenbraunem Hintergrund: Mietvertrag fertig als PDF. Wohnung oder Geschäftsräume, mit Allgemeinen Bestimmungen, Sie prüfen, unterzeichnen und versenden.",
+    "fiche_google": "Mietvertrag in der Schweiz: In Gestorent, der Schweizer Software für die Mietverwaltung, wird der Mietvertrag aus den Daten des Mietverhältnisses als PDF erstellt, für Wohnungen oder Geschäftsräume, mit den Allgemeinen Bestimmungen. Sie prüfen, unterzeichnen und versenden ihn selbst. Gratis für 1 Vermietung, ohne zeitliche Begrenzung. https://gestorent.ch/de",
+    "titre_youtube": "Mietvertrag als PDF | Gestorent",
+    "tags_youtube": [
+     "Mietvertrag",
+     "Vermieter",
+     "Mietverwaltung",
+     "Schweiz",
+     "Mietverwaltung Software"
+    ],
+    "hashtags_yt": "#Mietvertrag #Mietverwaltung #ImmobilienSchweiz",
+    "voix_off": "Vermieter in der Schweiz, schreiben Sie Ihre Mietverträge noch auf einer alten Vorlage? Mit Gestorent wird der Mietvertrag als PDF erstellt, für Wohnungen oder Geschäftsräume, mit den Allgemeinen Bestimmungen. Sie prüfen, unterzeichnen und versenden ihn selbst. Und für eine Vermietung ist es gratis, ohne zeitliche Begrenzung, auf gestorent punkt c h.",
+    "diapos": [
+     {
+      "k": "Vermieter in der Schweiz?",
+      "h": "Mietverträge auf<br>alter Vorlage?"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "Vertrag<br>als PDF",
+      "s": "Aus den Daten des Mietverhältnisses"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "Wohnung oder<br>Geschäft",
+      "s": "Mit den Allgemeinen Bestimmungen"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "Sie<br>entscheiden",
+      "s": "Sie prüfen, unterzeichnen und versenden selbst"
+     },
+     {
+      "k": "Im Gratis-Angebot enthalten",
+      "h": "Gratis für<br>1 Vermietung",
+      "s": "Ohne zeitliche Begrenzung",
+      "u": "gestorent.ch/de"
+     }
+    ],
+    "cta_visuel": "Gratis für 1 Vermietung, ohne zeitliche Begrenzung",
+    "description_youtube": "Mietvertrag in der Schweiz: In Gestorent, der Schweizer Software für die Mietverwaltung, wird der Mietvertrag aus den Daten des Mietverhältnisses als PDF erstellt, für Wohnungen oder Geschäftsräume, mit den Allgemeinen Bestimmungen. Sie prüfen, unterzeichnen und versenden ihn selbst. Gratis für 1 Vermietung, ohne zeitliche Begrenzung. https://gestorent.ch/de #Mietvertrag #Mietverwaltung #ImmobilienSchweiz",
+    "media_image": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-14/gestorent-2026-12-14-de.png",
+    "media_video": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-14/gestorent-2026-12-14-de.mp4"
+   },
+   "reel": {
+    "style": "choc · house",
+    "horaire": {
+     "fr": "12:15",
+     "de": "12:25"
+    },
+    "fr": {
+     "texte": "Avis de fixation du loyer initial : encore à la main ?\n\nGestorent prépare la formule officielle en trois étapes, avec les montants de votre bail. Vous relisez, vous signez, vous envoyez.\n\nEssai gratuit de 30 jours, toutes les fonctions, sans carte bancaire.\n👉 gestorent.ch\n\n#AvisDeFixation #GestionLocative #Proprietaire #ImmobilierSuisse",
+     "titre": "Avis de fixation prêt à signer",
+     "tags_youtube": [
+      "avis de fixation",
+      "loyer initial",
+      "formule officielle",
+      "Suisse",
+      "bail"
+     ],
+     "fiche_google": "Avis de fixation du loyer initial : encore à la main ? Gestorent prépare la formule officielle en trois étapes, avec les montants de votre bail. Vous relisez, vous signez, vous envoyez. Essai gratuit de 30 jours, toutes les fonctions, sans carte bancaire. https://gestorent.ch",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-14/reel/reel-2026-12-14-fr.mp4"
+    },
+    "de": {
+     "texte": "Mitteilung des Anfangsmietzinses: immer noch von Hand?\n\nGestorent bereitet das amtliche Formular in drei Schritten vor, mit den Beträgen aus Ihrem Mietvertrag. Sie prüfen, unterschreiben und versenden.\n\n30 Tage gratis testen, alle Funktionen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Anfangsmietzins #Mietverwaltung #Vermieter #ImmobilienSchweiz",
+     "titre": "Anfangsmietzins: Formular bereit",
+     "tags_youtube": [
+      "Anfangsmietzins",
+      "amtliches Formular",
+      "Mietvertrag",
+      "Schweiz",
+      "Vermieter"
+     ],
+     "fiche_google": "Mitteilung des Anfangsmietzinses: immer noch von Hand? Gestorent bereitet das amtliche Formular in drei Schritten vor, mit den Beträgen aus Ihrem Mietvertrag. Sie prüfen, unterschreiben und versenden. 30 Tage gratis testen, alle Funktionen, ohne Kreditkarte. https://gestorent.ch/de",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-14/reel/reel-2026-12-14-de.mp4"
+    }
+   },
+   "histoire": {
+    "style": "IA réaliste",
+    "voix": "voix Gemini Aoede",
+    "horaire": {
+     "fr": "19:30",
+     "de": "19:40"
+    },
+    "fr": {
+     "texte": "Après une garde de nuit, une pile de factures ?\n\nDéposez-les dans Gestorent : l'IA suisse, hébergée à Genève, lit le montant et propose la catégorie. Vous vérifiez, vous validez, rien n'est enregistré sans vous.\n\nDécouverte : gratuit pour 1 location, sans limite de durée.\n👉 gestorent.ch\n\nScène fictive générée par IA.\n\n#GestionLocative #IA #Proprietaire #ImmobilierSuisse",
+     "titre": "Factures lues par l'IA suisse",
+     "tags_youtube": [
+      "factures",
+      "IA suisse",
+      "propriétaire",
+      "Suisse",
+      "gestion locative"
+     ],
+     "fiche_google": "Après une garde de nuit, une pile de factures ? Déposez-les dans Gestorent : l'IA suisse, hébergée à Genève, lit le montant et propose la catégorie. Vous vérifiez, vous validez, rien n'est enregistré sans vous. Découverte : gratuit pour 1 location, sans limite de durée. https://gestorent.ch",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-14/histoire/histoire-2026-12-14-fr.mp4"
+    },
+    "de": {
+     "texte": "Nach dem Nachtdienst ein Stapel Rechnungen?\n\nLaden Sie sie in Gestorent hoch: Die Schweizer KI, gehostet in Genf, liest den Betrag und schlägt die Kategorie vor. Sie prüfen und bestätigen, nichts wird ohne Sie gespeichert.\n\nEntdecken: gratis für 1 Vermietung, ohne zeitliche Begrenzung.\n👉 gestorent.ch/de\n\nFiktive Szene, mit KI erstellt.\n\n#Mietverwaltung #KI #Vermieter #ImmobilienSchweiz",
+     "titre": "Rechnungen von Schweizer KI gelesen",
+     "tags_youtube": [
+      "Rechnungen",
+      "Schweizer KI",
+      "Vermieter",
+      "Schweiz",
+      "Mietverwaltung"
+     ],
+     "fiche_google": "Nach dem Nachtdienst ein Stapel Rechnungen? Laden Sie sie in Gestorent hoch: Die Schweizer KI, gehostet in Genf, liest den Betrag und schlägt die Kategorie vor. Sie prüfen und bestätigen, nichts wird ohne Sie gespeichert. Entdecken: gratis für 1 Vermietung, ohne zeitliche Begrenzung. https://gestorent.ch/de",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-14/histoire/histoire-2026-12-14-de.mp4"
+    }
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "theme": "dossiers de location (candidatures)",
+   "angle": "Un lien public, des dossiers complets, le taux d'effort affiché",
+   "theme_visuel": "clair",
+   "voix": "Gemini Kore",
+   "cta": "pro",
+   "fr": {
+    "visuel": {
+     "k": "Dossiers de location",
+     "h": "Des candidatures<br>complètes, enfin.",
+     "b": [
+      "Un lien public et un formulaire guidé",
+      "Pièces cochées, taux d'effort affiché",
+      "Le candidat retenu devient locataire"
+     ]
+    },
+    "texte": "Dossier de location en Suisse : encore des candidatures incomplètes dans votre boîte e-mail ?\n\nDans Gestorent, le logiciel suisse de gestion locative, vous partagez un lien public. Le candidat remplit un formulaire guidé, les pièces reçues sont cochées et le taux d'effort s'affiche. Le candidat que vous retenez devient locataire sans ressaisie.\n\nPro : CHF 25.– par mois jusqu'à 10 locations, sans engagement.\n👉 gestorent.ch\n\n#dossierdelocation #proprietaire #gestionlocative",
+    "alt": "Visuel Gestorent sur fond clair : Dossiers de location, des candidatures complètes. Lien public et formulaire guidé, pièces cochées, taux d'effort affiché, le candidat retenu devient locataire.",
+    "fiche_google": "Dossier de location en Suisse : dans Gestorent, le logiciel suisse de gestion locative, vous partagez un lien public de candidature. Formulaire guidé, pièces cochées, taux d'effort affiché ; le candidat retenu devient locataire sans ressaisie. Pro : CHF 25.– par mois jusqu'à 10 locations, sans engagement. https://gestorent.ch",
+    "titre_youtube": "Dossier de location complet | Gestorent",
+    "tags_youtube": [
+     "dossier de location",
+     "candidature",
+     "propriétaire",
+     "Suisse",
+     "gestion locative"
+    ],
+    "hashtags_yt": "#dossierdelocation #gestionlocative #immobiliersuisse",
+    "voix_off": "Un logement à louer, et des dizaines de candidatures incomplètes dans votre boîte e-mail ? Partagez un lien. Le candidat remplit un formulaire guidé, les pièces reçues sont cochées, et le taux d'effort s'affiche. Le candidat que vous retenez devient locataire, sans rien ressaisir. Offre Pro : vingt-cinq francs par mois, jusqu'à dix locations.",
+    "diapos": [
+     {
+      "k": "Un logement à louer ?",
+      "h": "Des dossiers<br>incomplets ?"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Un lien<br>public",
+      "s": "Et un formulaire guidé pour le candidat"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Pièces<br>cochées",
+      "s": "Le taux d'effort s'affiche"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Sans<br>ressaisie",
+      "s": "Le candidat retenu devient locataire"
+     },
+     {
+      "k": "Pro",
+      "h": "CHF 25.–<br>par mois",
+      "s": "Jusqu'à 10 locations, sans engagement",
+      "u": "gestorent.ch"
+     }
+    ],
+    "cta_visuel": "Pro : CHF 25.– / mois, jusqu'à 10 locations",
+    "description_youtube": "Dossier de location en Suisse : dans Gestorent, le logiciel suisse de gestion locative, vous partagez un lien public de candidature. Formulaire guidé, pièces cochées, taux d'effort affiché ; le candidat retenu devient locataire sans ressaisie. Pro : CHF 25.– par mois jusqu'à 10 locations, sans engagement. https://gestorent.ch #dossierdelocation #gestionlocative #immobiliersuisse",
+    "media_image": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-15/gestorent-2026-12-15-fr.png",
+    "media_video": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-15/gestorent-2026-12-15-fr.mp4"
+   },
+   "de": {
+    "visuel": {
+     "k": "Bewerbungsdossiers",
+     "h": "Vollständige<br>Bewerbungen, endlich.",
+     "b": [
+      "Ein öffentlicher Link, ein geführtes Formular",
+      "Unterlagen abgehakt, Mietzinsbelastung angezeigt",
+      "Der gewählte Bewerber wird Mieter"
+     ]
+    },
+    "texte": "Bewerbungsdossier für eine Mietwohnung in der Schweiz: immer noch unvollständige Bewerbungen im Posteingang?\n\nIn Gestorent, der Schweizer Software für die Mietverwaltung, teilen Sie einen öffentlichen Link. Die Bewerber füllen ein geführtes Formular aus, die eingegangenen Unterlagen werden abgehakt und die Mietzinsbelastung wird angezeigt. Wen Sie auswählen, wird ohne erneute Eingabe Mieter.\n\nPro: CHF 25.– pro Monat bis 10 Vermietungen, ohne Mindestlaufzeit.\n👉 gestorent.ch/de\n\n#Mietwohnung #Vermieter #Mietverwaltung",
+    "alt": "Gestorent-Visual auf hellem Hintergrund: Vollständige Bewerbungsdossiers. Öffentlicher Link und geführtes Formular, Unterlagen abgehakt, Mietzinsbelastung angezeigt, der gewählte Bewerber wird Mieter.",
+    "fiche_google": "Bewerbungsdossier für Mietwohnungen in der Schweiz: In Gestorent, der Schweizer Software für die Mietverwaltung, teilen Sie einen öffentlichen Bewerbungslink. Geführtes Formular, Unterlagen abgehakt, Mietzinsbelastung angezeigt; der gewählte Bewerber wird ohne erneute Eingabe Mieter. Pro: CHF 25.– pro Monat bis 10 Vermietungen, ohne Mindestlaufzeit. https://gestorent.ch/de",
+    "titre_youtube": "Vollständige Bewerbungsdossiers | Gestorent",
+    "tags_youtube": [
+     "Bewerbungsdossier",
+     "Mietwohnung",
+     "Vermieter",
+     "Schweiz",
+     "Mietverwaltung"
+    ],
+    "hashtags_yt": "#Mietwohnung #Mietverwaltung #ImmobilienSchweiz",
+    "voix_off": "Eine Wohnung zu vermieten, und Dutzende unvollständige Bewerbungen im Posteingang? Teilen Sie einen Link. Die Bewerber füllen ein geführtes Formular aus, die Unterlagen werden abgehakt, und die Mietzinsbelastung wird angezeigt. Wen Sie auswählen, wird Mieter, ohne erneute Eingabe. Angebot Pro: fünfundzwanzig Franken pro Monat, bis zehn Vermietungen.",
+    "diapos": [
+     {
+      "k": "Eine Wohnung zu vermieten?",
+      "h": "Unvollständige<br>Dossiers?"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "Ein öffentlicher<br>Link",
+      "s": "Und ein geführtes Formular für Bewerber"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "Unterlagen<br>abgehakt",
+      "s": "Die Mietzinsbelastung wird angezeigt"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "Ohne neue<br>Eingabe",
+      "s": "Der gewählte Bewerber wird Mieter"
+     },
+     {
+      "k": "Pro",
+      "h": "CHF 25.–<br>pro Monat",
+      "s": "Bis 10 Vermietungen, ohne Mindestlaufzeit",
+      "u": "gestorent.ch/de"
+     }
+    ],
+    "cta_visuel": "Pro: CHF 25.– / Monat, bis 10 Vermietungen",
+    "description_youtube": "Bewerbungsdossier für Mietwohnungen in der Schweiz: In Gestorent, der Schweizer Software für die Mietverwaltung, teilen Sie einen öffentlichen Bewerbungslink. Geführtes Formular, Unterlagen abgehakt, Mietzinsbelastung angezeigt; der gewählte Bewerber wird ohne erneute Eingabe Mieter. Pro: CHF 25.– pro Monat bis 10 Vermietungen, ohne Mindestlaufzeit. https://gestorent.ch/de #Mietwohnung #Mietverwaltung #ImmobilienSchweiz",
+    "media_image": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-15/gestorent-2026-12-15-de.png",
+    "media_video": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-15/gestorent-2026-12-15-de.mp4"
+   },
+   "reel": {
+    "style": "G messagerie · pianopop",
+    "horaire": {
+     "fr": "12:15",
+     "de": "12:25"
+    },
+    "fr": {
+     "texte": "Votre conjoint veut voir les loyers, lui aussi ?\n\nDans Gestorent, vous invitez qui vous voulez : conjoint, comptable ou associé. Chacun a son propre accès et son rôle.\n\nEssai gratuit de 30 jours, toutes les fonctions, sans carte bancaire.\n👉 gestorent.ch\n\n#GestionLocative #Proprietaire #ImmobilierSuisse #Equipe",
+     "titre": "Chacun son accès, avec son rôle",
+     "tags_youtube": [
+      "accès partagé",
+      "conjoint",
+      "comptable",
+      "gestion locative",
+      "Suisse"
+     ],
+     "fiche_google": "Votre conjoint veut voir les loyers, lui aussi ? Dans Gestorent, vous invitez qui vous voulez : conjoint, comptable ou associé. Chacun a son propre accès et son rôle. Essai gratuit de 30 jours, toutes les fonctions, sans carte bancaire. https://gestorent.ch",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-15/reel/reel-2026-12-15-fr.mp4"
+    },
+    "de": {
+     "texte": "Ihr Partner möchte die Mieten auch sehen?\n\nIn Gestorent laden Sie ein, wen Sie möchten: Partner, Buchhalter oder Teilhaber. Jede Person hat ihren eigenen Zugang und ihre Rolle.\n\n30 Tage gratis testen, alle Funktionen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #ImmobilienSchweiz #Team",
+     "titre": "Jeder mit eigenem Zugang",
+     "tags_youtube": [
+      "geteilter Zugang",
+      "Partner",
+      "Buchhalter",
+      "Mietverwaltung",
+      "Schweiz"
+     ],
+     "fiche_google": "Ihr Partner möchte die Mieten auch sehen? In Gestorent laden Sie ein, wen Sie möchten: Partner, Buchhalter oder Teilhaber. Jede Person hat ihren eigenen Zugang und ihre Rolle. 30 Tage gratis testen, alle Funktionen, ohne Kreditkarte. https://gestorent.ch/de",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-15/reel/reel-2026-12-15-de.mp4"
+    }
+   },
+   "histoire": {
+    "style": "D avatar",
+    "voix": "voix propre de l'avatar",
+    "horaire": {
+     "fr": "19:30",
+     "de": "19:40"
+    },
+    "fr": {
+     "texte": "Vos données locatives dans un tableur partagé ?\n\nGestorent protège l'accès par une double authentification. Chaque compte est séparé des autres, et les données sont hébergées en Suisse.\n\nEssai gratuit de 30 jours, toutes les fonctions, sans carte bancaire.\n👉 gestorent.ch\n\nPrésentateur virtuel généré par IA.\n\n#ProtectionDesDonnees #GestionLocative #Proprietaire #ImmobilierSuisse",
+     "titre": "Données locatives protégées",
+     "tags_youtube": [
+      "sécurité",
+      "double authentification",
+      "hébergé en Suisse",
+      "propriétaire",
+      "gestion locative"
+     ],
+     "fiche_google": "Vos données locatives dans un tableur partagé ? Gestorent protège l'accès par une double authentification. Chaque compte est séparé des autres, et les données sont hébergées en Suisse. Essai gratuit de 30 jours, toutes les fonctions, sans carte bancaire. https://gestorent.ch",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-15/histoire/histoire-2026-12-15-fr.mp4"
+    },
+    "de": {
+     "texte": "Ihre Mietdaten in einer geteilten Tabelle?\n\nGestorent schützt den Zugang mit Zwei-Faktor-Anmeldung. Jedes Konto ist von den anderen getrennt, und die Daten sind in der Schweiz gehostet.\n\n30 Tage gratis testen, alle Funktionen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\nVirtueller Moderator, mit KI erstellt.\n\n#Datenschutz #Mietverwaltung #Vermieter #ImmobilienSchweiz",
+     "titre": "Mietdaten geschützt",
+     "tags_youtube": [
+      "Sicherheit",
+      "Zwei-Faktor",
+      "Schweizer Hosting",
+      "Vermieter",
+      "Mietverwaltung"
+     ],
+     "fiche_google": "Ihre Mietdaten in einer geteilten Tabelle? Gestorent schützt den Zugang mit Zwei-Faktor-Anmeldung. Jedes Konto ist von den anderen getrennt, und die Daten sind in der Schweiz gehostet. 30 Tage gratis testen, alle Funktionen, ohne Kreditkarte. https://gestorent.ch/de",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-15/histoire/histoire-2026-12-15-de.mp4"
+    }
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "theme": "accueil : valeur, dette, rendement",
+   "angle": "Valeur, dette, taux d'endettement et rendement sur un seul écran",
+   "theme_visuel": "chocolat",
+   "voix": "Vivienne",
+   "cta": "essai",
+   "fr": {
+    "visuel": {
+     "k": "Votre parc immobilier",
+     "h": "Valeur, dette, rendement.<br>D'un coup d'œil.",
+     "b": [
+      "Taux d'endettement (LTV) calculé",
+      "Rendement et trésorerie",
+      "Pour tout le parc ou société par société"
+     ]
+    },
+    "texte": "Rendement locatif en Suisse : vous le recalculez encore à la main, bien par bien ?\n\nSur l'accueil de Gestorent, le logiciel suisse de gestion locative, vous voyez la valeur de vos biens, la dette, le taux d'endettement (LTV), le rendement et la trésorerie. Pour l'ensemble de vos biens, ou société par société.\n\nEssai gratuit de 30 jours, sans carte bancaire.\n👉 gestorent.ch\n\n#rendementlocatif #proprietaire #immobiliersuisse",
+    "alt": "Visuel Gestorent sur fond chocolat : Valeur, dette, rendement d'un coup d'œil. Taux d'endettement LTV calculé, rendement et trésorerie, pour tout le parc ou société par société.",
+    "fiche_google": "Rendement locatif en Suisse : sur l'accueil de Gestorent, le logiciel suisse de gestion locative, vous voyez la valeur de vos biens, la dette, le taux d'endettement (LTV), le rendement et la trésorerie, pour l'ensemble de vos biens ou société par société. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch",
+    "titre_youtube": "Rendement locatif d'un coup d'œil | Gestorent",
+    "tags_youtube": [
+     "rendement locatif",
+     "taux d'endettement",
+     "propriétaire",
+     "Suisse",
+     "gestion locative"
+    ],
+    "hashtags_yt": "#rendementlocatif #gestionlocative #immobiliersuisse",
+    "voix_off": "Votre rendement locatif, vous le recalculez encore à la main ? Sur l'accueil de Gestorent, vous voyez la valeur de vos biens, la dette et le taux d'endettement. Le rendement et la trésorerie aussi, pour tout votre parc ou société par société. Essai gratuit de trente jours, sans carte bancaire, sur gestorent point c h.",
+    "diapos": [
+     {
+      "k": "Propriétaire en Suisse ?",
+      "h": "Votre rendement<br>à la main ?"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Valeur<br>et dette",
+      "s": "Le taux d'endettement (LTV) calculé"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Rendement<br>et trésorerie",
+      "s": "Sur l'écran d'accueil"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Tout le parc<br>ou par société",
+      "s": "Vous choisissez la vue"
+     },
+     {
+      "k": "Sans carte bancaire",
+      "h": "Essai gratuit<br>30 jours",
+      "s": "Toutes les fonctions",
+      "u": "gestorent.ch"
+     }
+    ],
+    "cta_visuel": "Essai gratuit 30 jours, sans carte bancaire",
+    "description_youtube": "Rendement locatif en Suisse : sur l'accueil de Gestorent, le logiciel suisse de gestion locative, vous voyez la valeur de vos biens, la dette, le taux d'endettement (LTV), le rendement et la trésorerie, pour l'ensemble de vos biens ou société par société. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch #rendementlocatif #gestionlocative #immobiliersuisse",
+    "media_image": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-16/gestorent-2026-12-16-fr.png",
+    "media_video": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-16/gestorent-2026-12-16-fr.mp4"
+   },
+   "de": {
+    "visuel": {
+     "k": "Ihr Immobilienbestand",
+     "h": "Wert, Schulden, Rendite.<br>Auf einen Blick.",
+     "b": [
+      "Belehnungsgrad (LTV) berechnet",
+      "Rendite und Liquidität",
+      "Für den ganzen Bestand oder je Gesellschaft"
+     ]
+    },
+    "texte": "Mietrendite in der Schweiz: Rechnen Sie sie noch von Hand aus, Objekt für Objekt?\n\nAuf der Startseite von Gestorent, der Schweizer Software für die Mietverwaltung, sehen Sie den Wert Ihrer Liegenschaften, die Schulden, den Belehnungsgrad (LTV), die Rendite und die Liquidität. Für alle Objekte zusammen oder je Gesellschaft.\n\n30 Tage gratis testen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Rendite #Vermieter #ImmobilienSchweiz",
+    "alt": "Gestorent-Visual auf schokoladenbraunem Hintergrund: Wert, Schulden, Rendite auf einen Blick. Belehnungsgrad LTV berechnet, Rendite und Liquidität, für den ganzen Bestand oder je Gesellschaft.",
+    "fiche_google": "Mietrendite in der Schweiz: Auf der Startseite von Gestorent, der Schweizer Software für die Mietverwaltung, sehen Sie Wert, Schulden, Belehnungsgrad (LTV), Rendite und Liquidität Ihrer Liegenschaften, für alle Objekte zusammen oder je Gesellschaft. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de",
+    "titre_youtube": "Mietrendite auf einen Blick | Gestorent",
+    "tags_youtube": [
+     "Mietrendite",
+     "Belehnungsgrad",
+     "Vermieter",
+     "Schweiz",
+     "Mietverwaltung"
+    ],
+    "hashtags_yt": "#Rendite #Mietverwaltung #ImmobilienSchweiz",
+    "voix_off": "Ihre Mietrendite, rechnen Sie die noch von Hand aus? Auf der Startseite von Gestorent sehen Sie den Wert Ihrer Liegenschaften, die Schulden und den Belehnungsgrad. Dazu Rendite und Liquidität, für den ganzen Bestand oder je Gesellschaft. Dreissig Tage gratis testen, ohne Kreditkarte, auf gestorent punkt c h.",
+    "diapos": [
+     {
+      "k": "Vermieter in der Schweiz?",
+      "h": "Rendite noch<br>von Hand?"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "Wert und<br>Schulden",
+      "s": "Der Belehnungsgrad (LTV) berechnet"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "Rendite und<br>Liquidität",
+      "s": "Auf der Startseite"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "Alles oder je<br>Gesellschaft",
+      "s": "Sie wählen die Ansicht"
+     },
+     {
+      "k": "Ohne Kreditkarte",
+      "h": "30 Tage<br>gratis testen",
+      "s": "Alle Funktionen",
+      "u": "gestorent.ch/de"
+     }
+    ],
+    "cta_visuel": "30 Tage gratis testen, ohne Kreditkarte",
+    "description_youtube": "Mietrendite in der Schweiz: Auf der Startseite von Gestorent, der Schweizer Software für die Mietverwaltung, sehen Sie Wert, Schulden, Belehnungsgrad (LTV), Rendite und Liquidität Ihrer Liegenschaften, für alle Objekte zusammen oder je Gesellschaft. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de #Rendite #Mietverwaltung #ImmobilienSchweiz",
+    "media_image": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-16/gestorent-2026-12-16-de.png",
+    "media_video": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-16/gestorent-2026-12-16-de.mp4"
+   },
+   "reel": {
+    "style": "choc · synthwave",
+    "horaire": {
+     "fr": "12:15",
+     "de": "12:25"
+    },
+    "fr": {
+     "texte": "Un locataire germanophone ? Une locataire italophone ?\n\nGestorent fonctionne en français, en allemand, en anglais et en italien. Chaque utilisateur choisit sa langue.\n\nEssai gratuit de 30 jours, toutes les fonctions, sans carte bancaire.\n👉 gestorent.ch\n\n#GestionLocative #Suisse #Proprietaire #Multilingue",
+     "titre": "4 langues, 1 application",
+     "tags_youtube": [
+      "quatre langues",
+      "gestion locative",
+      "Suisse",
+      "propriétaire",
+      "application"
+     ],
+     "fiche_google": "Un locataire germanophone ? Une locataire italophone ? Gestorent fonctionne en français, en allemand, en anglais et en italien. Chaque utilisateur choisit sa langue. Essai gratuit de 30 jours, toutes les fonctions, sans carte bancaire. https://gestorent.ch",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-16/reel/reel-2026-12-16-fr.mp4"
+    },
+    "de": {
+     "texte": "Französisch, Deutsch, Englisch, Italienisch?\n\nGestorent läuft in vier Sprachen. Jede Person wählt ihre eigene Sprache.\n\n30 Tage gratis testen, alle Funktionen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Mietverwaltung #Schweiz #Vermieter #Mehrsprachig",
+     "titre": "4 Sprachen, 1 App",
+     "tags_youtube": [
+      "vier Sprachen",
+      "Mietverwaltung",
+      "Schweiz",
+      "Vermieter",
+      "App"
+     ],
+     "fiche_google": "Französisch, Deutsch, Englisch, Italienisch? Gestorent läuft in vier Sprachen. Jede Person wählt ihre eigene Sprache. 30 Tage gratis testen, alle Funktionen, ohne Kreditkarte. https://gestorent.ch/de",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-16/reel/reel-2026-12-16-de.mp4"
+    }
+   },
+   "histoire": {
+    "style": "H présentation baux",
+    "voix": "voix off Charon",
+    "horaire": {
+     "fr": "19:30",
+     "de": "19:40"
+    },
+    "fr": {
+     "texte": "Vous êtes propriétaire. Pas juriste.\n\nBaux à loyer, avis de fixation, hausses de loyer : Gestorent calcule, remplit la formule officielle, et vous vérifiez avant d'envoyer.\n\nDécouverte : gratuit pour 1 location, sans limite de durée.\n👉 gestorent.ch\n\nVoix off générée par IA.\n\n#BailALoyer #GestionLocative #Proprietaire #ImmobilierSuisse",
+     "titre": "Baux et avis officiels",
+     "tags_youtube": [
+      "bail à loyer",
+      "avis de fixation",
+      "hausse de loyer",
+      "formule officielle",
+      "Suisse"
+     ],
+     "fiche_google": "Vous êtes propriétaire. Pas juriste. Baux à loyer, avis de fixation, hausses de loyer : Gestorent calcule, remplit la formule officielle, et vous vérifiez avant d'envoyer. Découverte : gratuit pour 1 location, sans limite de durée. https://gestorent.ch",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-16/histoire/histoire-2026-12-16-fr.mp4"
+    },
+    "de": {
+     "texte": "Sie sind Vermieter. Kein Jurist.\n\nMietverträge, Anfangsmietzins, Mietzinserhöhungen: Gestorent rechnet, füllt das amtliche Formular aus, und Sie prüfen vor dem Versand.\n\nEntdecken: gratis für 1 Vermietung, ohne zeitliche Begrenzung.\n👉 gestorent.ch/de\n\nSprecherstimme mit KI erzeugt.\n\n#Mietvertrag #Mietverwaltung #Vermieter #ImmobilienSchweiz",
+     "titre": "Mietverträge und amtliche Formulare",
+     "tags_youtube": [
+      "Mietvertrag",
+      "Anfangsmietzins",
+      "Mietzinserhöhung",
+      "amtliches Formular",
+      "Schweiz"
+     ],
+     "fiche_google": "Sie sind Vermieter. Kein Jurist. Mietverträge, Anfangsmietzins, Mietzinserhöhungen: Gestorent rechnet, füllt das amtliche Formular aus, und Sie prüfen vor dem Versand. Entdecken: gratis für 1 Vermietung, ohne zeitliche Begrenzung. https://gestorent.ch/de",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-16/histoire/histoire-2026-12-16-de.mp4"
+    }
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "theme": "dépenses par bien",
+   "angle": "Chaque dépense rattachée à son bien ou à sa société, ponctuelle ou récurrente",
+   "theme_visuel": "clair",
+   "voix": "Gemini Puck",
+   "cta": "essai",
+   "fr": {
+    "visuel": {
+     "k": "Dépenses immobilières",
+     "h": "Chaque franc<br>à sa place.",
+     "b": [
+      "Par bien ou par société",
+      "Ponctuelles ou récurrentes",
+      "Ce qui est reçu, ce qui est payé"
+     ]
+    },
+    "texte": "Dépenses immobilières en Suisse : la facture du chauffagiste, c'était pour quel immeuble ?\n\nDans Gestorent, le logiciel suisse de gestion locative, chaque dépense est rattachée à son bien ou à sa société, ponctuelle ou récurrente. Vous voyez ce qui est reçu et ce qui est payé, sans tableur à tenir à côté.\n\nEssai gratuit de 30 jours, sans carte bancaire.\n👉 gestorent.ch\n\n#depenses #proprietaire #gestionlocative",
+    "alt": "Visuel Gestorent sur fond clair : Chaque franc à sa place. Dépenses par bien ou par société, ponctuelles ou récurrentes, ce qui est reçu et ce qui est payé.",
+    "fiche_google": "Dépenses immobilières en Suisse : dans Gestorent, le logiciel suisse de gestion locative, chaque dépense est rattachée à son bien ou à sa société, ponctuelle ou récurrente. Vous voyez ce qui est reçu et ce qui est payé, sans tableur. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch",
+    "titre_youtube": "Dépenses immobilières par bien | Gestorent",
+    "tags_youtube": [
+     "dépenses immobilières",
+     "frais d'immeuble",
+     "propriétaire",
+     "Suisse",
+     "gestion locative"
+    ],
+    "hashtags_yt": "#depenses #gestionlocative #immobiliersuisse",
+    "voix_off": "La facture du chauffagiste, c'était pour quel immeuble, déjà ? Ici, chaque dépense est rattachée à son bien ou à sa société. Ponctuelle, ou récurrente. Vous voyez ce qui est reçu, et ce qui est payé, sans tableur à côté. Essai gratuit de trente jours, sans carte bancaire.",
+    "diapos": [
+     {
+      "k": "Cette facture…",
+      "h": "C'était pour<br>quel immeuble ?"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Par bien ou<br>par société",
+      "s": "Chaque dépense à sa place"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Ponctuelles ou<br>récurrentes",
+      "s": "Saisies une fois"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Reçu<br>et payé",
+      "s": "Sans tableur à côté"
+     },
+     {
+      "k": "Sans carte bancaire",
+      "h": "Essai gratuit<br>30 jours",
+      "s": "Toutes les fonctions",
+      "u": "gestorent.ch"
+     }
+    ],
+    "cta_visuel": "Essai gratuit 30 jours, sans carte bancaire",
+    "description_youtube": "Dépenses immobilières en Suisse : dans Gestorent, le logiciel suisse de gestion locative, chaque dépense est rattachée à son bien ou à sa société, ponctuelle ou récurrente. Vous voyez ce qui est reçu et ce qui est payé, sans tableur. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch #depenses #gestionlocative #immobiliersuisse",
+    "media_image": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-17/gestorent-2026-12-17-fr.png",
+    "media_video": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-17/gestorent-2026-12-17-fr.mp4"
+   },
+   "de": {
+    "visuel": {
+     "k": "Liegenschaftskosten",
+     "h": "Jeder Franken<br>am richtigen Ort.",
+     "b": [
+      "Je Objekt oder je Gesellschaft",
+      "Einmalig oder wiederkehrend",
+      "Was eingeht, was bezahlt wird"
+     ]
+    },
+    "texte": "Liegenschaftskosten in der Schweiz: Die Rechnung vom Heizungsmonteur, für welches Haus war die schon wieder?\n\nIn Gestorent, der Schweizer Software für die Mietverwaltung, wird jede Ausgabe ihrem Objekt oder ihrer Gesellschaft zugeordnet, einmalig oder wiederkehrend. Sie sehen, was eingeht und was bezahlt wird, ohne Tabelle daneben.\n\n30 Tage gratis testen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Liegenschaftskosten #Vermieter #Mietverwaltung",
+    "alt": "Gestorent-Visual auf hellem Hintergrund: Jeder Franken am richtigen Ort. Ausgaben je Objekt oder Gesellschaft, einmalig oder wiederkehrend, was eingeht und was bezahlt wird.",
+    "fiche_google": "Liegenschaftskosten in der Schweiz: In Gestorent, der Schweizer Software für die Mietverwaltung, wird jede Ausgabe ihrem Objekt oder ihrer Gesellschaft zugeordnet, einmalig oder wiederkehrend. Sie sehen, was eingeht und was bezahlt wird, ohne Tabelle. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de",
+    "titre_youtube": "Liegenschaftskosten je Objekt | Gestorent",
+    "tags_youtube": [
+     "Liegenschaftskosten",
+     "Nebenkosten",
+     "Vermieter",
+     "Schweiz",
+     "Mietverwaltung"
+    ],
+    "hashtags_yt": "#Liegenschaftskosten #Mietverwaltung #ImmobilienSchweiz",
+    "voix_off": "Die Rechnung vom Heizungsmonteur, für welches Haus war die schon wieder? Hier wird jede Ausgabe ihrem Objekt oder ihrer Gesellschaft zugeordnet. Einmalig, oder wiederkehrend. Sie sehen, was eingeht, und was bezahlt wird, ohne Tabelle daneben. Dreissig Tage gratis testen, ohne Kreditkarte.",
+    "diapos": [
+     {
+      "k": "Diese Rechnung…",
+      "h": "Für welches<br>Haus war sie?"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "Je Objekt oder<br>Gesellschaft",
+      "s": "Jede Ausgabe am richtigen Ort"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "Einmalig oder<br>wiederkehrend",
+      "s": "Einmal erfasst"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "Eingang und<br>Zahlung",
+      "s": "Ohne Tabelle daneben"
+     },
+     {
+      "k": "Ohne Kreditkarte",
+      "h": "30 Tage<br>gratis testen",
+      "s": "Alle Funktionen",
+      "u": "gestorent.ch/de"
+     }
+    ],
+    "cta_visuel": "30 Tage gratis testen, ohne Kreditkarte",
+    "description_youtube": "Liegenschaftskosten in der Schweiz: In Gestorent, der Schweizer Software für die Mietverwaltung, wird jede Ausgabe ihrem Objekt oder ihrer Gesellschaft zugeordnet, einmalig oder wiederkehrend. Sie sehen, was eingeht und was bezahlt wird, ohne Tabelle. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de #Liegenschaftskosten #Mietverwaltung #ImmobilienSchweiz",
+    "media_image": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-17/gestorent-2026-12-17-de.png",
+    "media_video": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-17/gestorent-2026-12-17-de.mp4"
+   },
+   "reel": {
+    "style": "G messagerie · funk",
+    "horaire": {
+     "fr": "12:15",
+     "de": "12:25"
+    },
+    "fr": {
+     "texte": "Un locataire entre le 15 du mois : combien facturer ?\n\nGestorent calcule le loyer au prorata, au jour près, et prépare la QR-facture.\n\nPro : CHF 25.– par mois, jusqu'à 10 locations.\n👉 gestorent.ch\n\n#QRFacture #GestionLocative #Proprietaire #ImmobilierSuisse",
+     "titre": "Loyer au prorata, au jour près",
+     "tags_youtube": [
+      "loyer au prorata",
+      "QR-facture",
+      "propriétaire",
+      "Suisse",
+      "gestion locative"
+     ],
+     "fiche_google": "Un locataire entre le 15 du mois : combien facturer ? Gestorent calcule le loyer au prorata, au jour près, et prépare la QR-facture. Pro : CHF 25.– par mois, jusqu'à 10 locations. https://gestorent.ch",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-17/reel/reel-2026-12-17-fr.mp4"
+    },
+    "de": {
+     "texte": "Einzug am 15. des Monats: Wie viel verrechnen?\n\nGestorent berechnet die Miete anteilig, auf den Tag genau, und bereitet die QR-Rechnung vor.\n\nPro: CHF 25.– pro Monat, bis 10 Vermietungen.\n👉 gestorent.ch/de\n\n#QRRechnung #Mietverwaltung #Vermieter #ImmobilienSchweiz",
+     "titre": "Miete anteilig, auf den Tag genau",
+     "tags_youtube": [
+      "anteilige Miete",
+      "QR-Rechnung",
+      "Vermieter",
+      "Schweiz",
+      "Mietverwaltung"
+     ],
+     "fiche_google": "Einzug am 15. des Monats: Wie viel verrechnen? Gestorent berechnet die Miete anteilig, auf den Tag genau, und bereitet die QR-Rechnung vor. Pro: CHF 25.– pro Monat, bis 10 Vermietungen. https://gestorent.ch/de",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-17/reel/reel-2026-12-17-de.mp4"
+    }
+   },
+   "histoire": {
+    "style": "IA réaliste",
+    "voix": "voix Vivienne",
+    "horaire": {
+     "fr": "19:30",
+     "de": "19:40"
+    },
+    "fr": {
+     "texte": "Votre immeuble, et maintenant celui de votre sœur ?\n\nDans Gestorent, chaque propriétaire a son propre suivi, ou tout réuni d'un clic. Les loyers de chacun restent séparés.\n\nPour les petits gestionnaires immobiliers : CHF 99.– par mois, 50 locations comprises, puis CHF 0.50 par location.\n👉 gestorent.ch\n\nScène fictive générée par IA.\n\n#GestionImmobiliere #Proprietaire #ImmobilierSuisse #GestionLocative",
+     "titre": "Plusieurs propriétaires, un suivi",
+     "tags_youtube": [
+      "plusieurs propriétaires",
+      "mandat",
+      "gestion immobilière",
+      "Suisse",
+      "loyers"
+     ],
+     "fiche_google": "Votre immeuble, et maintenant celui de votre sœur ? Dans Gestorent, chaque propriétaire a son propre suivi, ou tout réuni d'un clic. Les loyers de chacun restent séparés. Pour les petits gestionnaires immobiliers : CHF 99.– par mois, 50 locations comprises, puis CHF 0.50 par location. https://gestorent.ch",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-17/histoire/histoire-2026-12-17-fr.mp4"
+    },
+    "de": {
+     "texte": "Ihre Liegenschaft, und jetzt auch die Ihrer Schwester?\n\nIn Gestorent hat jeder Eigentümer seine eigene Übersicht, oder alles zusammen mit einem Klick. Die Mieten bleiben getrennt.\n\nFür kleine Immobilienverwalter: CHF 99.– pro Monat, 50 Vermietungen inbegriffen, danach CHF 0.50 je Vermietung.\n👉 gestorent.ch/de\n\nFiktive Szene, mit KI erstellt.\n\n#Immobilienverwaltung #Vermieter #ImmobilienSchweiz #Mietverwaltung",
+     "titre": "Mehrere Eigentümer, eine Übersicht",
+     "tags_youtube": [
+      "mehrere Eigentümer",
+      "Mandat",
+      "Immobilienverwaltung",
+      "Schweiz",
+      "Mieten"
+     ],
+     "fiche_google": "Ihre Liegenschaft, und jetzt auch die Ihrer Schwester? In Gestorent hat jeder Eigentümer seine eigene Übersicht, oder alles zusammen mit einem Klick. Die Mieten bleiben getrennt. Für kleine Immobilienverwalter: CHF 99.– pro Monat, 50 Vermietungen inbegriffen, danach CHF 0.50 je Vermietung. https://gestorent.ch/de",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-17/histoire/histoire-2026-12-17-de.mp4"
+    }
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "theme": "cotitulaires, garants et délai de congé",
+   "angle": "Un bail, ses cotitulaires et ses garants, et le délai de congé surveillé",
+   "theme_visuel": "chocolat",
+   "voix": "Gemini Orus",
+   "cta": "gratuit",
+   "fr": {
+    "visuel": {
+     "k": "Bail et locataires",
+     "h": "Tout le monde<br>sur le même bail.",
+     "b": [
+      "Cotitulaires et garants rattachés au bail",
+      "Le délai de congé est surveillé",
+      "Un bail par bien, sans doublon"
+     ]
+    },
+    "texte": "Bail en Suisse : un couple, un garant, et qui doit recevoir quoi ?\n\nDans Gestorent, le logiciel suisse de gestion locative, chaque bien a son bail, avec ses cotitulaires et ses garants. Le délai de congé est surveillé, et vous savez à tout moment qui est lié au contrat.\n\nGratuit pour 1 location, sans limite de durée.\n👉 gestorent.ch\n\n#bail #proprietaire #gestionlocative",
+    "alt": "Visuel Gestorent sur fond chocolat : Tout le monde sur le même bail. Cotitulaires et garants rattachés au bail, délai de congé surveillé, un bail par bien.",
+    "fiche_google": "Bail en Suisse : dans Gestorent, le logiciel suisse de gestion locative, chaque bien a son bail, avec ses cotitulaires et ses garants. Le délai de congé est surveillé. Gratuit pour 1 location, sans limite de durée. https://gestorent.ch",
+    "titre_youtube": "Cotitulaires et garants du bail | Gestorent",
+    "tags_youtube": [
+     "bail",
+     "cotitulaire",
+     "garant",
+     "Suisse",
+     "gestion locative"
+    ],
+    "hashtags_yt": "#bail #gestionlocative #immobiliersuisse",
+    "voix_off": "Un couple qui signe ensemble, un garant, et le délai de congé à ne pas manquer ? Ici, chaque bien a son bail, avec ses cotitulaires et ses garants. Le délai de congé est surveillé pour vous. Gratuit pour une location, sans limite de durée.",
+    "diapos": [
+     {
+      "k": "Un couple, un garant…",
+      "h": "Qui est lié<br>au bail ?"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Cotitulaires<br>et garants",
+      "s": "Rattachés au bail"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Délai de congé<br>surveillé",
+      "s": "Vous êtes prévenu à temps"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Un bail<br>par bien",
+      "s": "Sans doublon"
+     },
+     {
+      "k": "Une seule location ?",
+      "h": "Gratuit,<br>sans limite",
+      "s": "Sans limite de durée",
+      "u": "gestorent.ch"
+     }
+    ],
+    "cta_visuel": "Gratuit pour 1 location, sans limite de durée",
+    "description_youtube": "Bail en Suisse : dans Gestorent, le logiciel suisse de gestion locative, chaque bien a son bail, avec ses cotitulaires et ses garants. Le délai de congé est surveillé. Gratuit pour 1 location, sans limite de durée. https://gestorent.ch #bail #gestionlocative #immobiliersuisse",
+    "media_image": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-18/gestorent-2026-12-18-fr.png",
+    "media_video": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-18/gestorent-2026-12-18-fr.mp4"
+   },
+   "de": {
+    "visuel": {
+     "k": "Mietvertrag und Mieter",
+     "h": "Alle auf demselben<br>Mietvertrag.",
+     "b": [
+      "Solidarmieter und Bürgen beim Vertrag",
+      "Die Kündigungsfrist wird überwacht",
+      "Ein Mietvertrag pro Objekt, ohne Doppel"
+     ]
+    },
+    "texte": "Mietvertrag in der Schweiz: ein Paar, ein Bürge, und wer muss was erhalten?\n\nIn Gestorent, der Schweizer Software für die Mietverwaltung, hat jedes Objekt seinen Mietvertrag, mit Solidarmietern und Bürgen. Die Kündigungsfrist wird überwacht, und Sie wissen jederzeit, wer an den Vertrag gebunden ist.\n\nGratis für 1 Vermietung, ohne zeitliche Begrenzung.\n👉 gestorent.ch/de\n\n#Mietvertrag #Vermieter #Mietverwaltung",
+    "alt": "Gestorent-Visual auf schokoladenbraunem Hintergrund: Alle auf demselben Mietvertrag. Solidarmieter und Bürgen beim Vertrag, Kündigungsfrist überwacht, ein Mietvertrag pro Objekt.",
+    "fiche_google": "Mietvertrag in der Schweiz: In Gestorent, der Schweizer Software für die Mietverwaltung, hat jedes Objekt seinen Mietvertrag, mit Solidarmietern und Bürgen. Die Kündigungsfrist wird überwacht. Gratis für 1 Vermietung, ohne zeitliche Begrenzung. https://gestorent.ch/de",
+    "titre_youtube": "Solidarmieter und Bürgen | Gestorent",
+    "tags_youtube": [
+     "Mietvertrag",
+     "Solidarmieter",
+     "Bürgschaft",
+     "Schweiz",
+     "Mietverwaltung"
+    ],
+    "hashtags_yt": "#Mietvertrag #Mietverwaltung #ImmobilienSchweiz",
+    "voix_off": "Ein Paar unterschreibt gemeinsam, dazu ein Bürge, und die Kündigungsfrist darf nicht verpasst werden? Hier hat jedes Objekt seinen Mietvertrag, mit Solidarmietern und Bürgen. Die Kündigungsfrist wird für Sie überwacht. Gratis für eine Vermietung, ohne zeitliche Begrenzung.",
+    "diapos": [
+     {
+      "k": "Ein Paar, ein Bürge…",
+      "h": "Wer ist an den<br>Vertrag gebunden?"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "Solidarmieter<br>und Bürgen",
+      "s": "Beim Mietvertrag erfasst"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "Kündigungsfrist<br>überwacht",
+      "s": "Sie werden rechtzeitig erinnert"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "Ein Vertrag<br>pro Objekt",
+      "s": "Ohne Doppel"
+     },
+     {
+      "k": "Nur eine Vermietung?",
+      "h": "Gratis, ohne<br>Begrenzung",
+      "s": "Ohne zeitliche Begrenzung",
+      "u": "gestorent.ch/de"
+     }
+    ],
+    "cta_visuel": "Gratis für 1 Vermietung, ohne zeitliche Begrenzung",
+    "description_youtube": "Mietvertrag in der Schweiz: In Gestorent, der Schweizer Software für die Mietverwaltung, hat jedes Objekt seinen Mietvertrag, mit Solidarmietern und Bürgen. Die Kündigungsfrist wird überwacht. Gratis für 1 Vermietung, ohne zeitliche Begrenzung. https://gestorent.ch/de #Mietvertrag #Mietverwaltung #ImmobilienSchweiz",
+    "media_image": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-18/gestorent-2026-12-18-de.png",
+    "media_video": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-18/gestorent-2026-12-18-de.mp4"
+   },
+   "reel": {
+    "style": "choc · trap",
+    "horaire": {
+     "fr": "12:15",
+     "de": "12:25"
+    },
+    "fr": {
+     "texte": "Loyer reçu ? Vous le savez.\n\nVotre relevé bancaire importé, Gestorent reconnaît chaque loyer et vous prévient. Un retard ? Le rappel est déjà prêt.\n\nPro : CHF 25.– par mois, jusqu'à 10 locations.\n👉 gestorent.ch\n\n#Loyer #GestionLocative #Proprietaire #ImmobilierSuisse",
+     "titre": "Loyer reçu : vous êtes prévenu",
+     "tags_youtube": [
+      "loyer reçu",
+      "relevé bancaire",
+      "notification",
+      "Suisse",
+      "gestion locative"
+     ],
+     "fiche_google": "Loyer reçu ? Vous le savez. Votre relevé bancaire importé, Gestorent reconnaît chaque loyer et vous prévient. Un retard ? Le rappel est déjà prêt. Pro : CHF 25.– par mois, jusqu'à 10 locations. https://gestorent.ch",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-18/reel/reel-2026-12-18-fr.mp4"
+    },
+    "de": {
+     "texte": "Miete eingegangen? Sie wissen es.\n\nKontoauszug importiert: Gestorent erkennt jede Miete und benachrichtigt Sie. Ein Rückstand? Die Mahnung ist schon bereit.\n\nPro: CHF 25.– pro Monat, bis 10 Vermietungen.\n👉 gestorent.ch/de\n\n#Mietzins #Mietverwaltung #Vermieter #ImmobilienSchweiz",
+     "titre": "Miete eingegangen: Sie wissen es",
+     "tags_youtube": [
+      "Miete eingegangen",
+      "Kontoauszug",
+      "Benachrichtigung",
+      "Schweiz",
+      "Mietverwaltung"
+     ],
+     "fiche_google": "Miete eingegangen? Sie wissen es. Kontoauszug importiert: Gestorent erkennt jede Miete und benachrichtigt Sie. Ein Rückstand? Die Mahnung ist schon bereit. Pro: CHF 25.– pro Monat, bis 10 Vermietungen. https://gestorent.ch/de",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-18/reel/reel-2026-12-18-de.mp4"
+    }
+   },
+   "histoire": {
+    "style": "D avatar",
+    "voix": "voix propre de l'avatar",
+    "horaire": {
+     "fr": "19:30",
+     "de": "19:40"
+    },
+    "fr": {
+     "texte": "Des appartements, une PPE, des places de parc ?\n\nDans Gestorent, tout se gère au même endroit, bien par bien : loyers, charges et documents réunis.\n\nBusiness : CHF 59.– par mois, 30 locations comprises, puis CHF 0.50 par location.\n👉 gestorent.ch\n\nPrésentatrice virtuelle générée par IA.\n\n#PPE #GestionLocative #Proprietaire #ImmobilierSuisse",
+     "titre": "Appartements, PPE et parkings",
+     "tags_youtube": [
+      "PPE",
+      "places de parc",
+      "appartements",
+      "Suisse",
+      "gestion locative"
+     ],
+     "fiche_google": "Des appartements, une PPE, des places de parc ? Dans Gestorent, tout se gère au même endroit, bien par bien : loyers, charges et documents réunis. Business : CHF 59.– par mois, 30 locations comprises, puis CHF 0.50 par location. https://gestorent.ch",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-18/histoire/histoire-2026-12-18-fr.mp4"
+    },
+    "de": {
+     "texte": "Wohnungen, Stockwerkeigentum, Parkplätze?\n\nIn Gestorent ist alles an einem Ort, Objekt für Objekt: Mieten, Nebenkosten und Dokumente vereint.\n\nBusiness: CHF 59.– pro Monat, 30 Vermietungen inbegriffen, danach CHF 0.50 je Vermietung.\n👉 gestorent.ch/de\n\nVirtuelle Moderatorin, mit KI erstellt.\n\n#Stockwerkeigentum #Mietverwaltung #Vermieter #ImmobilienSchweiz",
+     "titre": "Wohnungen, STWE und Parkplätze",
+     "tags_youtube": [
+      "Stockwerkeigentum",
+      "Parkplätze",
+      "Wohnungen",
+      "Schweiz",
+      "Mietverwaltung"
+     ],
+     "fiche_google": "Wohnungen, Stockwerkeigentum, Parkplätze? In Gestorent ist alles an einem Ort, Objekt für Objekt: Mieten, Nebenkosten und Dokumente vereint. Business: CHF 59.– pro Monat, 30 Vermietungen inbegriffen, danach CHF 0.50 je Vermietung. https://gestorent.ch/de",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-18/histoire/histoire-2026-12-18-de.mp4"
+    }
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "theme": "connecteurs comptables",
+   "angle": "Vos chiffres vers Banana, Bexio, Abacus/AbaNinja ou Crésus",
+   "theme_visuel": "clair",
+   "voix": "Vivienne",
+   "cta": "p99",
+   "fr": {
+    "visuel": {
+     "k": "Connecteurs comptables",
+     "h": "Vos chiffres,<br>dans votre logiciel.",
+     "b": [
+      "Banana, Bexio, Abacus/AbaNinja, Crésus",
+      "Mandats pour le compte de propriétaires",
+      "Pour les petits gestionnaires immobiliers"
+     ]
+    },
+    "texte": "Comptabilité immobilière en Suisse : vous ressaisissez encore les loyers dans votre logiciel comptable ?\n\nGestorent, le logiciel suisse de gestion locative, se connecte à Banana, Bexio, Abacus/AbaNinja et Crésus. Vous gérez aussi des biens pour le compte d'autres propriétaires ? Chaque mandat a son propre suivi.\n\nPour les petits gestionnaires immobiliers : CHF 99.– par mois, 50 locations comprises, puis CHF 0.50 par location.\n👉 gestorent.ch\n\n#comptabilite #immobiliersuisse #gestionimmobiliere",
+    "alt": "Visuel Gestorent sur fond clair : Vos chiffres dans votre logiciel. Connecteurs Banana, Bexio, Abacus/AbaNinja, Crésus, mandats pour le compte de propriétaires, pour les petits gestionnaires immobiliers.",
+    "fiche_google": "Comptabilité immobilière en Suisse : Gestorent, le logiciel suisse de gestion locative, se connecte à Banana, Bexio, Abacus/AbaNinja et Crésus, et suit chaque mandat pour le compte d'autres propriétaires. Pour les petits gestionnaires immobiliers : CHF 99.– par mois, 50 locations comprises, puis CHF 0.50 par location. https://gestorent.ch",
+    "titre_youtube": "Connecteurs comptables Bexio, Banana | Gestorent",
+    "tags_youtube": [
+     "comptabilité immobilière",
+     "Bexio",
+     "Banana",
+     "Crésus",
+     "Suisse"
+    ],
+    "hashtags_yt": "#comptabilite #gestionimmobiliere #immobiliersuisse",
+    "voix_off": "Vous ressaisissez encore les loyers dans votre logiciel comptable ? Gestorent se connecte à Banana, Bexio, Abacus et Crésus. Et si vous gérez des biens pour d'autres propriétaires, chaque mandat a son suivi. Pour les petits gestionnaires immobiliers : quatre-vingt-dix-neuf francs par mois, cinquante locations comprises, sur gestorent point c h.",
+    "diapos": [
+     {
+      "k": "Encore de la ressaisie ?",
+      "h": "Les loyers dans<br>votre compta ?"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Banana,<br>Bexio…",
+      "s": "Abacus/AbaNinja et Crésus aussi"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Mandats<br>suivis",
+      "s": "Pour le compte d'autres propriétaires"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Une vue<br>par mandat",
+      "s": "Ou tout réuni"
+     },
+     {
+      "k": "Petits gestionnaires immobiliers",
+      "h": "CHF 99.–<br>par mois",
+      "s": "50 locations comprises, puis CHF 0.50",
+      "u": "gestorent.ch"
+     }
+    ],
+    "cta_visuel": "CHF 99.– / mois, 50 locations comprises",
+    "description_youtube": "Comptabilité immobilière en Suisse : Gestorent, le logiciel suisse de gestion locative, se connecte à Banana, Bexio, Abacus/AbaNinja et Crésus, et suit chaque mandat pour le compte d'autres propriétaires. Pour les petits gestionnaires immobiliers : CHF 99.– par mois, 50 locations comprises, puis CHF 0.50 par location. https://gestorent.ch #comptabilite #gestionimmobiliere #immobiliersuisse",
+    "media_image": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-19/gestorent-2026-12-19-fr.png",
+    "media_video": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-19/gestorent-2026-12-19-fr.mp4"
+   },
+   "de": {
+    "visuel": {
+     "k": "Buchhaltungs-Schnittstellen",
+     "h": "Ihre Zahlen,<br>in Ihrer Software.",
+     "b": [
+      "Banana, Bexio, Abacus/AbaNinja, Crésus",
+      "Mandate für andere Eigentümer",
+      "Für kleine Immobilienverwalter"
+     ]
+    },
+    "texte": "Liegenschaftsbuchhaltung in der Schweiz: Erfassen Sie die Mieten noch einmal in Ihrer Buchhaltungssoftware?\n\nGestorent, die Schweizer Software für die Mietverwaltung, verbindet sich mit Banana, Bexio, Abacus/AbaNinja und Crésus. Sie betreuen auch Liegenschaften für andere Eigentümer? Jedes Mandat hat seine eigene Übersicht.\n\nFür kleine Immobilienverwalter: CHF 99.– pro Monat, 50 Vermietungen inbegriffen, danach CHF 0.50 je Vermietung.\n👉 gestorent.ch/de\n\n#Buchhaltung #ImmobilienSchweiz #Immobilienverwaltung",
+    "alt": "Gestorent-Visual auf hellem Hintergrund: Ihre Zahlen in Ihrer Software. Schnittstellen zu Banana, Bexio, Abacus/AbaNinja, Crésus, Mandate für andere Eigentümer, für kleine Immobilienverwalter.",
+    "fiche_google": "Liegenschaftsbuchhaltung in der Schweiz: Gestorent, die Schweizer Software für die Mietverwaltung, verbindet sich mit Banana, Bexio, Abacus/AbaNinja und Crésus und führt jedes Mandat für andere Eigentümer. Für kleine Immobilienverwalter: CHF 99.– pro Monat, 50 Vermietungen inbegriffen, danach CHF 0.50 je Vermietung. https://gestorent.ch/de",
+    "titre_youtube": "Schnittstellen zu Bexio, Banana | Gestorent",
+    "tags_youtube": [
+     "Liegenschaftsbuchhaltung",
+     "Bexio",
+     "Banana",
+     "Abacus",
+     "Schweiz"
+    ],
+    "hashtags_yt": "#Buchhaltung #Immobilienverwaltung #ImmobilienSchweiz",
+    "voix_off": "Erfassen Sie die Mieten noch einmal in Ihrer Buchhaltung? Gestorent verbindet sich mit Banana, Bexio, Abacus und Crésus. Und wenn Sie Liegenschaften für andere Eigentümer betreuen, hat jedes Mandat seine Übersicht. Für kleine Immobilienverwalter: neunundneunzig Franken pro Monat, fünfzig Vermietungen inbegriffen, auf gestorent punkt c h.",
+    "diapos": [
+     {
+      "k": "Immer noch doppelt erfassen?",
+      "h": "Die Mieten in der<br>Buchhaltung?"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "Banana,<br>Bexio…",
+      "s": "Auch Abacus/AbaNinja und Crésus"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "Mandate<br>im Griff",
+      "s": "Für andere Eigentümer"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "Eine Sicht<br>pro Mandat",
+      "s": "Oder alles zusammen"
+     },
+     {
+      "k": "Kleine Immobilienverwalter",
+      "h": "CHF 99.–<br>pro Monat",
+      "s": "50 Vermietungen inbegriffen, danach CHF 0.50",
+      "u": "gestorent.ch/de"
+     }
+    ],
+    "cta_visuel": "CHF 99.– / Monat, 50 Vermietungen inbegriffen",
+    "description_youtube": "Liegenschaftsbuchhaltung in der Schweiz: Gestorent, die Schweizer Software für die Mietverwaltung, verbindet sich mit Banana, Bexio, Abacus/AbaNinja und Crésus und führt jedes Mandat für andere Eigentümer. Für kleine Immobilienverwalter: CHF 99.– pro Monat, 50 Vermietungen inbegriffen, danach CHF 0.50 je Vermietung. https://gestorent.ch/de #Buchhaltung #Immobilienverwaltung #ImmobilienSchweiz",
+    "media_image": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-19/gestorent-2026-12-19-de.png",
+    "media_video": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-19/gestorent-2026-12-19-de.mp4"
+   },
+   "reel": {
+    "style": "G messagerie · doux",
+    "horaire": {
+     "fr": "12:15",
+     "de": "12:25"
+    },
+    "fr": {
+     "texte": "Taux de référence en hausse : peut-on augmenter le loyer ?\n\nGestorent calcule la part justifiée par le taux de référence et l'IPC. Vous relisez, signez et envoyez l'avis officiel.\n\nEssai gratuit de 30 jours, toutes les fonctions, sans carte bancaire.\n👉 gestorent.ch\n\n#TauxDeReference #HausseDeLoyer #Proprietaire #ImmobilierSuisse",
+     "titre": "Hausse de loyer : le calcul",
+     "tags_youtube": [
+      "hausse de loyer",
+      "taux de référence",
+      "IPC",
+      "Suisse",
+      "propriétaire"
+     ],
+     "fiche_google": "Taux de référence en hausse : peut-on augmenter le loyer ? Gestorent calcule la part justifiée par le taux de référence et l'IPC. Vous relisez, signez et envoyez l'avis officiel. Essai gratuit de 30 jours, toutes les fonctions, sans carte bancaire. https://gestorent.ch",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-19/reel/reel-2026-12-19-fr.mp4"
+    },
+    "de": {
+     "texte": "Referenzzinssatz steigt: Darf die Miete steigen?\n\nGestorent berechnet den Anteil aus Referenzzinssatz und Teuerung. Sie prüfen, unterschreiben und versenden das amtliche Formular.\n\n30 Tage gratis testen, alle Funktionen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Referenzzinssatz #Mietzinserhöhung #Vermieter #ImmobilienSchweiz",
+     "titre": "Mietzinserhöhung: die Berechnung",
+     "tags_youtube": [
+      "Mietzinserhöhung",
+      "Referenzzinssatz",
+      "Teuerung",
+      "Schweiz",
+      "Vermieter"
+     ],
+     "fiche_google": "Referenzzinssatz steigt: Darf die Miete steigen? Gestorent berechnet den Anteil aus Referenzzinssatz und Teuerung. Sie prüfen, unterschreiben und versenden das amtliche Formular. 30 Tage gratis testen, alle Funktionen, ohne Kreditkarte. https://gestorent.ch/de",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-19/reel/reel-2026-12-19-de.mp4"
+    }
+   },
+   "histoire": {
+    "style": "IA réaliste",
+    "voix": "voix Gemini Leda",
+    "horaire": {
+     "fr": "19:30",
+     "de": "19:40"
+    },
+    "fr": {
+     "texte": "En vacances, et les loyers de janvier ?\n\nAvec Gestorent, les échéances se créent seules, avec une QR-facture par locataire. Chaque versement est rattaché à son bail.\n\nPro : CHF 25.– par mois, jusqu'à 10 locations.\n👉 gestorent.ch\n\nScène fictive générée par IA.\n\n#QRFacture #GestionLocative #Proprietaire #ImmobilierSuisse",
+     "titre": "Loyers de janvier, même en vacances",
+     "tags_youtube": [
+      "QR-facture",
+      "échéances",
+      "loyers",
+      "Suisse",
+      "gestion locative"
+     ],
+     "fiche_google": "En vacances, et les loyers de janvier ? Avec Gestorent, les échéances se créent seules, avec une QR-facture par locataire. Chaque versement est rattaché à son bail. Pro : CHF 25.– par mois, jusqu'à 10 locations. https://gestorent.ch",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-19/histoire/histoire-2026-12-19-fr.mp4"
+    },
+    "de": {
+     "texte": "In den Ferien, und die Mieten im Januar?\n\nMit Gestorent entstehen die Fälligkeiten von selbst, mit einer QR-Rechnung pro Mieter. Jede Zahlung wird ihrem Mietvertrag zugeordnet.\n\nPro: CHF 25.– pro Monat, bis 10 Vermietungen.\n👉 gestorent.ch/de\n\nFiktive Szene, mit KI erstellt.\n\n#QRRechnung #Mietverwaltung #Vermieter #ImmobilienSchweiz",
+     "titre": "Januar-Mieten, auch in den Ferien",
+     "tags_youtube": [
+      "QR-Rechnung",
+      "Fälligkeiten",
+      "Mieten",
+      "Schweiz",
+      "Mietverwaltung"
+     ],
+     "fiche_google": "In den Ferien, und die Mieten im Januar? Mit Gestorent entstehen die Fälligkeiten von selbst, mit einer QR-Rechnung pro Mieter. Jede Zahlung wird ihrem Mietvertrag zugeordnet. Pro: CHF 25.– pro Monat, bis 10 Vermietungen. https://gestorent.ch/de",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-19/histoire/histoire-2026-12-19-de.mp4"
+    }
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "theme": "biens en CHF et en EUR",
+   "angle": "Un bien en zone euro, suivi dans sa devise à côté des biens en Suisse",
+   "theme_visuel": "chocolat",
+   "voix": "Gemini Zephyr",
+   "cta": "essai",
+   "fr": {
+    "visuel": {
+     "k": "Un bien en zone euro ?",
+     "h": "CHF et EUR,<br>dans le même outil.",
+     "b": [
+      "Chaque bien dans sa devise",
+      "À côté de vos biens en Suisse",
+      "Hébergé en Suisse"
+     ]
+    },
+    "texte": "Un appartement en France ou en Italie en plus de vos biens en Suisse ?\n\nGestorent, le logiciel suisse de gestion locative, gère les francs et les euros. Chaque bien garde sa devise, à côté de vos biens en Suisse, et vos données restent hébergées en Suisse.\n\nEssai gratuit de 30 jours, sans carte bancaire.\n👉 gestorent.ch\n\n#proprietaire #immobiliersuisse #gestionlocative",
+    "alt": "Visuel Gestorent sur fond chocolat : Un bien en zone euro ? CHF et EUR dans le même outil. Chaque bien dans sa devise, à côté de vos biens en Suisse, hébergé en Suisse.",
+    "fiche_google": "Logiciel suisse de gestion locative en CHF et en EUR : Gestorent gère les francs et les euros ; chaque bien garde sa devise, à côté de vos biens en Suisse, et vos données restent hébergées en Suisse. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch",
+    "titre_youtube": "Gestion locative en CHF et en EUR | Gestorent",
+    "tags_youtube": [
+     "gestion locative",
+     "CHF",
+     "EUR",
+     "propriétaire",
+     "Suisse"
+    ],
+    "hashtags_yt": "#gestionlocative #proprietaire #immobiliersuisse",
+    "voix_off": "Un appartement en France ou en Italie, en plus de vos biens en Suisse ? Ici, les francs et les euros vivent côte à côte. Chaque bien garde sa devise, et vos données restent hébergées en Suisse. Essai gratuit de trente jours, sans carte bancaire.",
+    "diapos": [
+     {
+      "k": "En plus de vos biens en Suisse…",
+      "h": "Un bien en<br>zone euro ?"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "CHF<br>et EUR",
+      "s": "Dans le même outil"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Chaque bien<br>sa devise",
+      "s": "À côté de vos biens en Suisse"
+     },
+     {
+      "k": "Avec Gestorent",
+      "h": "Hébergé<br>en Suisse",
+      "s": "Vos données restent en Suisse"
+     },
+     {
+      "k": "Sans carte bancaire",
+      "h": "Essai gratuit<br>30 jours",
+      "s": "Toutes les fonctions",
+      "u": "gestorent.ch"
+     }
+    ],
+    "cta_visuel": "Essai gratuit 30 jours, sans carte bancaire",
+    "description_youtube": "Logiciel suisse de gestion locative en CHF et en EUR : Gestorent gère les francs et les euros ; chaque bien garde sa devise, à côté de vos biens en Suisse, et vos données restent hébergées en Suisse. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch #gestionlocative #proprietaire #immobiliersuisse",
+    "media_image": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-20/gestorent-2026-12-20-fr.png",
+    "media_video": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-20/gestorent-2026-12-20-fr.mp4"
+   },
+   "de": {
+    "visuel": {
+     "k": "Ein Objekt im Euroraum?",
+     "h": "CHF und EUR,<br>in einer Software.",
+     "b": [
+      "Jedes Objekt in seiner Währung",
+      "Neben Ihren Liegenschaften in der Schweiz",
+      "In der Schweiz gehostet"
+     ]
+    },
+    "texte": "Eine Wohnung in Frankreich oder Italien, zusätzlich zu Ihren Liegenschaften in der Schweiz?\n\nGestorent, die Schweizer Software für die Mietverwaltung, führt Franken und Euro. Jedes Objekt behält seine Währung, neben Ihren Liegenschaften in der Schweiz, und Ihre Daten bleiben in der Schweiz gehostet.\n\n30 Tage gratis testen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Vermieter #ImmobilienSchweiz #Mietverwaltung",
+    "alt": "Gestorent-Visual auf schokoladenbraunem Hintergrund: Ein Objekt im Euroraum? CHF und EUR in einer Software. Jedes Objekt in seiner Währung, neben Ihren Liegenschaften in der Schweiz, in der Schweiz gehostet.",
+    "fiche_google": "Schweizer Software für die Mietverwaltung in CHF und EUR: Gestorent führt Franken und Euro; jedes Objekt behält seine Währung, neben Ihren Liegenschaften in der Schweiz, und Ihre Daten bleiben in der Schweiz gehostet. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de",
+    "titre_youtube": "Mietverwaltung in CHF und EUR | Gestorent",
+    "tags_youtube": [
+     "Mietverwaltung",
+     "CHF",
+     "EUR",
+     "Vermieter",
+     "Schweiz"
+    ],
+    "hashtags_yt": "#Mietverwaltung #Vermieter #ImmobilienSchweiz",
+    "voix_off": "Eine Wohnung in Frankreich oder Italien, zusätzlich zu Ihren Liegenschaften in der Schweiz? Hier stehen Franken und Euro nebeneinander. Jedes Objekt behält seine Währung, und Ihre Daten bleiben in der Schweiz gehostet. Dreissig Tage gratis testen, ohne Kreditkarte.",
+    "diapos": [
+     {
+      "k": "Neben Ihren Liegenschaften in der Schweiz…",
+      "h": "Ein Objekt<br>im Euroraum?"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "CHF<br>und EUR",
+      "s": "In einer Software"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "Jedes Objekt,<br>seine Währung",
+      "s": "Neben Ihren Schweizer Objekten"
+     },
+     {
+      "k": "Mit Gestorent",
+      "h": "In der Schweiz<br>gehostet",
+      "s": "Ihre Daten bleiben in der Schweiz"
+     },
+     {
+      "k": "Ohne Kreditkarte",
+      "h": "30 Tage<br>gratis testen",
+      "s": "Alle Funktionen",
+      "u": "gestorent.ch/de"
+     }
+    ],
+    "cta_visuel": "30 Tage gratis testen, ohne Kreditkarte",
+    "description_youtube": "Schweizer Software für die Mietverwaltung in CHF und EUR: Gestorent führt Franken und Euro; jedes Objekt behält seine Währung, neben Ihren Liegenschaften in der Schweiz, und Ihre Daten bleiben in der Schweiz gehostet. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de #Mietverwaltung #Vermieter #ImmobilienSchweiz",
+    "media_image": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-20/gestorent-2026-12-20-de.png",
+    "media_video": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-20/gestorent-2026-12-20-de.mp4"
+   },
+   "reel": {
+    "style": "choc · techno",
+    "horaire": {
+     "fr": "12:15",
+     "de": "12:25"
+    },
+    "fr": {
+     "texte": "30 jours. Tout compris. Sans carte.\n\nToutes les fonctions de Gestorent pendant 30 jours : loyers, QR-factures, rappels, baux, décomptes de charges.\n\nEssai gratuit de 30 jours, toutes les fonctions, sans carte bancaire.\n👉 gestorent.ch\n\n#GestionLocative #Proprietaire #ImmobilierSuisse #EssaiGratuit",
+     "titre": "30 jours tout compris, sans carte",
+     "tags_youtube": [
+      "essai gratuit",
+      "gestion locative",
+      "propriétaire",
+      "Suisse",
+      "logiciel"
+     ],
+     "fiche_google": "30 jours. Tout compris. Sans carte. Toutes les fonctions de Gestorent pendant 30 jours : loyers, QR-factures, rappels, baux, décomptes de charges. Essai gratuit de 30 jours, toutes les fonctions, sans carte bancaire. https://gestorent.ch",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-20/reel/reel-2026-12-20-fr.mp4"
+    },
+    "de": {
+     "texte": "30 Tage. Alles inklusive. Ohne Karte.\n\nAlle Funktionen von Gestorent während 30 Tagen: Mieten, QR-Rechnungen, Mahnungen, Mietverträge, Nebenkostenabrechnungen.\n\n30 Tage gratis testen, alle Funktionen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Mietverwaltung #Vermieter #ImmobilienSchweiz #GratisTesten",
+     "titre": "30 Tage alles inklusive",
+     "tags_youtube": [
+      "gratis testen",
+      "Mietverwaltung",
+      "Vermieter",
+      "Schweiz",
+      "Software"
+     ],
+     "fiche_google": "30 Tage. Alles inklusive. Ohne Karte. Alle Funktionen von Gestorent während 30 Tagen: Mieten, QR-Rechnungen, Mahnungen, Mietverträge, Nebenkostenabrechnungen. 30 Tage gratis testen, alle Funktionen, ohne Kreditkarte. https://gestorent.ch/de",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-20/reel/reel-2026-12-20-de.mp4"
+    }
+   },
+   "histoire": {
+    "style": "G messagerie",
+    "voix": "musique seule",
+    "horaire": {
+     "fr": "19:30",
+     "de": "19:40"
+    },
+    "fr": {
+     "texte": "Votre tranche fixe se termine quand ?\n\nGestorent suit chaque tranche de votre hypothèque, avec son taux et son échéance. Vous avez le temps de comparer les offres.\n\nEssai gratuit de 30 jours, toutes les fonctions, sans carte bancaire.\n👉 gestorent.ch\n\n#Hypotheque #Proprietaire #ImmobilierSuisse #GestionLocative",
+     "titre": "Hypothèque : chaque tranche suivie",
+     "tags_youtube": [
+      "hypothèque",
+      "tranche",
+      "taux fixe",
+      "échéance",
+      "Suisse"
+     ],
+     "fiche_google": "Votre tranche fixe se termine quand ? Gestorent suit chaque tranche de votre hypothèque, avec son taux et son échéance. Vous avez le temps de comparer les offres. Essai gratuit de 30 jours, toutes les fonctions, sans carte bancaire. https://gestorent.ch",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-20/histoire/histoire-2026-12-20-fr.mp4"
+    },
+    "de": {
+     "texte": "Wann läuft Ihre Festhypothek aus?\n\nGestorent führt jede Tranche Ihrer Hypothek mit Zins und Fälligkeit. So bleibt Zeit, Angebote zu vergleichen.\n\n30 Tage gratis testen, alle Funktionen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Hypothek #Vermieter #ImmobilienSchweiz #Mietverwaltung",
+     "titre": "Hypothek: jede Tranche im Blick",
+     "tags_youtube": [
+      "Hypothek",
+      "Tranche",
+      "Festhypothek",
+      "Fälligkeit",
+      "Schweiz"
+     ],
+     "fiche_google": "Wann läuft Ihre Festhypothek aus? Gestorent führt jede Tranche Ihrer Hypothek mit Zins und Fälligkeit. So bleibt Zeit, Angebote zu vergleichen. 30 Tage gratis testen, alle Funktionen, ohne Kreditkarte. https://gestorent.ch/de",
+     "media": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/2026-12-20/histoire/histoire-2026-12-20-de.mp4"
+    }
+   }
+  }
+ ]
+}

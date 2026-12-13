@@ -1,0 +1,60 @@
+{
+ "musique": "trap",
+ "scenes": [
+  {
+   "type": "choc",
+   "d": 1.6,
+   "fond": "rouge",
+   "lignes": {
+    "fr": [
+     "LOYER",
+     "*REÇU* ?"
+    ],
+    "de": [
+     "MIETE",
+     "*EINGEGANGEN*?"
+    ]
+   }
+  },
+  {
+   "type": "choc",
+   "d": 1.8,
+   "fond": "choco",
+   "lignes": {
+    "fr": [
+     "VOUS LE",
+     "*SAVEZ.*"
+    ],
+    "de": [
+     "SIE WISSEN",
+     "*ES.*"
+    ]
+   }
+  },
+  {
+   "type": "capture",
+   "d": 2.8,
+   "fond": "creme",
+   "image": "notifications-{L}.png",
+   "zone": [
+    528,
+    300,
+    2352,
+    1140
+   ],
+   "titre": {
+    "fr": "Chaque loyer reçu,|*annoncé et validé.*",
+    "de": "Jede Miete eingegangen,|*gemeldet und bestätigt.*"
+   }
+  },
+  {
+   "type": "fin",
+   "d": 2.6,
+   "fond": "choco",
+   "offre": {
+    "fr": "Pro : CHF 25.– / mois|jusqu'à 10 locations",
+    "de": "Pro: CHF 25.– / Monat|bis 10 Vermietungen"
+   }
+  }
+ ]
+}
