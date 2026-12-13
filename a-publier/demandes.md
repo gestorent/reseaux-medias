@@ -26,3 +26,6 @@ Une ligne par demande (la plus récente en bas). La production lit ce fichier et
 | 13.12.2026 | Samedi · image et vidéo FR et DE (19.12) | Bexio et Abacus ne sont pas encore disponibles dans l'export | Banana et Crésus seulement (-v2) | ☑ |
 | 13.12.2026 | Samedi · image, vidéo et histoire FR et DE (19.12) | Offre sans l'essai, logo peu net sur la première scène, plan des tasses trop long | « Exports comptables », essai 30 jours, logo sur fond blanc, plan raccourci (-v2) | ☑ |
 | 13.12.2026 | Samedi · Reel FR et DE (19.12) | Sujet à remplacer (hausse de loyer) | Nouveau Reel : documents rangés dans votre drive (-v2) | ☑ |
+| 13.12.2026 | Dimanche · vidéo FR et DE (20.12) | Fin de la voix FR peu claire, « Suisse » répété à l'écran 4 | Nouvelle phrase de fin FR, « Sécurité et confidentialité » / « Sicher und vertraulich » (-v2) | ☑ |
+| 13.12.2026 | Dimanche · Reel FR et DE (20.12) | Capture de l'accueil trop petite et coupée | Cartes de l'accueil agrandies et entières (-v2) | ☑ |
+| 13.12.2026 | Dimanche · histoire FR et DE (20.12) | Sujet à remplacer (hypothèques) | Nouvelle histoire : décompte de charges (-v2) | ☑ |
