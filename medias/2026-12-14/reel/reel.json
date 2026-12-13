@@ -1,0 +1,66 @@
+{
+ "musique": "house",
+ "scenes": [
+  {
+   "type": "choc",
+   "d": 1.8,
+   "fond": "terra",
+   "lignes": {
+    "fr": [
+     "AVIS DE",
+     "*FIXATION* ?"
+    ],
+    "de": [
+     "MIETZINS-",
+     "*FESTLEGUNG*?"
+    ]
+   }
+  },
+  {
+   "type": "choc",
+   "d": 1.8,
+   "fond": "choco",
+   "lignes": {
+    "fr": [
+     "PRÊT À",
+     "*SIGNER.*"
+    ],
+    "de": [
+     "BEREIT ZUM",
+     "*UNTERZEICHNEN.*"
+    ]
+   }
+  },
+  {
+   "type": "capture",
+   "d": 2.8,
+   "fond": "creme",
+   "image": "avis-fixation-{L}.png",
+   "zone": [
+    322,
+    152,
+    2078,
+    1106
+   ],
+   "titre": {
+    "fr": "Loyer initial sur la|*formule officielle.*",
+    "de": "Anfangsmietzins auf dem|*amtlichen Formular.*"
+   },
+   "surligne": [
+    360,
+    480,
+    1140,
+    650
+   ]
+  },
+  {
+   "type": "fin",
+   "d": 2.6,
+   "fond": "choco",
+   "offre": {
+    "fr": "Essai gratuit 30 jours|sans carte bancaire",
+    "de": "30 Tage gratis testen|ohne Kreditkarte"
+   }
+  }
+ ]
+}
