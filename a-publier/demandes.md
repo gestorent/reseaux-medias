@@ -19,5 +19,7 @@ Une ligne par demande (la plus récente en bas). La production lit ce fichier et
 | 13.12.2026 | Jeudi · histoire FR et DE (17.12) | Offre de l'écran final, « d'un clic », durée DE | Offre Business, « sur un écran », moins de 30 s (-v2) | ☑ |
 | 13.12.2026 | Jeudi · image et vidéo de la publication FR et DE (17.12) | « Reçu » n'existe pas dans l'écran Dépenses | « Payé / à payer » sur l'image, l'écran et la voix (-v2) | ☑ |
 | 13.12.2026 | Jeudi · vidéo, Reel et histoire FR et DE (17.12) | Voix trop rapide, capture illisible, image noire avant la fin | Pause et voix refaites, gros plan, fondu direct, essai 30 jours puis Business (-v2) | ☑ |
-| 13.12.2026 | Jeudi · Reel FR et DE (17.12) | Aucune capture d'un loyer au prorata dans le compte de démonstration | Capture d'une QR-facture au prorata, FR et DE | ☐ |
+| 13.12.2026 | Jeudi · Reel FR et DE (17.12) | Aucune capture d'un loyer au prorata dans le compte de démonstration | Image retirée de la conversation (-v2) | ☑ |
 | 13.12.2026 | Vendredi · Reel FR et DE, histoire DE (18.12) | Écran final Pro ; « 30 Objekte » sans nom de formule | « Gratuit pour 1 location » ; « 30 Vermietungen inklusive mit Business » (-v2) | ☑ |
+| 13.12.2026 | Vendredi · vidéo et histoire FR et DE (18.12) | Écrans décalés de la voix, « PPE » mal prononcé, écran final sans essai | Écrans inversés, « P P E » épelé, tableau agrandi, essai 30 jours puis Business (-v2) | ☑ |
+| 13.12.2026 | Samedi · image, vidéo et histoire FR et DE (19.12) | « Se connecte à », écran final Pro | « Prépare un fichier pour », « Gratuit pour 1 location » (-v2) | ☑ |
