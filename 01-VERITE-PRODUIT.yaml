@@ -1,0 +1,421 @@
+# 01-VERITE-PRODUIT.yaml · Gestorent · réseaux sociaux
+#
+# SOURCE UNIQUE des faits produit : paliers, prix, fonctions, captures, appels à l'action.
+# Priorité : 01 > 02-REGLES-MARQUE.md > 03-PROMPT-GENERATEUR.md > 04-PROMPT-RELECTURE.md.
+# En cas de conflit avec n'importe quel autre fichier, le site ou la mémoire d'un agent : CE FICHIER GAGNE.
+#
+# Les PRIX ne s'écrivent jamais à la main : ils sont recopiés du code de l'application
+# (dépôt privé gestorent/gestorent-app, src/lib/plans.ts et src/lib/billing/trial.ts).
+# Contrôle : python3 outils/audit-lot.py --sync-prix <chemin>/gestorent-app
+# compare ce fichier au code et bloque s'il y a un écart.
+
+version: 2
+mis_a_jour: "2026-12-13"
+source_prix:
+  depot: gestorent/gestorent-app
+  fichiers: [src/lib/plans.ts, src/lib/billing/trial.ts]
+  commit: dc005ce
+  releve_le: "2026-12-13"
+decisions_fondateur: "2026-12-13"   # voir decisions: en bas. Elles priment sur le site et sur fonctions-app.md (archivé).
+
+liens:
+  fr: gestorent.ch
+  de: gestorent.ch/de
+
+unite:
+  fr: { singulier: location, pluriel: locations }
+  de: { singulier: Vermietung, pluriel: Vermietungen }
+  jamais: [bien, logement, lot, bail, Objekt, Objekte, Mietobjekt, Liegenschaft]   # pour COMPTER les locations
+
+essai:
+  jours: 30                    # TRIAL_DAYS
+  sans_carte: true             # « sans carte » ne s'écrit QUE dans la phrase de l'essai
+  toutes_fonctions: true
+
+# ─── Paliers ──────────────────────────────────────────────────────────────
+# prix_chf = priceTtcCents / 100 (TTC). inclus = includedUnits. plafond = maxUnits (null = sans plafond).
+paliers:
+  decouverte:
+    code: DISCOVERY
+    nom_public: { fr: Découverte, de: Entdecken }
+    prix_chf: 0
+    inclus: 1
+    plafond: 1
+    au_dela_chf: null
+    duree: { fr: sans limite de durée, de: ohne zeitliche Begrenzung }
+  pro:
+    code: PRO
+    nom_public: { fr: Pro, de: Pro }
+    prix_chf: 25
+    inclus: 10
+    plafond: 10
+    au_dela_chf: null
+  business:
+    code: BUSINESS
+    nom_public: { fr: Business, de: Business }
+    prix_chf: 59
+    inclus: 30
+    plafond: null
+    au_dela_chf: 0.50          # par location au-delà des 30
+  palier_4:
+    code: AGENCY
+    nom_public: { fr: pour les petits gestionnaires immobiliers, de: für kleine Immobilienverwalter }
+    nom_interdit: [Gérance, Verwaltung]   # nom interne de l'app, JAMAIS dans un post
+    prix_chf: 99
+    inclus: 50
+    plafond: null
+    au_dela_chf: 0.50
+
+# ─── Appels à l'action (blocs figés) ─────────────────────────────────────
+# Chaque fonction impose UN code CTA (fonctions[].cta). Le texte se copie caractère pour caractère.
+# "texte" = fin du texte du post (2 lignes, dans cet ordre). "ecran" = écran final des vidéos et visuels.
+# "voix" = phrase de voix off (chiffres écrits en toutes lettres pour la synthèse vocale).
+# Règle : « sans carte bancaire » / « ohne Kreditkarte » n'est JAMAIS sur la même ligne que le gratuit à vie ni qu'un prix.
+cta:
+  CTA_GRATUIT:
+    fr:
+      texte:
+        - "Gratuit pour 1 location, sans limite de durée."
+        - "Plusieurs locations ? Essai gratuit de 30 jours, sans carte bancaire."
+      ecran: ["Gratuit pour 1 location", "Sans limite de durée"]
+      voix: "Gratuit pour une location, sans limite de durée."
+    de:
+      texte:
+        - "Gratis für 1 Vermietung, ohne zeitliche Begrenzung."
+        - "Mehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte."
+      ecran: ["Gratis für 1 Vermietung", "Ohne zeitliche Begrenzung"]
+      voix: "Gratis für eine Vermietung, ohne zeitliche Begrenzung."
+  CTA_ESSAI_PRO:
+    fr:
+      texte:
+        - "Essai gratuit de 30 jours, sans carte bancaire."
+        - "Ensuite Pro : CHF 25.– / mois, jusqu'à 10 locations, sans engagement."
+      ecran: ["Essai gratuit de 30 jours", "Ensuite Pro : CHF 25.– / mois"]
+      voix: "Essai gratuit de trente jours, sans carte bancaire. Ensuite, Pro à vingt-cinq francs par mois."
+    de:
+      texte:
+        - "30 Tage gratis testen, ohne Kreditkarte."
+        - "Danach Pro: CHF 25.– pro Monat, bis 10 Vermietungen, ohne Mindestlaufzeit."
+      ecran: ["30 Tage gratis testen", "Danach Pro: CHF 25.– pro Monat"]
+      voix: "Dreissig Tage gratis testen, ohne Kreditkarte. Danach Pro für fünfundzwanzig Franken pro Monat."
+  CTA_ESSAI_BUSINESS:
+    fr:
+      texte:
+        - "Essai gratuit de 30 jours, sans carte bancaire."
+        - "Ensuite Business : CHF 59.– / mois, 30 locations comprises."
+      ecran: ["Essai gratuit de 30 jours", "Ensuite Business : CHF 59.– / mois"]
+      voix: "Essai gratuit de trente jours, sans carte bancaire. Ensuite, Business à cinquante-neuf francs par mois."
+    de:
+      texte:
+        - "30 Tage gratis testen, ohne Kreditkarte."
+        - "Danach Business: CHF 59.– pro Monat, 30 Vermietungen inklusive."
+      ecran: ["30 Tage gratis testen", "Danach Business: CHF 59.– pro Monat"]
+      voix: "Dreissig Tage gratis testen, ohne Kreditkarte. Danach Business für neunundfünfzig Franken pro Monat."
+  CTA_ESSAI_P99:
+    fr:
+      texte:
+        - "Essai gratuit de 30 jours, sans carte bancaire."
+        - "Pour les petits gestionnaires immobiliers : CHF 99.– / mois, 50 locations comprises."
+      ecran: ["Essai gratuit de 30 jours", "Petits gestionnaires : CHF 99.– / mois"]
+      voix: "Essai gratuit de trente jours, sans carte bancaire. Pour les petits gestionnaires immobiliers, quatre-vingt-dix-neuf francs par mois."
+    de:
+      texte:
+        - "30 Tage gratis testen, ohne Kreditkarte."
+        - "Für kleine Immobilienverwalter: CHF 99.– pro Monat, 50 Vermietungen inklusive."
+      ecran: ["30 Tage gratis testen", "Kleine Immobilienverwalter: CHF 99.– pro Monat"]
+      voix: "Dreissig Tage gratis testen, ohne Kreditkarte. Für kleine Immobilienverwalter neunundneunzig Franken pro Monat."
+
+# ─── Captures du compte démo (kit-liliane/captures/fr|de/, 2400×1260) ────
+captures:
+  valides:
+    - dashboard.png
+    - notifications.png
+    - loyers.png
+    - loyers-retard.png
+    - rapprochement.png
+    - rapprochement-file.png
+    - bail-liste.png
+    - bail-fiche.png
+    - bail-fiche-loyer.png
+    - avis-fixation.png
+    - hausse-calcul.png
+    - hausse-calcul-detail.png
+    - hypotheques.png
+    - hypotheques-tranches.png
+    - documents.png
+  recadrage_obligatoire:        # bandeau « Lecture seule » à couper avant usage
+    - decompte.png
+    - decompte-detail.png
+  interdites:                   # écrans vides
+    - documents-produits.png
+    - etats-des-lieux.png
+  regles:
+    - "Jamais d'interface générée par IA : seulement ces fichiers, dans la langue de la vidéo."
+    - "Jamais de ligne « (fictif) », de nom d'entreprise réelle, ni de bandeau « Lecture seule » visible."
+    - "Le propriétaire fictif « Gérance Exemple SA » peut apparaître dans une capture ; ne jamais l'écrire dans un texte."
+
+# ─── Fonctions ────────────────────────────────────────────────────────────
+# palier_min : decouverte | pro | business | palier_4
+# cta        : code du bloc ci-dessus, imposé par le palier (decouverte→CTA_GRATUIT, pro→CTA_ESSAI_PRO,
+#              business→CTA_ESSAI_BUSINESS, palier_4→CTA_ESSAI_P99)
+# statut     : disponible | bientot  (« bientot » = ne s'annonce pas comme disponible ; dire « bientôt » ou ne pas en parler)
+# mention_legale : true → la clause des cantons et « vous relisez, signez et envoyez vous-même » sont obligatoires
+# dire / ne_pas_dire : formulations exactes à reprendre / à proscrire pour CETTE fonction
+fonctions:
+  - id: tableau_de_bord
+    theme: Accueil (valeur, dette, LTV, rendement, trésorerie)
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: true
+    fichier_capture: [dashboard.png]
+    dire: ["valeur, dette, taux d'endettement (LTV), rendement et trésorerie, pour l'ensemble des biens ou société par société (Business)"]
+    ne_pas_dire: ["valeur estimée", "en temps réel", "mis à jour automatiquement"]
+
+  - id: biens_ppe
+    theme: Biens, PPE, parkings, en nom propre
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: true
+    fichier_capture: [bail-liste.png]
+    dire: ["appartements, immeubles, PPE, parkings"]
+
+  - id: multi_societes
+    theme: Plusieurs sociétés ou plusieurs propriétaires
+    palier_min: business
+    cta: CTA_ESSAI_BUSINESS
+    capture_dispo: false
+    alternative_visuelle: "typographie choc (« 3 sociétés, 1 écran ») ou messagerie style G, sans fausse interface"
+    dire: ["chaque société facture en son nom, avec son logo et son IBAN", "accueil consolidé ou société par société"]
+
+  - id: mandats
+    theme: Gérer les biens d'autres propriétaires sous mandat
+    palier_min: palier_4
+    cta: CTA_ESSAI_P99
+    capture_dispo: false
+    alternative_visuelle: "typographie choc ou présentation style H avec cartes, sans fausse interface"
+    ne_pas_dire: ["Gérance", "Verwaltung", "régie"]
+
+  - id: baux_locataires
+    theme: Baux, cotitulaires, garants, délai de congé surveillé
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: true
+    fichier_capture: [bail-liste.png, bail-fiche.png]
+
+  - id: contrat_bail_pdf
+    theme: Contrat de bail à loyer en PDF
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: true
+    fichier_capture: [bail-fiche.png]
+    dire: ["habitation ou locaux commerciaux, avec ses conditions générales", "vous le relisez, le signez et l'envoyez vous-même"]
+    ne_pas_dire: ["conforme au droit du bail", "adapté au droit suisse"]
+
+  - id: garantie_loyer
+    theme: Garantie de loyer
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: true
+    fichier_capture: [bail-fiche-loyer.png]
+    dire: ["préciser « logements » (règle légale des 3 mois pour l'habitation)"]
+
+  - id: avis_fixation
+    theme: Avis de fixation du loyer initial (formule officielle)
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: true
+    fichier_capture: [avis-fixation.png, bail-fiche.png]
+    mention_legale: true
+    dire: ["montants repris du bail, sans ressaisie"]
+    ne_pas_dire: ["loyer nul", "ne prenez plus ce risque", "selon disponibilité", "sofern verfügbar"]
+
+  - id: hausse_loyer
+    theme: Hausse de loyer (taux de référence, IPC, coûts)
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: true
+    fichier_capture: [hausse-calcul.png, hausse-calcul-detail.png]
+    mention_legale: true
+    dire: ["« Avis de hausse » calcule la part due au taux de référence et à l'IPC, puis prépare l'avis sur la formule officielle"]
+
+  - id: resiliation_bail
+    theme: Résiliation et date de sortie, congé sur formule officielle
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: true
+    fichier_capture: [bail-fiche.png]
+    mention_legale: true
+    dire: ["la date de sortie est proposée d'après la réception, le délai et les termes", "l'envoi reste votre geste"]
+
+  - id: candidatures
+    theme: Dossiers de location (candidatures)
+    palier_min: pro
+    cta: CTA_ESSAI_PRO
+    capture_dispo: false
+    alternative_visuelle: "messagerie style G ou typographie choc ; aucune capture de candidature n'existe"
+    dire: ["lien public, formulaire guidé, pièces cochées, taux d'effort affiché", "le candidat retenu devient locataire, sans ressaisie"]
+    ne_pas_dire: ["son bail se crée", "bail créé automatiquement", "dossiers vérifiés", "Tragbarkeit"]
+
+  - id: etat_des_lieux_base
+    theme: État des lieux de base (pièces, éléments, PDF)
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: false
+    alternative_visuelle: "scène d'ambiance IA (appartement vide, carnet) sans interface, ou typographie choc"
+
+  - id: etat_des_lieux_complet
+    theme: État des lieux complet (photos, signatures, comparaison entrée/sortie)
+    palier_min: pro
+    cta: CTA_ESSAI_PRO
+    capture_dispo: false
+    alternative_visuelle: "scène d'ambiance IA sans interface, ou typographie choc"
+
+  - id: loyers_qr_factures
+    theme: Loyers et QR-factures
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: true
+    fichier_capture: [loyers.png]
+    dire: ["les échéances se créent seules", "une facture par locataire"]
+    ne_pas_dire: ["en un clic", "en 1 clic"]
+
+  - id: prorata
+    theme: Loyer au prorata du jour d'entrée
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: false
+    alternative_visuelle: "typographie choc ou messagerie SANS image dans la bulle ; le compte démo n'a aucune facture au prorata"
+    ne_pas_dire: ["Pro"]
+
+  - id: rapprochement_camt
+    theme: Relevés bancaires camt.053/054, versements rattachés aux baux
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: true
+    fichier_capture: [rapprochement.png, rapprochement-file.png]
+    dire: ["déposez le relevé de votre e-banking (fichier camt.053/054) : chaque versement est rattaché à son bail"]
+    ne_pas_dire: ["connexion bancaire", "se connecte à votre banque", "en temps réel", "sofort"]
+
+  - id: rappels
+    theme: Relances et mise en demeure (art. 257d CO)
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: true
+    fichier_capture: [loyers-retard.png]
+    dire: ["trois niveaux réglables", "chaque envoi est validé par le propriétaire"]
+
+  - id: notifications
+    theme: Notifications (retard de paiement, loyer reçu)
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: true
+    fichier_capture: [notifications.png]
+    dire: ["par e-mail et dans le centre de notifications de l'app"]
+    ne_pas_dire: ["notification push", "sur votre téléphone"]
+
+  - id: depenses
+    theme: Dépenses par bien ou par société
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: false
+    alternative_visuelle: "typographie choc ; libellés exacts de l'écran : « Payé / À payer » (DE « Bezahlt / Offen »)"
+    dire: ["ce qui est payé, ce qui reste à payer"]
+    ne_pas_dire: ["reçu", "erhalten"]
+
+  - id: decomptes_charges
+    theme: Décomptes de charges (millièmes, compteurs)
+    palier_min: pro
+    cta: CTA_ESSAI_PRO
+    capture_dispo: true
+    fichier_capture: [decompte.png, decompte-detail.png]   # recadrer le bandeau « Lecture seule »
+    dire: ["la répartition s'affiche avant l'enregistrement, aux millièmes ou au compteur"]
+
+  - id: hypotheques
+    theme: Hypothèques par tranches, alertes 12-6-3 mois
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: true
+    fichier_capture: [hypotheques.png, hypotheques-tranches.png]
+
+  - id: documents_drive
+    theme: Documents rangés dans votre propre drive
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: true
+    fichier_capture: [documents.png]
+    dire: ["OneDrive, Dropbox ou Google Drive, un dossier par bien"]
+    ne_pas_dire: ["kDrive"]
+
+  - id: ia_documents
+    theme: IA suisse qui lit les factures (Infomaniak, Genève)
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: false
+    alternative_visuelle: "scène d'ambiance IA (document photographié avec la caméra arrière) sans interface"
+    dire: ["lit le montant et propose la catégorie", "rien n'est enregistré sans votre validation", "désactivée par défaut"]
+
+  - id: multi_utilisateurs
+    theme: Inviter conjoint, comptable, associé (4 rôles, double authentification)
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: false
+    alternative_visuelle: "messagerie style G ou typographie choc ; l'écran d'invitation n'existe pas dans le compte démo"
+    dire: ["double authentification obligatoire pour tous les comptes", "DE : comptable = Treuhänder"]
+    ne_pas_dire: ["Buchhalter"]
+
+  - id: exports_tableur
+    theme: Exports CSV et classeur pour la fiduciaire
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: false
+    alternative_visuelle: "typographie choc"
+    dire: ["CSV ou classeur, par société et par période, pour la fiduciaire"]
+
+  - id: export_comptable_banana_cresus
+    theme: Écritures comptables et fichier d'export pour Banana et Crésus
+    palier_min: business          # module « comptabilite » réservé à Business dans plans.ts
+    cta: CTA_ESSAI_BUSINESS
+    capture_dispo: false
+    alternative_visuelle: "typographie choc « Banana · Crésus »"
+    dire: ["prépare un fichier pour Banana et Crésus", "DE : bereitet eine Datei für Banana Buchhaltung und Crésus vor"]
+    ne_pas_dire: ["se connecte", "connexion directe", "Bexio", "Abacus", "AbaNinja"]
+
+  - id: connecteurs_bexio_abacus
+    theme: Bexio et Abacus/AbaNinja
+    palier_min: palier_4
+    cta: CTA_ESSAI_P99
+    statut: bientot               # ne fonctionne pas encore (Gabriel, 13.12.2026)
+    capture_dispo: false
+
+  - id: multi_devises
+    theme: Biens en CHF et en EUR
+    palier_min: business          # décidé dans plans.ts (Business), pas encore appliqué : on annonce Business
+    cta: CTA_ESSAI_BUSINESS
+    capture_dispo: false
+    alternative_visuelle: "typographie choc « CHF · EUR »"
+
+  - id: securite_suisse
+    theme: Hébergement en Suisse, double authentification, comptes cloisonnés
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: false
+    alternative_visuelle: "typographie choc ou avatar présentateur"
+    ne_pas_dire: ["conforme nLPD", "Conformité nLPD garantie", "DSG-konform", "100 % sécurisé"]
+
+  - id: langues
+    theme: Écrans en FR, DE, EN, IT
+    palier_min: decouverte
+    cta: CTA_GRATUIT
+    capture_dispo: true
+    fichier_capture: [dashboard.png]
+    dire: ["la langue d'écran de chaque utilisateur (comptable, associée)", "les courriers aux locataires sont en français pour l'instant"]
+    ne_pas_dire: ["le locataire reçoit ses courriers dans sa langue"]
+
+# ─── Décisions du fondateur (13.12.2026), déjà reportées ci-dessus ───────
+decisions:
+  - "Inviter des utilisateurs : inclus dès Découverte. Double authentification obligatoire pour tous."
+  - "Prorata, QR-factures, rapprochement camt, notifications : inclus dans Découverte, jamais présentés comme Pro."
+  - "Export comptable : un fichier pour Banana et Crésus seulement. Bexio et Abacus : « bientôt »."
+  - "Dépenses : « Payé / À payer » (DE « Bezahlt / Offen »), jamais « reçu »."
+  - "Plusieurs propriétaires ou sociétés = Business 59.– ; mandats pour d'autres propriétaires = 4e palier 99.–."
+  - "Candidatures : le candidat retenu devient locataire sans ressaisie ; le bail ne se crée pas depuis la candidature."

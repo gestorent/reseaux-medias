@@ -1,6 +1,255 @@
 {
-  "version": 1,
-  "regle": "Une entrée par post publié. Thème et angle non répétés pendant 6 semaines (REGLES.md § 3).",
+  "version": 2,
+  "regle": "« historique » : une ligne par format et par jour (FR et DE ensemble), tous formats (publication, reel, histoire), ajoutée dès la programmation. Sert à la rotation : même (fonction_id, angle) pas avant 42 jours ; style, voix et thème visuel différents de la veille (02-REGLES-MARQUE.md § 3.4). « publications » : le détail de chaque post publié (inchangé). Reels et histoires du 07 au 13.12.2026 non tracés.",
+  "historique": [
+    {
+      "date": "2026-12-06",
+      "format": "publication",
+      "fonction_id": "tableau_de_bord",
+      "angle": "methode",
+      "theme_visuel": "chocolat",
+      "style": "diapos",
+      "voix": "Vivienne"
+    },
+    {
+      "date": "2026-12-07",
+      "format": "publication",
+      "fonction_id": "rappels",
+      "angle": "methode",
+      "theme_visuel": "clair",
+      "style": "diapos",
+      "voix": "Vivienne"
+    },
+    {
+      "date": "2026-12-08",
+      "format": "publication",
+      "fonction_id": "hypotheques",
+      "angle": "methode",
+      "theme_visuel": "chocolat",
+      "style": "diapos",
+      "voix": "Vivienne"
+    },
+    {
+      "date": "2026-12-09",
+      "format": "publication",
+      "fonction_id": "garantie_loyer",
+      "angle": "methode",
+      "theme_visuel": "clair",
+      "style": "diapos",
+      "voix": "Vivienne"
+    },
+    {
+      "date": "2026-12-10",
+      "format": "publication",
+      "fonction_id": "hausse_loyer",
+      "angle": "methode",
+      "theme_visuel": "chocolat",
+      "style": "diapos",
+      "voix": "Vivienne"
+    },
+    {
+      "date": "2026-12-11",
+      "format": "publication",
+      "fonction_id": "etat_des_lieux_base",
+      "angle": "methode",
+      "theme_visuel": "clair",
+      "style": "diapos",
+      "voix": "Vivienne"
+    },
+    {
+      "date": "2026-12-12",
+      "format": "publication",
+      "fonction_id": "exports_tableur",
+      "angle": "methode",
+      "theme_visuel": "chocolat",
+      "style": "diapos",
+      "voix": "Vivienne"
+    },
+    {
+      "date": "2026-12-13",
+      "format": "publication",
+      "fonction_id": "resiliation_bail",
+      "angle": "methode",
+      "theme_visuel": "clair",
+      "style": "diapos",
+      "voix": "Vivienne"
+    },
+    {
+      "date": "2026-12-14",
+      "format": "publication",
+      "fonction_id": "contrat_bail_pdf",
+      "angle": "methode",
+      "style": "diapos",
+      "voix": "Vivienne",
+      "theme_visuel": "chocolat"
+    },
+    {
+      "date": "2026-12-14",
+      "format": "reel",
+      "fonction_id": "avis_fixation",
+      "angle": "methode",
+      "style": "choc · house",
+      "voix": "musique"
+    },
+    {
+      "date": "2026-12-14",
+      "format": "histoire",
+      "fonction_id": "ia_documents",
+      "angle": "douleur",
+      "style": "histoire IA",
+      "voix": "Gemini Aoede"
+    },
+    {
+      "date": "2026-12-15",
+      "format": "publication",
+      "fonction_id": "candidatures",
+      "angle": "methode",
+      "style": "diapos",
+      "voix": "Gemini Kore",
+      "theme_visuel": "clair"
+    },
+    {
+      "date": "2026-12-15",
+      "format": "reel",
+      "fonction_id": "multi_utilisateurs",
+      "angle": "question",
+      "style": "G messagerie · pianopop",
+      "voix": "musique"
+    },
+    {
+      "date": "2026-12-15",
+      "format": "histoire",
+      "fonction_id": "securite_suisse",
+      "angle": "controle",
+      "style": "D avatar",
+      "voix": "avatar Laurent"
+    },
+    {
+      "date": "2026-12-16",
+      "format": "publication",
+      "fonction_id": "tableau_de_bord",
+      "angle": "avant_apres",
+      "style": "diapos",
+      "voix": "Vivienne",
+      "theme_visuel": "chocolat"
+    },
+    {
+      "date": "2026-12-16",
+      "format": "reel",
+      "fonction_id": "langues",
+      "angle": "methode",
+      "style": "choc · synthwave",
+      "voix": "musique"
+    },
+    {
+      "date": "2026-12-16",
+      "format": "histoire",
+      "fonction_id": "avis_fixation",
+      "angle": "controle",
+      "style": "H présentation",
+      "voix": "Gemini Charon"
+    },
+    {
+      "date": "2026-12-17",
+      "format": "publication",
+      "fonction_id": "depenses",
+      "angle": "methode",
+      "style": "diapos",
+      "voix": "Gemini Puck",
+      "theme_visuel": "clair"
+    },
+    {
+      "date": "2026-12-17",
+      "format": "reel",
+      "fonction_id": "prorata",
+      "angle": "calcul",
+      "style": "G messagerie · funk",
+      "voix": "musique"
+    },
+    {
+      "date": "2026-12-17",
+      "format": "histoire",
+      "fonction_id": "multi_societes",
+      "angle": "douleur",
+      "style": "histoire IA",
+      "voix": "Vivienne"
+    },
+    {
+      "date": "2026-12-18",
+      "format": "publication",
+      "fonction_id": "baux_locataires",
+      "angle": "controle",
+      "style": "diapos",
+      "voix": "Gemini Orus",
+      "theme_visuel": "chocolat"
+    },
+    {
+      "date": "2026-12-18",
+      "format": "reel",
+      "fonction_id": "rapprochement_camt",
+      "angle": "methode",
+      "style": "choc · trap",
+      "voix": "musique"
+    },
+    {
+      "date": "2026-12-18",
+      "format": "histoire",
+      "fonction_id": "biens_ppe",
+      "angle": "methode",
+      "style": "D avatar",
+      "voix": "avatar Hélène"
+    },
+    {
+      "date": "2026-12-19",
+      "format": "publication",
+      "fonction_id": "export_comptable_banana_cresus",
+      "angle": "methode",
+      "style": "diapos",
+      "voix": "Vivienne",
+      "theme_visuel": "clair"
+    },
+    {
+      "date": "2026-12-19",
+      "format": "reel",
+      "fonction_id": "documents_drive",
+      "angle": "methode",
+      "style": "G messagerie · doux",
+      "voix": "musique"
+    },
+    {
+      "date": "2026-12-19",
+      "format": "histoire",
+      "fonction_id": "loyers_qr_factures",
+      "angle": "saison",
+      "style": "histoire IA",
+      "voix": "Gemini Leda"
+    },
+    {
+      "date": "2026-12-20",
+      "format": "publication",
+      "fonction_id": "multi_devises",
+      "angle": "methode",
+      "style": "diapos",
+      "voix": "Gemini Zephyr",
+      "theme_visuel": "chocolat"
+    },
+    {
+      "date": "2026-12-20",
+      "format": "reel",
+      "fonction_id": "tableau_de_bord",
+      "angle": "question",
+      "style": "choc · techno",
+      "voix": "musique"
+    },
+    {
+      "date": "2026-12-20",
+      "format": "histoire",
+      "fonction_id": "decomptes_charges",
+      "angle": "methode",
+      "style": "G messagerie",
+      "voix": "musique"
+    }
+  ],
   "publications": [
     {
       "date": "2026-12-06T20:30:00+01:00",
