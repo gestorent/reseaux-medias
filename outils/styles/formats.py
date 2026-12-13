@@ -52,10 +52,12 @@ def style_d():
                 for j, l in enumerate(chl):
                     tj = tc - 0.15 - j * 0.12
                     if tj > 0: im.alpha_composite(mixte([(l, serif(84, j == 1), None)], CREME), (int(xt), int(yb + j * 90 + 20 * (1 - ease(tj / 0.3)))))
-                x = xt + 10
+                x, rg = xt + 10, 0
                 for j, c in enumerate(chips):
-                    if tc - 0.45 - j * 0.1 > 0: im.alpha_composite(chip(c, taille=30), (int(x), yb + 200))
-                    x += chip(c, taille=30).size[0] + 12
+                    cw = chip(c, taille=30).size[0]
+                    if x + cw > W - 40 and x > xt + 10: x, rg = xt + 10, rg + 1  # pastille trop large : ligne suivante
+                    if tc - 0.45 - j * 0.1 > 0: im.alpha_composite(chip(c, taille=30), (int(x), yb + 200 + 62 * rg))
+                    x += cw + 12
             if deb <= t <= finp + 0.3:
                 k = min(len(mots) - 1, int((t - deb) / max(0.1, finp - deb) * len(mots))); g = k // 5
                 sous_titre(im, " ".join(mots[g * 5:g * 5 + 5]))
