@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reel « choc » Gestorent 9:16, 7 à 10 s, sans IA (REGLES § 8).
+"""Reel « choc » Gestorent 9:16, 8 à 11,5 s, sans IA (02-REGLES-MARQUE.md § 3.2).
 Usage : reel.py <reel.json> <langue fr|de> <dossier-captures> <sortie.mp4>
 Le JSON décrit des scènes jouées l'une après l'autre :
   {"type":"choc", "d":1.6, "fond":"terra|choco|creme|rouge", "lignes":{"fr":["TON", "*EXCEL*"]}, "barre":{"ligne":0,"t":0.9,"par":{"fr":"10 MIN"}}}

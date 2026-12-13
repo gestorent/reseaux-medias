@@ -1,0 +1,120 @@
+{
+ "version": 2,
+ "semaine": "2026-12-23 → 2026-12-29",
+ "statut": "EXEMPLE de format : un seul jour, médias fictifs. Ne pas publier.",
+ "media_base": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/",
+ "jours": [
+  {
+   "date": "2026-12-23",
+   "formats": {
+    "publication": {
+     "fonction_id": "rappels",
+     "angle": "erreur",
+     "cta": "CTA_GRATUIT",
+     "theme_visuel": "terracotta",
+     "style": "diapos",
+     "voix": "Vivienne",
+     "ia": false,
+     "fr": {
+      "texte": "Relance de loyer en Suisse : un rappel envoyé trop tôt, ou trop tard ?\n\nDans Gestorent, le logiciel suisse de gestion locative, les relances suivent trois niveaux que vous réglez, et les délais de l'art. 257d CO sont suivis jusqu'au bout. Chaque envoi est validé par vous.\n\nGratuit pour 1 location, sans limite de durée.\nPlusieurs locations ? Essai gratuit de 30 jours, sans carte bancaire.\n👉 gestorent.ch\n\n#RelanceLoyer #GestionLocative #ProprietaireSuisse #DroitDuBail",
+      "alt": "Visuel Gestorent sur fond terracotta : relances de loyer en trois niveaux réglables, délais suivis, chaque envoi validé par le propriétaire.",
+      "fiche_google": "Relance de loyer en Suisse : dans Gestorent, le logiciel suisse de gestion locative, les relances suivent trois niveaux réglables et les délais de l'art. 257d CO sont suivis jusqu'au bout. Chaque envoi est validé par vous. Gratuit pour 1 location, sans limite de durée. https://gestorent.ch",
+      "titre_youtube": "Relance de loyer : 3 niveaux réglables | Gestorent",
+      "titre_tiktok": "Relance de loyer : 3 niveaux réglables",
+      "tags_youtube": ["relance loyer", "retard de loyer", "propriétaire", "Suisse", "gestion locative"],
+      "voix_off": "Un rappel de loyer envoyé trop tôt, ou trop tard ? Avec Gestorent, les relances suivent trois niveaux que vous réglez. Les délais sont suivis jusqu'au bout, et chaque envoi est validé par vous. Gratuit pour une location, sans limite de durée, sur gestorent point c h.",
+      "ecrans": [
+       {"k": "Propriétaire en Suisse ?", "h": "Un rappel trop tôt,<br>ou trop tard ?"},
+       {"k": "Avec Gestorent", "h": "3 niveaux<br>réglables", "s": "Rappel, 2e rappel, mise en demeure"},
+       {"k": "Délais suivis", "h": "Art. 257d CO", "s": "Jusqu'au bout"},
+       {"k": "Vous gardez la main", "h": "Chaque envoi<br>validé par vous"},
+       {"k": "Gratuit pour 1 location", "h": "Sans limite<br>de durée", "u": "gestorent.ch"}
+      ],
+      "sous_titres": ["Un rappel envoyé trop tôt,\nou trop tard ?", "Trois niveaux que vous réglez."],
+      "captures": ["loyers-retard.png"],
+      "media_image": "medias/2026-12-23/gestorent-2026-12-23-fr.png",
+      "media_video": "medias/2026-12-23/gestorent-2026-12-23-fr.mp4"
+     },
+     "de": {
+      "texte": "Mahnung in der Schweiz: zu früh verschickt, oder zu spät?\n\nIn Gestorent, der Schweizer Software für die Mietverwaltung, folgen die Mahnungen drei Stufen, die Sie selbst einstellen, und die Fristen nach Art. 257d OR werden bis zum Schluss verfolgt. Jeder Versand wird von Ihnen bestätigt.\n\nGratis für 1 Vermietung, ohne zeitliche Begrenzung.\nMehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Mahnung #Mietzins #Vermieter #Mietverwaltung",
+      "alt": "Gestorent-Visual auf Terracotta: Mahnungen in drei einstellbaren Stufen, Fristen verfolgt, jeder Versand vom Vermieter bestätigt.",
+      "fiche_google": "Mahnung in der Schweiz: In Gestorent, der Schweizer Software für die Mietverwaltung, folgen die Mahnungen drei einstellbaren Stufen, und die Fristen nach Art. 257d OR werden verfolgt. Jeder Versand wird von Ihnen bestätigt. Gratis für 1 Vermietung, ohne zeitliche Begrenzung. https://gestorent.ch/de",
+      "titre_youtube": "Mahnung Mietzins: 3 Stufen einstellbar | Gestorent",
+      "titre_tiktok": "Mahnung Mietzins: 3 Stufen einstellbar",
+      "tags_youtube": ["Mahnung", "Mietzins", "Vermieter", "Schweiz", "Mietverwaltung"],
+      "voix_off": "Eine Mahnung zu früh verschickt, oder zu spät? Mit Gestorent folgen die Mahnungen drei Stufen, die Sie einstellen. Die Fristen werden bis zum Schluss verfolgt, und jeder Versand wird von Ihnen bestätigt. Gratis für eine Vermietung, ohne zeitliche Begrenzung, auf gestorent punkt c h.",
+      "ecrans": [
+       {"k": "Vermieter in der Schweiz?", "h": "Mahnung zu früh,<br>oder zu spät?"},
+       {"k": "Mit Gestorent", "h": "3 Stufen<br>einstellbar", "s": "Erinnerung, Mahnung, Inverzugsetzung"},
+       {"k": "Fristen verfolgt", "h": "Art. 257d OR", "s": "Bis zum Schluss"},
+       {"k": "Sie behalten die Kontrolle", "h": "Jeder Versand<br>von Ihnen bestätigt"},
+       {"k": "Gratis für 1 Vermietung", "h": "Ohne zeitliche<br>Begrenzung", "u": "gestorent.ch/de"}
+      ],
+      "sous_titres": ["Eine Mahnung zu früh verschickt,\noder zu spät?"],
+      "captures": ["loyers-retard.png"],
+      "media_image": "medias/2026-12-23/gestorent-2026-12-23-de.png",
+      "media_video": "medias/2026-12-23/gestorent-2026-12-23-de.mp4"
+     }
+    },
+    "reel": {
+     "fonction_id": "decomptes_charges",
+     "angle": "saison",
+     "cta": "CTA_ESSAI_PRO",
+     "style": "choc · jazz",
+     "voix": "musique seule",
+     "ia": false,
+     "fr": {
+      "texte": "Décompte de charges : janvier arrive, vos millièmes sont prêts ?\n\nDans Gestorent, la répartition s'affiche avant l'enregistrement, aux millièmes ou au compteur.\n\nEssai gratuit de 30 jours, sans carte bancaire.\nEnsuite Pro : CHF 25.– / mois, jusqu'à 10 locations, sans engagement.\n👉 gestorent.ch\n\n#DecompteDeCharges #GestionLocative #ProprietaireSuisse #ImmobilierSuisse",
+      "fiche_google": null,
+      "titre_youtube": "Décompte de charges : la répartition | Gestorent",
+      "titre_tiktok": "Décompte de charges : la répartition",
+      "tags_youtube": ["décompte de charges", "millièmes", "propriétaire", "Suisse"],
+      "sous_titres": ["Vos millièmes sont prêts ?"],
+      "captures": ["decompte-detail.png"],
+      "media_video": "medias/2026-12-23/reel/reel-2026-12-23-fr.mp4"
+     },
+     "de": {
+      "texte": "Nebenkostenabrechnung: Der Januar kommt, sind Ihre Wertquoten bereit?\n\nIn Gestorent sehen Sie die Verteilung vor dem Speichern, nach Wertquoten oder nach Zähler.\n\n30 Tage gratis testen, ohne Kreditkarte.\nDanach Pro: CHF 25.– pro Monat, bis 10 Vermietungen, ohne Mindestlaufzeit.\n👉 gestorent.ch/de\n\n#Nebenkostenabrechnung #Mietverwaltung #Vermieter #ImmobilienSchweiz",
+      "fiche_google": null,
+      "titre_youtube": "Nebenkostenabrechnung: die Verteilung | Gestorent",
+      "titre_tiktok": "Nebenkostenabrechnung: die Verteilung",
+      "tags_youtube": ["Nebenkostenabrechnung", "Wertquoten", "Vermieter", "Schweiz"],
+      "sous_titres": ["Sind Ihre Wertquoten bereit?"],
+      "captures": ["decompte-detail.png"],
+      "media_video": "medias/2026-12-23/reel/reel-2026-12-23-de.mp4"
+     }
+    },
+    "histoire": {
+     "fonction_id": "ia_documents",
+     "angle": "avant_apres",
+     "cta": "CTA_GRATUIT",
+     "style": "histoire IA",
+     "voix": "Gemini Charon",
+     "ia": true,
+     "fr": {
+      "texte": "Une facture de chauffage sur la table, et le classeur déjà plein ?\n\nPhotographiez-la et déposez-la dans Gestorent : l'IA suisse, hébergée à Genève, lit le montant et propose la catégorie. Vous vérifiez, vous validez : rien n'est enregistré sans vous.\n\nGratuit pour 1 location, sans limite de durée.\nPlusieurs locations ? Essai gratuit de 30 jours, sans carte bancaire.\n👉 gestorent.ch\n\nScène fictive générée par IA.\n\n#FactureChauffage #IA #GestionLocative #ProprietaireSuisse",
+      "fiche_google": "Une facture de chauffage sur la table ? Déposez-la dans Gestorent : l'IA suisse, hébergée à Genève, lit le montant et propose la catégorie. Vous vérifiez, vous validez : rien n'est enregistré sans vous. Gratuit pour 1 location, sans limite de durée. https://gestorent.ch",
+      "titre_youtube": "Factures lues par une IA suisse | Gestorent",
+      "titre_tiktok": "Factures lues par une IA suisse",
+      "tags_youtube": ["facture", "IA suisse", "propriétaire", "Suisse"],
+      "voix_off": "Une facture de chauffage, et le classeur déjà plein ? Photographiez-la, déposez-la. L'intelligence artificielle suisse lit le montant et propose la catégorie. Vous vérifiez, vous validez. Gratuit pour une location, sans limite de durée.",
+      "sous_titres": ["Une facture de chauffage,\net le classeur déjà plein ?", "Vous vérifiez, vous validez."],
+      "captures": [],
+      "media_video": "medias/2026-12-23/histoire/histoire-2026-12-23-fr.mp4"
+     },
+     "de": {
+      "texte": "Eine Heizkostenrechnung auf dem Tisch, und der Ordner ist schon voll?\n\nFotografieren und in Gestorent hochladen: Die Schweizer KI, gehostet in Genf, liest den Betrag und schlägt die Kategorie vor. Sie prüfen und bestätigen, nichts wird ohne Sie gespeichert.\n\nGratis für 1 Vermietung, ohne zeitliche Begrenzung.\nMehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\nFiktive Szene, mit KI erstellt.\n\n#Heizkosten #KI #Mietverwaltung #Vermieter",
+      "fiche_google": "Eine Heizkostenrechnung auf dem Tisch? Laden Sie sie in Gestorent hoch: Die Schweizer KI, gehostet in Genf, liest den Betrag und schlägt die Kategorie vor. Sie prüfen und bestätigen. Gratis für 1 Vermietung, ohne zeitliche Begrenzung. https://gestorent.ch/de",
+      "titre_youtube": "Rechnungen von Schweizer KI gelesen | Gestorent",
+      "titre_tiktok": "Rechnungen von Schweizer KI gelesen",
+      "tags_youtube": ["Rechnung", "Schweizer KI", "Vermieter", "Schweiz"],
+      "voix_off": "Eine Heizkostenrechnung, und der Ordner ist schon voll? Fotografieren, hochladen. Die Schweizer künstliche Intelligenz liest den Betrag und schlägt die Kategorie vor. Sie prüfen und bestätigen. Gratis für eine Vermietung, ohne zeitliche Begrenzung.",
+      "sous_titres": ["Eine Heizkostenrechnung,\nund der Ordner ist voll?"],
+      "captures": [],
+      "media_video": "medias/2026-12-23/histoire/histoire-2026-12-23-de.mp4"
+     }
+    }
+   }
+  }
+ ]
+}

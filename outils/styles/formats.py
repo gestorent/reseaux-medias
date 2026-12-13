@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Vidéos de production dans les styles D (avatar face caméra) et G (messagerie), en FR ou en DE.
 Usage : formats.py <video.json> <fr|de> <sortie.mp4>
-Le JSON décrit le style ("style": "d" ou "g") et tous les textes par langue ; voir REGLES.md § 10.
+Le JSON décrit le style ("style": "d" ou "g") et tous les textes par langue ; voir 02-REGLES-MARQUE.md.
 Chemins relatifs : par rapport au dossier du JSON ; captures : /mnt/project-files/reseaux/histoires/captures/."""
 import json, math, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
