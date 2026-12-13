@@ -4,3 +4,12 @@ Une ligne par demande (la plus récente en bas). La production lit ce fichier et
 
 | Date | Jour et format | Ce qui ne va pas | Ce qu'on attend | Fait |
 |---|---|---|---|---|
+| 13.12.2026 | Lundi · image FR et DE (14.12) | Titre à reformuler | Nouveau titre, puces DE revues (-v2) | ☑ |
+| 13.12.2026 | Lundi · vidéo de la publication FR et DE (14.12) | « Avec Gestorent » répété, textes et voix à revoir | Nouveaux écrans et nouvelle voix (-v2) | ☑ |
+| 13.12.2026 | Lundi · Reel FR et DE (14.12) | Accroche peu claire, offre à harmoniser | Accroche, trois étapes, zoom sur le formulaire, offre gratuite (-v2) | ☑ |
+| 13.12.2026 | Lundi · histoire FR et DE (14.12) | Téléphone en selfie, mention « (fictif) », fin des plans | Plan refait, capture recadrée, plans raccourcis, bouton du lien (-v2) | ☑ |
+| 13.12.2026 | Mardi · image FR et DE (15.12) | 3e puce et ligne d'offre | « Sans ressaisie », essai puis prix sur deux lignes (-v2) | ☑ |
+| 13.12.2026 | Mardi · vidéo de la publication FR et DE (15.12) | Écrans et voix à revoir | Nouveaux écrans et nouvelle voix (-v2) | ☑ |
+| 13.12.2026 | Mardi · Reel FR et DE (15.12) | Capture illisible, première bulle, offre | Gros plan des loyers encaissés, nouvelle bulle, offre gratuite (-v2) | ☑ |
+| 13.12.2026 | Mardi · histoire FR et DE (15.12) | Sous-titres qui débordent, capture mal recadrée, voix trop courte | Sous-titres raccourcis et recalés, capture nette, phrase finale, nouvel écran final (-v2) | ☑ |
+| 13.12.2026 | Vendredi · histoire DE (18.12) | Sous-titre qui déborde au début | Sous-titres raccourcis et recalés (-v2) | ☑ |
