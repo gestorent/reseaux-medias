@@ -24,3 +24,5 @@ Une ligne par demande (la plus récente en bas). La production lit ce fichier et
 | 13.12.2026 | Vendredi · vidéo et histoire FR et DE (18.12) | Écrans décalés de la voix, « PPE » mal prononcé, écran final sans essai | Écrans inversés, « P P E » épelé, tableau agrandi, essai 30 jours puis Business (-v2) | ☑ |
 | 13.12.2026 | Samedi · image, vidéo et histoire FR et DE (19.12) | « Se connecte à », écran final Pro | « Prépare un fichier pour », « Gratuit pour 1 location » (-v2) | ☑ |
 | 13.12.2026 | Samedi · image et vidéo FR et DE (19.12) | Bexio et Abacus ne sont pas encore disponibles dans l'export | Banana et Crésus seulement (-v2) | ☑ |
+| 13.12.2026 | Samedi · image, vidéo et histoire FR et DE (19.12) | Offre sans l'essai, logo peu net sur la première scène, plan des tasses trop long | « Exports comptables », essai 30 jours, logo sur fond blanc, plan raccourci (-v2) | ☑ |
+| 13.12.2026 | Samedi · Reel FR et DE (19.12) | Sujet à remplacer (hausse de loyer) | Nouveau Reel : documents rangés dans votre drive (-v2) | ☑ |
