@@ -17,3 +17,4 @@ Une ligne par demande (la plus récente en bas). La production lit ce fichier et
 | 13.12.2026 | Mercredi · histoire FR et DE (16.12) | Trop longue (38 s), deux écrans de fin | Découpage resserré à 29 s, condition des cantons, écran final unique (-v2) | ☑ |
 | 13.12.2026 | Jeudi · Reel FR et DE (17.12) | Offre de l'écran final | Offre gratuite pour 1 location (-v2) | ☑ |
 | 13.12.2026 | Jeudi · histoire FR et DE (17.12) | Offre de l'écran final, « d'un clic », durée DE | Offre Business, « sur un écran », moins de 30 s (-v2) | ☑ |
+| 13.12.2026 | Jeudi · image et vidéo de la publication FR et DE (17.12) | « Reçu » n'existe pas dans l'écran Dépenses | « Payé / à payer » sur l'image, l'écran et la voix (-v2) | ☑ |
