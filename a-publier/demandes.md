@@ -23,3 +23,4 @@ Une ligne par demande (la plus récente en bas). La production lit ce fichier et
 | 13.12.2026 | Vendredi · Reel FR et DE, histoire DE (18.12) | Écran final Pro ; « 30 Objekte » sans nom de formule | « Gratuit pour 1 location » ; « 30 Vermietungen inklusive mit Business » (-v2) | ☑ |
 | 13.12.2026 | Vendredi · vidéo et histoire FR et DE (18.12) | Écrans décalés de la voix, « PPE » mal prononcé, écran final sans essai | Écrans inversés, « P P E » épelé, tableau agrandi, essai 30 jours puis Business (-v2) | ☑ |
 | 13.12.2026 | Samedi · image, vidéo et histoire FR et DE (19.12) | « Se connecte à », écran final Pro | « Prépare un fichier pour », « Gratuit pour 1 location » (-v2) | ☑ |
+| 13.12.2026 | Samedi · image et vidéo FR et DE (19.12) | Bexio et Abacus ne sont pas encore disponibles dans l'export | Banana et Crésus seulement (-v2) | ☑ |
