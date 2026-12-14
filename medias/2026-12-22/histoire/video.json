@@ -1,0 +1,20 @@
+{
+ "style": "d",
+ "musique": "pianopop",
+ "avatar": "plans/avatar-{L}.mp4",
+ "cadrage": [40, 250, 1040, 1290],
+ "nom": "David",
+ "role": {"fr": "Présentateur virtuel · IA", "de": "Virtueller Moderator · KI"},
+ "texte": {
+  "fr": "Vos baux et vos factures restent dans votre propre drive : OneDrive, Dropbox ou Google Drive, un dossier par bien.",
+  "de": "Ihre Mietverträge und Rechnungen bleiben in Ihrem eigenen Drive: OneDrive, Dropbox oder Google Drive, ein Ordner pro Liegenschaft."
+ },
+ "chiffre": "1",
+ "chiffre_moment": 0.5,
+ "chiffre_lignes": {"fr": ["dossier", "par bien."], "de": ["Ordner pro", "Liegenschaft."]},
+ "pastilles": {"fr": ["OneDrive", "Dropbox", "Google Drive"], "de": ["OneDrive", "Dropbox", "Google Drive"]},
+ "capture": {"image": "documents-{L}.png", "zone": [528, 180, 2352, 520]},
+ "capture_texte": {"fr": [["Vos documents, ", "chez vous."], "Retrouvés par bien."], "de": [["Ihre Dokumente, ", "bei Ihnen."], "Nach Liegenschaft gefunden."]},
+ "offre": {"fr": ["Votre drive", "Gratuit pour 1 location", "Sans limite de durée"], "de": ["Ihr Drive", "Gratis für 1 Vermietung", "Ohne zeitliche Begrenzung"]},
+ "lien": {"fr": "gestorent.ch", "de": "gestorent.ch/de"}
+}

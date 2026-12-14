@@ -1,0 +1,6 @@
+
+=== Audit · cohérence 01 ↔ 02 ===
+CONFORME
+
+=== Audit · 2026-12-21-semaine.json ===
+CONFORME

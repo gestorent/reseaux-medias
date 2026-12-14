@@ -1,0 +1,422 @@
+{
+ "version": 2,
+ "semaine": "2026-12-21 → 2026-12-22",
+ "statut": "Mini-lot de transition, à valider par Liliane le mardi 15.12.2026. Horaires : publication 12:00/12:10, Reel 12:15/12:25, histoire 19:30/19:40.",
+ "media_base": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/",
+ "jours": [
+  {
+   "date": "2026-12-21",
+   "formats": {
+    "publication": {
+     "fonction_id": "notifications",
+     "angle": "douleur",
+     "cta": "CTA_GRATUIT",
+     "theme_visuel": "clair",
+     "style": "diapos",
+     "voix": "Gemini Kore",
+     "ia": false,
+     "voix_ia": true,
+     "fr": {
+      "texte": "Loyer en retard : vous le découvrez des semaines plus tard, en relisant vos relevés ?\n\nDans Gestorent, un retard de paiement vous est signalé par e-mail et dans le centre de notifications de l'app. Un loyer reçu aussi. Vous voyez où en est chaque location, sans tableur.\n\nGratuit pour 1 location, sans limite de durée.\nPlusieurs locations ? Essai gratuit de 30 jours, sans carte bancaire.\n👉 gestorent.ch\n\nVoix off générée par IA.\n\n#LoyerEnRetard #GestionLocative #ProprietaireSuisse #ImmobilierSuisse",
+      "alt": "Visuel Gestorent sur fond clair : retard de paiement et loyer reçu signalés par e-mail et dans le centre de notifications de l'app.",
+      "fiche_google": "Loyer en retard : vous le découvrez des semaines plus tard, en relisant vos relevés ? Dans Gestorent, un retard de paiement vous est signalé par e-mail et dans le centre de notifications de l'app. Un loyer reçu aussi. Vous voyez où en est chaque location, sans tableur. Gratuit pour 1 location, sans limite de durée. https://gestorent.ch",
+      "titre_youtube": "Loyer en retard : signalé par e-mail | Gestorent",
+      "titre_tiktok": "Loyer en retard : signalé par e-mail",
+      "tags_youtube": [
+       "loyer en retard",
+       "notifications",
+       "propriétaire",
+       "Suisse",
+       "gestion locative"
+      ],
+      "voix_off": "Un loyer en retard, découvert des semaines plus tard ? Ici, un retard de paiement vous est signalé par e-mail, et dans le centre de notifications de l'application. Un loyer reçu aussi. Vous voyez où en est chaque location, sans tableur. Gratuit pour une location, sans limite de durée.",
+      "ecrans": [
+       {
+        "k": "Propriétaire en Suisse ?",
+        "h": "Un loyer en retard,<br>vu trop tard ?"
+       },
+       {
+        "k": "Avec Gestorent",
+        "h": "Signalé<br>par e-mail",
+        "s": "et dans le centre de notifications"
+       },
+       {
+        "k": "Loyer reçu",
+        "h": "Signalé<br>aussi"
+       },
+       {
+        "k": "Chaque location",
+        "h": "Où en est<br>le paiement ?",
+        "s": "Vous le voyez sans tableur"
+       },
+       {
+        "k": "Gratuit pour 1 location",
+        "h": "Sans limite<br>de durée",
+        "u": "gestorent.ch"
+       }
+      ],
+      "sous_titres": [
+       "Un loyer en retard,\ndécouvert des semaines plus tard ?",
+       "Signalé par e-mail,\net dans l'application."
+      ],
+      "captures": [],
+      "media_image": "medias/2026-12-21/gestorent-2026-12-21-fr.png",
+      "media_video": "medias/2026-12-21/gestorent-2026-12-21-fr.mp4"
+     },
+     "de": {
+      "texte": "Mietzins im Rückstand: Sie merken es erst Wochen später, beim Durchsehen der Kontoauszüge?\n\nIn Gestorent wird ein Zahlungsrückstand per E-Mail und im Benachrichtigungscenter der App gemeldet. Ein eingegangener Mietzins ebenfalls. Sie sehen, wo jede Vermietung steht, ohne Tabelle.\n\nGratis für 1 Vermietung, ohne zeitliche Begrenzung.\nMehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\nKI-generierte Stimme.\n\n#Mietzins #Mietverwaltung #Vermieter #ImmobilienSchweiz",
+      "alt": "Gestorent-Visual auf hellem Grund: Zahlungsrückstand und eingegangener Mietzins per E-Mail und in den Benachrichtigungen der App gemeldet.",
+      "fiche_google": "Mietzins im Rückstand: Sie merken es erst Wochen später, beim Durchsehen der Kontoauszüge? In Gestorent wird ein Zahlungsrückstand per E-Mail und im Benachrichtigungscenter der App gemeldet. Ein eingegangener Mietzins ebenfalls. Sie sehen, wo jede Vermietung steht, ohne Tabelle. Gratis für 1 Vermietung, ohne zeitliche Begrenzung. https://gestorent.ch/de",
+      "titre_youtube": "Mietzins im Rückstand: per E-Mail gemeldet | Gestorent",
+      "titre_tiktok": "Mietzins im Rückstand: per E-Mail gemeldet",
+      "tags_youtube": [
+       "Mietzins",
+       "Zahlungsrückstand",
+       "Vermieter",
+       "Schweiz",
+       "Mietverwaltung"
+      ],
+      "voix_off": "Ein Mietzins im Rückstand, erst Wochen später entdeckt? Hier wird ein Zahlungsrückstand per E-Mail gemeldet, und in den Benachrichtigungen der App. Ein eingegangener Mietzins ebenfalls. Sie sehen, wo jede Vermietung steht, ohne Tabelle. Gratis für eine Vermietung, ohne zeitliche Begrenzung.",
+      "ecrans": [
+       {
+        "k": "Vermieter in der Schweiz?",
+        "h": "Mietzins im<br>Rückstand?"
+       },
+       {
+        "k": "Mit Gestorent",
+        "h": "Gemeldet<br>per E-Mail",
+        "s": "und in den Benachrichtigungen der App"
+       },
+       {
+        "k": "Mietzins eingegangen",
+        "h": "Ebenfalls<br>gemeldet"
+       },
+       {
+        "k": "Jede Vermietung",
+        "h": "Bezahlt<br>oder offen?",
+        "s": "Sie sehen es ohne Tabelle"
+       },
+       {
+        "k": "Gratis für 1 Vermietung",
+        "h": "Ohne zeitliche<br>Begrenzung",
+        "u": "gestorent.ch/de"
+       }
+      ],
+      "sous_titres": [
+       "Ein Mietzins im Rückstand,\nerst Wochen später entdeckt?",
+       "Per E-Mail gemeldet,\nund in der App."
+      ],
+      "captures": [],
+      "media_image": "medias/2026-12-21/gestorent-2026-12-21-de.png",
+      "media_video": "medias/2026-12-21/gestorent-2026-12-21-de.mp4"
+     }
+    },
+    "reel": {
+     "fonction_id": "garantie_loyer",
+     "angle": "question",
+     "cta": "CTA_GRATUIT",
+     "style": "G messagerie · house",
+     "voix": "musique seule",
+     "ia": false,
+     "voix_ia": false,
+     "fr": {
+      "texte": "Garantie de loyer : combien demander pour un appartement ?\n\nPour un logement, la garantie est de 3 mois de loyer au plus. Dans Gestorent, le loyer de chaque bail est noté sur sa fiche : net, charges et brut.\n\nGratuit pour 1 location, sans limite de durée.\nPlusieurs locations ? Essai gratuit de 30 jours, sans carte bancaire.\n👉 gestorent.ch\n\n#GarantieDeLoyer #GestionLocative #ProprietaireSuisse #DroitDuBail",
+      "fiche_google": null,
+      "titre_youtube": "Garantie de loyer : 3 mois au plus | Gestorent",
+      "titre_tiktok": "Garantie de loyer : 3 mois au plus",
+      "tags_youtube": [
+       "garantie de loyer",
+       "bail",
+       "propriétaire",
+       "Suisse"
+      ],
+      "sous_titres": [
+       "Combien de garantie\nje peux demander ?",
+       "Pour un logement :\n3 mois de loyer au plus."
+      ],
+      "captures": [
+       "bail-fiche-loyer.png"
+      ],
+      "media_video": "medias/2026-12-21/reel/reel-2026-12-21-fr.mp4"
+     },
+     "de": {
+      "texte": "Mietkaution: Wie viel darf man für eine Wohnung verlangen?\n\nBei Wohnungen beträgt die Kaution höchstens 3 Monatsmietzinse. In Gestorent steht der Mietzins jedes Vertrags auf seiner Übersicht: netto, Nebenkosten und brutto.\n\nGratis für 1 Vermietung, ohne zeitliche Begrenzung.\nMehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\n#Mietkaution #Mietzins #Vermieter #Mietrecht",
+      "fiche_google": null,
+      "titre_youtube": "Mietkaution: höchstens 3 Monatsmietzinse | Gestorent",
+      "titre_tiktok": "Mietkaution: höchstens 3 Monatsmietzinse",
+      "tags_youtube": [
+       "Mietkaution",
+       "Mietvertrag",
+       "Vermieter",
+       "Schweiz"
+      ],
+      "sous_titres": [
+       "Wie viel Mietkaution\ndarf ich verlangen?",
+       "Bei Wohnungen: höchstens\n3 Monatsmietzinse."
+      ],
+      "captures": [
+       "bail-fiche-loyer.png"
+      ],
+      "media_video": "medias/2026-12-21/reel/reel-2026-12-21-de.mp4"
+     }
+    },
+    "histoire": {
+     "fonction_id": "etat_des_lieux_complet",
+     "angle": "avant_apres",
+     "cta": "CTA_ESSAI_PRO",
+     "style": "histoire IA",
+     "voix": "Gemini Charon",
+     "ia": true,
+     "voix_ia": true,
+     "fr": {
+      "texte": "État des lieux de sortie : un formulaire papier, et des photos éparpillées dans votre téléphone ?\n\nDans Gestorent, chaque pièce a ses photos et ses remarques. Le locataire signe sur place, et l'entrée se compare à la sortie, pièce par pièce.\n\nEssai gratuit de 30 jours, sans carte bancaire.\nEnsuite Pro : CHF 25.– / mois, jusqu'à 10 locations, sans engagement.\n👉 gestorent.ch\n\nScène fictive générée par IA.\n\n#EtatDesLieux #GestionLocative #ProprietaireSuisse #ImmobilierSuisse",
+      "fiche_google": "État des lieux de sortie : un formulaire papier, et des photos éparpillées dans votre téléphone ? Dans Gestorent, chaque pièce a ses photos et ses remarques. Le locataire signe sur place, et l'entrée se compare à la sortie, pièce par pièce. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch",
+      "titre_youtube": "État des lieux : entrée et sortie comparées | Gestorent",
+      "titre_tiktok": "État des lieux : entrée et sortie comparées",
+      "tags_youtube": [
+       "état des lieux",
+       "sortie de locataire",
+       "propriétaire",
+       "Suisse"
+      ],
+      "voix_off": "Un état des lieux de sortie sur papier, et des photos éparpillées ? Dans l'application, chaque pièce a ses photos et ses remarques. Le locataire signe sur place. Et l'entrée se compare à la sortie, pièce par pièce. Essai gratuit de trente jours, sans carte bancaire. Ensuite, Pro à vingt-cinq francs par mois.",
+      "sous_titres": [
+       "État des lieux de sortie sur papier,\net des photos éparpillées ?",
+       "Dans l'application, chaque pièce\na ses photos et ses remarques.",
+       "Le locataire signe sur place.",
+       "Et l'entrée se compare à la sortie,\npièce par pièce."
+      ],
+      "captures": [],
+      "media_video": "medias/2026-12-21/histoire/histoire-2026-12-21-fr.mp4"
+     },
+     "de": {
+      "texte": "Abnahmeprotokoll beim Auszug: ein Formular auf Papier, und die Fotos verstreut auf dem Handy?\n\nIn Gestorent hat jeder Raum seine Fotos und Bemerkungen. Der Mieter unterschreibt vor Ort, und der Einzug wird mit dem Auszug verglichen, Raum für Raum.\n\n30 Tage gratis testen, ohne Kreditkarte.\nDanach Pro: CHF 25.– pro Monat, bis 10 Vermietungen, ohne Mindestlaufzeit.\n👉 gestorent.ch/de\n\nFiktive Szene, mit KI erstellt.\n\n#Abnahmeprotokoll #Mietverwaltung #Vermieter #ImmobilienSchweiz",
+      "fiche_google": "Abnahmeprotokoll beim Auszug: ein Formular auf Papier, und die Fotos verstreut auf dem Handy? In Gestorent hat jeder Raum seine Fotos und Bemerkungen. Der Mieter unterschreibt vor Ort, und der Einzug wird mit dem Auszug verglichen, Raum für Raum. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de",
+      "titre_youtube": "Abnahmeprotokoll: Einzug und Auszug verglichen | Gestorent",
+      "titre_tiktok": "Abnahmeprotokoll: Einzug und Auszug verglichen",
+      "tags_youtube": [
+       "Abnahmeprotokoll",
+       "Auszug",
+       "Vermieter",
+       "Schweiz"
+      ],
+      "voix_off": "Ein Abnahmeprotokoll auf Papier, und Fotos überall verstreut? In der App hat jeder Raum seine Fotos und Bemerkungen. Der Mieter unterschreibt vor Ort. Und der Einzug wird mit dem Auszug verglichen, Raum für Raum. Dreissig Tage gratis testen, ohne Kreditkarte. Danach Pro für fünfundzwanzig Franken pro Monat.",
+      "sous_titres": [
+       "Ein Abnahmeprotokoll auf Papier,\nund Fotos überall verstreut?",
+       "In der App hat jeder Raum\nseine Fotos und Bemerkungen.",
+       "Der Mieter unterschreibt vor Ort.",
+       "Und der Einzug wird mit dem Auszug\nverglichen, Raum für Raum."
+      ],
+      "captures": [],
+      "media_video": "medias/2026-12-21/histoire/histoire-2026-12-21-de.mp4"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "formats": {
+    "publication": {
+     "fonction_id": "decomptes_charges",
+     "angle": "saison",
+     "cta": "CTA_ESSAI_PRO",
+     "theme_visuel": "chocolat",
+     "style": "diapos",
+     "voix": "Gemini Orus",
+     "ia": false,
+     "voix_ia": true,
+     "fr": {
+      "texte": "Décompte de charges : janvier arrive, et vos factures de chauffage sont encore dans un classeur ?\n\nDans Gestorent, la répartition s'affiche avant l'enregistrement, aux millièmes ou au compteur. Vous vérifiez chaque montant avant d'envoyer.\n\nEssai gratuit de 30 jours, sans carte bancaire.\nEnsuite Pro : CHF 25.– / mois, jusqu'à 10 locations, sans engagement.\n👉 gestorent.ch\n\nVoix off générée par IA.\n\n#DecompteDeCharges #GestionLocative #ProprietaireSuisse #PPE",
+      "alt": "Visuel Gestorent sur fond chocolat : décompte de charges, répartition affichée avant l'enregistrement, aux millièmes ou au compteur.",
+      "fiche_google": "Décompte de charges : janvier arrive, et vos factures de chauffage sont encore dans un classeur ? Dans Gestorent, la répartition s'affiche avant l'enregistrement, aux millièmes ou au compteur. Vous vérifiez chaque montant avant d'envoyer. Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch",
+      "titre_youtube": "Décompte de charges : la répartition avant | Gestorent",
+      "titre_tiktok": "Décompte de charges : la répartition avant",
+      "tags_youtube": [
+       "décompte de charges",
+       "millièmes",
+       "propriétaire",
+       "Suisse",
+       "PPE"
+      ],
+      "voix_off": "Le décompte de charges arrive avec janvier ? Ici, la répartition s'affiche avant l'enregistrement, aux millièmes ou au compteur. Vous vérifiez chaque montant avant d'envoyer. Essai gratuit de trente jours, sans carte bancaire. Ensuite, Pro à vingt-cinq francs par mois.",
+      "ecrans": [
+       {
+        "k": "Décompte de charges",
+        "h": "Janvier<br>approche ?"
+       },
+       {
+        "k": "Avec Gestorent",
+        "h": "Répartition<br>visible",
+        "s": "avant l'enregistrement"
+       },
+       {
+        "k": "Selon votre clé",
+        "h": "Millièmes<br>ou compteur"
+       },
+       {
+        "k": "Vous gardez la main",
+        "h": "Chaque montant<br>vérifié"
+       },
+       {
+        "k": "Essai gratuit de 30 jours",
+        "h": "Ensuite Pro :<br>CHF 25.– / mois",
+        "u": "gestorent.ch"
+       }
+      ],
+      "sous_titres": [
+       "Le décompte de charges\narrive avec janvier ?",
+       "Aux millièmes ou au compteur."
+      ],
+      "captures": [],
+      "media_image": "medias/2026-12-22/gestorent-2026-12-22-fr.png",
+      "media_video": "medias/2026-12-22/gestorent-2026-12-22-fr.mp4"
+     },
+     "de": {
+      "texte": "Nebenkostenabrechnung: Der Januar kommt, und Ihre Heizkostenrechnungen liegen noch im Ordner?\n\nIn Gestorent sehen Sie die Verteilung vor dem Speichern, nach Wertquoten oder nach Zähler. Sie prüfen jeden Betrag vor dem Versand.\n\n30 Tage gratis testen, ohne Kreditkarte.\nDanach Pro: CHF 25.– pro Monat, bis 10 Vermietungen, ohne Mindestlaufzeit.\n👉 gestorent.ch/de\n\nKI-generierte Stimme.\n\n#Nebenkostenabrechnung #Mietverwaltung #Vermieter #Stockwerkeigentum",
+      "alt": "Gestorent-Visual auf Schokoladenbraun: Nebenkostenabrechnung, Verteilung vor dem Speichern, nach Wertquoten oder Zähler.",
+      "fiche_google": "Nebenkostenabrechnung: Der Januar kommt, und Ihre Heizkostenrechnungen liegen noch im Ordner? In Gestorent sehen Sie die Verteilung vor dem Speichern, nach Wertquoten oder nach Zähler. Sie prüfen jeden Betrag vor dem Versand. 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de",
+      "titre_youtube": "Nebenkostenabrechnung: Verteilung vorher | Gestorent",
+      "titre_tiktok": "Nebenkostenabrechnung: Verteilung vorher",
+      "tags_youtube": [
+       "Nebenkostenabrechnung",
+       "Wertquoten",
+       "Vermieter",
+       "Schweiz",
+       "Stockwerkeigentum"
+      ],
+      "voix_off": "Die Nebenkostenabrechnung kommt mit dem Januar? Hier wird die Verteilung vor dem Speichern angezeigt, nach Wertquoten oder nach Zähler. Sie prüfen jeden Betrag vor dem Versand. Dreissig Tage gratis testen, ohne Kreditkarte. Danach Pro für fünfundzwanzig Franken pro Monat.",
+      "ecrans": [
+       {
+        "k": "Nebenkostenabrechnung",
+        "h": "Der Januar<br>kommt?"
+       },
+       {
+        "k": "Mit Gestorent",
+        "h": "Verteilung<br>sichtbar",
+        "s": "vor dem Speichern"
+       },
+       {
+        "k": "Nach Ihrem Schlüssel",
+        "h": "Wertquoten<br>oder Zähler"
+       },
+       {
+        "k": "Sie behalten die Kontrolle",
+        "h": "Jeder Betrag<br>geprüft"
+       },
+       {
+        "k": "30 Tage gratis testen",
+        "h": "Danach Pro:<br>CHF 25.– pro Monat",
+        "u": "gestorent.ch/de"
+       }
+      ],
+      "sous_titres": [
+       "Die Nebenkostenabrechnung\nkommt mit dem Januar?",
+       "Nach Wertquoten oder Zähler."
+      ],
+      "captures": [],
+      "media_image": "medias/2026-12-22/gestorent-2026-12-22-de.png",
+      "media_video": "medias/2026-12-22/gestorent-2026-12-22-de.mp4"
+     }
+    },
+    "reel": {
+     "fonction_id": "mandats",
+     "angle": "question",
+     "cta": "CTA_ESSAI_P99",
+     "style": "choc · synthwave",
+     "voix": "musique seule",
+     "ia": false,
+     "voix_ia": false,
+     "fr": {
+      "texte": "Vous gérez des biens pour d'autres propriétaires ?\n\nDans Gestorent, chaque propriétaire sous mandat a son propre suivi.\n\nEssai gratuit de 30 jours, sans carte bancaire.\nPour les petits gestionnaires immobiliers : CHF 99.– / mois, 50 locations comprises.\n👉 gestorent.ch\n\n#GestionImmobiliere #Mandat #ImmobilierSuisse #Proprietaires",
+      "fiche_google": null,
+      "titre_youtube": "Chaque propriétaire, son suivi | Gestorent",
+      "titre_tiktok": "Chaque propriétaire, son suivi",
+      "tags_youtube": [
+       "mandat",
+       "gestionnaire immobilier",
+       "propriétaires",
+       "Suisse"
+      ],
+      "sous_titres": [
+       "Vous gérez pour d'autres ?",
+       "Chaque propriétaire, son suivi."
+      ],
+      "captures": [],
+      "media_video": "medias/2026-12-22/reel/reel-2026-12-22-fr.mp4"
+     },
+     "de": {
+      "texte": "Sie betreuen Liegenschaften für andere Eigentümer?\n\nIn Gestorent hat jeder Eigentümer im Mandat seinen eigenen Überblick.\n\n30 Tage gratis testen, ohne Kreditkarte.\nFür kleine Immobilienverwalter: CHF 99.– pro Monat, 50 Vermietungen inklusive.\n👉 gestorent.ch/de\n\n#Immobilienbewirtschaftung #Mandat #ImmobilienSchweiz #Eigentümer",
+      "fiche_google": null,
+      "titre_youtube": "Jeder Eigentümer, sein Überblick | Gestorent",
+      "titre_tiktok": "Jeder Eigentümer, sein Überblick",
+      "tags_youtube": [
+       "Mandat",
+       "Immobilienverwalter",
+       "Eigentümer",
+       "Schweiz"
+      ],
+      "sous_titres": [
+       "Sie betreuen für andere?",
+       "Jeder Eigentümer, sein Überblick."
+      ],
+      "captures": [],
+      "media_video": "medias/2026-12-22/reel/reel-2026-12-22-de.mp4"
+     }
+    },
+    "histoire": {
+     "fonction_id": "documents_drive",
+     "angle": "controle",
+     "cta": "CTA_GRATUIT",
+     "style": "D avatar · pianopop",
+     "voix": "voix propre de l'avatar",
+     "ia": true,
+     "voix_ia": true,
+     "fr": {
+      "texte": "Vos baux et vos factures : dans un logiciel, ou chez vous ?\n\nAvec Gestorent, vos documents restent dans votre propre drive : OneDrive, Dropbox ou Google Drive, un dossier par bien.\n\nGratuit pour 1 location, sans limite de durée.\nPlusieurs locations ? Essai gratuit de 30 jours, sans carte bancaire.\n👉 gestorent.ch\n\nScène fictive générée par IA.\n\n#GestionLocative #Documents #ProprietaireSuisse #ImmobilierSuisse",
+      "fiche_google": "Vos baux et vos factures : dans un logiciel, ou chez vous ? Avec Gestorent, vos documents restent dans votre propre drive : OneDrive, Dropbox ou Google Drive, un dossier par bien. Gratuit pour 1 location, sans limite de durée. https://gestorent.ch",
+      "titre_youtube": "Vos documents dans votre propre drive | Gestorent",
+      "titre_tiktok": "Vos documents dans votre propre drive",
+      "tags_youtube": [
+       "documents",
+       "OneDrive",
+       "Dropbox",
+       "Google Drive",
+       "propriétaire"
+      ],
+      "voix_off": "Vos baux et vos factures restent dans votre propre drive : OneDrive, Dropbox ou Google Drive, un dossier par bien.",
+      "sous_titres": [
+       "Vos baux et vos factures restent\ndans votre propre drive :",
+       "OneDrive, Dropbox ou Google Drive,\nun dossier par bien."
+      ],
+      "captures": [
+       "documents.png"
+      ],
+      "media_video": "medias/2026-12-22/histoire/histoire-2026-12-22-fr.mp4"
+     },
+     "de": {
+      "texte": "Ihre Mietverträge und Rechnungen: in einer Software, oder bei Ihnen?\n\nMit Gestorent bleiben Ihre Dokumente in Ihrem eigenen Drive: OneDrive, Dropbox oder Google Drive, ein Ordner pro Liegenschaft.\n\nGratis für 1 Vermietung, ohne zeitliche Begrenzung.\nMehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\nFiktive Szene, mit KI erstellt.\n\n#Mietverwaltung #Dokumente #Vermieter #ImmobilienSchweiz",
+      "fiche_google": "Ihre Mietverträge und Rechnungen: in einer Software, oder bei Ihnen? Mit Gestorent bleiben Ihre Dokumente in Ihrem eigenen Drive: OneDrive, Dropbox oder Google Drive, ein Ordner pro Liegenschaft. Gratis für 1 Vermietung, ohne zeitliche Begrenzung. https://gestorent.ch/de",
+      "titre_youtube": "Ihre Dokumente im eigenen Drive | Gestorent",
+      "titre_tiktok": "Ihre Dokumente im eigenen Drive",
+      "tags_youtube": [
+       "Dokumente",
+       "OneDrive",
+       "Dropbox",
+       "Google Drive",
+       "Vermieter"
+      ],
+      "voix_off": "Ihre Mietverträge und Rechnungen bleiben in Ihrem eigenen Drive: OneDrive, Dropbox oder Google Drive, ein Ordner pro Liegenschaft.",
+      "sous_titres": [
+       "Ihre Mietverträge und Rechnungen\nbleiben in Ihrem eigenen Drive:",
+       "OneDrive, Dropbox oder Google Drive,\nein Ordner pro Liegenschaft."
+      ],
+      "captures": [
+       "documents.png"
+      ],
+      "media_video": "medias/2026-12-22/histoire/histoire-2026-12-22-de.mp4"
+     }
+    }
+   }
+  }
+ ]
+}

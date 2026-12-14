@@ -1,0 +1,17 @@
+{
+ "references": [
+  "ref.png"
+ ],
+ "plans": [
+  {
+   "id": "avatar-fr",
+   "duree": 8,
+   "prompt": "Photorealistic webcam-style vertical video, static camera, soft daylight, minimalist modern apartment with a bookshelf and a plant. Only the man from the reference image is in the shot, alone (about 35 years old, short curly black hair, light stubble, olive green overshirt over a white t-shirt), sitting at a desk. He speaks directly to the camera, calm and friendly, like a presenter, with natural small hand gestures, lips perfectly synchronized. He says exactly, in standard French with a neutral accent: \"Vos baux et vos factures restent dans votre propre drive : OneDrive, Dropbox ou Google Drive, un dossier par bien.\" Only his voice and a quiet room tone, no music. Keep the exact same face, hair and clothes as in the reference image. No on-screen text, no subtitles, no logos, no watermark."
+  },
+  {
+   "id": "avatar-de",
+   "duree": 8,
+   "prompt": "Photorealistic webcam-style vertical video, static camera, soft daylight, minimalist modern apartment with a bookshelf and a plant. Only the man from the reference image is in the shot, alone (about 35 years old, short curly black hair, light stubble, olive green overshirt over a white t-shirt), sitting at a desk. He speaks directly to the camera, calm and friendly, like a presenter, with natural small hand gestures, lips perfectly synchronized. He says exactly, in standard Swiss High German (Hochdeutsch) with a clear neutral accent: \"Ihre Mietverträge und Rechnungen bleiben in Ihrem eigenen Drive: OneDrive, Dropbox oder Google Drive, ein Ordner pro Liegenschaft.\" Only his voice and a quiet room tone, no music. Keep the exact same face, hair and clothes as in the reference image. No on-screen text, no subtitles, no logos, no watermark."
+  }
+ ]
+}

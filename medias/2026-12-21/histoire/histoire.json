@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-21",
+ "theme": "État des lieux complet : photos, signature, entrée et sortie comparées",
+ "personnage": "Femme ~45 ans, propriétaire de trois appartements, fait l'état des lieux de sortie",
+ "voix_off": "Gemini Charon",
+ "portrait_prompt": "Photorealistic vertical portrait photo, soft winter daylight, of a fictional Swiss woman about 45 years old, short dark blond bob haircut, small silver earrings, wearing a mustard yellow wool sweater and dark jeans, standing in an empty bright apartment living room with white walls and oak parquet, looking at the camera with a calm, focused expression. Shot on 50mm, shallow depth of field, realistic skin texture, no text.",
+ "references": [
+  "ref.png"
+ ],
+ "plans": [
+  {
+   "id": "p1",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot, soft winter daylight. The woman from the reference image stands in an empty apartment, holding a clipboard with a paper form and a pen, frowning slightly as she looks down at a small scratch on the oak parquet floor. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Un état des lieux de sortie sur papier, et des photos éparpillées ?",
+    "de": "Ein Abnahmeprotokoll auf Papier, und Fotos überall verstreut?"
+   },
+   "sous_titres": {
+    "fr": "État des lieux de sortie sur papier,|et des photos éparpillées ?",
+    "de": "Ein Abnahmeprotokoll auf Papier,|und Fotos überall verstreut?"
+   }
+  },
+  {
+   "id": "p2",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot, soft winter daylight. The same woman holds a tablet with its back camera pointing at a small mark on a white wall, taking a photo, seen from the side. The tablet screen is not visible. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Dans l'application, chaque pièce a ses photos et ses remarques.",
+    "de": "In der App hat jeder Raum seine Fotos und Bemerkungen."
+   },
+   "sous_titres": {
+    "fr": "Dans l'application, chaque pièce|a ses photos et ses remarques.",
+    "de": "In der App hat jeder Raum|seine Fotos und Bemerkungen."
+   }
+  },
+  {
+   "id": "p3",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot, soft winter daylight. In the empty apartment the same woman holds a tablet flat while a young man about 30 with a beanie, the departing tenant, signs on it with his finger; seen from the side, screen not visible, both calm and polite. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Le locataire signe sur place.",
+    "de": "Der Mieter unterschreibt vor Ort."
+   },
+   "sous_titres": {
+    "fr": "Le locataire signe sur place.",
+    "de": "Der Mieter unterschreibt vor Ort."
+   }
+  },
+  {
+   "id": "p4",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot, warm evening lamp light. The same woman sits relaxed on a sofa at home, looking at a tablet with a satisfied small smile, then puts it down on the cushion beside her. Screen not visible. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Et l'entrée se compare à la sortie, pièce par pièce.",
+    "de": "Und der Einzug wird mit dem Auszug verglichen, Raum für Raum."
+   },
+   "sous_titres": {
+    "fr": "Et l'entrée se compare à la sortie,|pièce par pièce.",
+    "de": "Und der Einzug wird mit dem Auszug|verglichen, Raum für Raum."
+   }
+  }
+ ],
+ "fin": {
+  "fr": {
+   "titre": "Essai gratuit de 30 jours",
+   "detail": "Ensuite Pro : CHF 25.– / mois",
+   "lien": "gestorent.ch"
+  },
+  "de": {
+   "titre": "30 Tage gratis testen",
+   "detail": "Danach Pro: CHF 25.– pro Monat",
+   "lien": "gestorent.ch/de"
+  }
+ },
+ "offre": "Pro (CTA_ESSAI_PRO)"
+}

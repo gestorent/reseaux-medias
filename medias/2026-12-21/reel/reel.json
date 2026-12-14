@@ -1,0 +1,90 @@
+{
+ "style": "g",
+ "musique": "house",
+ "contact": {
+  "fr": "Sandra (sœur)",
+  "de": "Sandra (Schwester)"
+ },
+ "mention": {
+  "fr": "Conversation fictive",
+  "de": "Fiktiver Chat"
+ },
+ "capture": {
+  "image": "bail-fiche-loyer-{L}.png",
+  "zone": {
+   "fr": [
+    528,
+    490,
+    1968,
+    750
+   ],
+   "de": [
+    528,
+    585,
+    1968,
+    845
+   ]
+  },
+  "largeur": 940
+ },
+ "duree_conversation": 8.4,
+ "messages": [
+  {
+   "t": 0.3,
+   "cote": "g",
+   "texte": {
+    "fr": "Combien de garantie je peux demander ?",
+    "de": "Wie viel Mietkaution darf ich für die Wohnung verlangen?"
+   }
+  },
+  {
+   "t": 2.0,
+   "cote": "d",
+   "texte": {
+    "fr": "Pour un logement : 3 mois de loyer au plus.",
+    "de": "Bei Wohnungen: höchstens 3 Monatsmietzinse."
+   }
+  },
+  {
+   "t": 3.3,
+   "cote": "d",
+   "type": "capture"
+  },
+  {
+   "t": 4.9,
+   "cote": "d",
+   "texte": {
+    "fr": "Le loyer du bail est là, dans l'app.",
+    "de": "Der Mietzins steht im Vertrag, direkt in der App."
+   }
+  },
+  {
+   "t": 6.4,
+   "cote": "g",
+   "texte": {
+    "fr": "Parfait, je calcule.",
+    "de": "Perfekt, ich rechne nach."
+   }
+  }
+ ],
+ "reaction": {
+  "message": 4,
+  "t": 7.1
+ },
+ "offre": {
+  "fr": [
+   "Garantie de loyer",
+   "Gratuit pour 1 location",
+   "Sans limite de durée"
+  ],
+  "de": [
+   "Mietkaution",
+   "Gratis für 1 Vermietung",
+   "Ohne zeitliche Begrenzung"
+  ]
+ },
+ "lien": {
+  "fr": "gestorent.ch",
+  "de": "gestorent.ch/de"
+ }
+}
