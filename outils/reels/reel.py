@@ -68,11 +68,11 @@ class Choc:
     def __init__(s, sc):
         s.sc = sc; s.bg, s.fg, s.acc = FONDS[sc.get("fond", "terra")]
         lignes = tx(sc["lignes"]); t0 = sc.get("taille", 190)
-        s.imgs = [ligne_img(l, taille_auto(l.replace("*", ""), 960, t0), s.fg, s.acc) for l in lignes]
+        s.imgs = [ligne_img(l, taille_auto(l.replace("*", ""), 880, t0), s.fg, s.acc) for l in lignes]
         s.pas = sc.get("pas", 0.22)
         b = sc.get("barre")
         if b:
-            s.b = b; par = tx(b["par"]); s.par = ligne_img(par, taille_auto(par.replace("*", ""), 960, t0), s.acc, s.fg)
+            s.b = b; par = tx(b["par"]); s.par = ligne_img(par, taille_auto(par.replace("*", ""), 880, t0), s.acc, s.fg)
     def frame(s, t):
         im = Image.new("RGBA", (W, H), s.bg + (255,))
         hs = [i.size[1] * 0.92 for i in s.imgs]
@@ -111,7 +111,7 @@ class Capture:
         z = sc.get("zone", [0, 0, *src.size]); s.z = z; cap = src.crop(z)
         s.cw = 1000; s.k = s.cw / cap.size[0]; cap = cap.resize((s.cw, int(cap.size[1] * s.k)), Image.LANCZOS)
         s.carte = ombre(arrondi(cap, 34), 34)
-        titre = tx(sc.get("titre", "")); s.titres = [ligne_img(l, taille_auto(l.replace("*", ""), 980, sc.get("taille", 104)), s.fg, s.acc)
+        titre = tx(sc.get("titre", "")); s.titres = [ligne_img(l, taille_auto(l.replace("*", ""), 880, sc.get("taille", 104)), s.fg, s.acc)
                                                     for l in titre.split("|") if l]
         tp = sc.get("tampon")
         if tp:
@@ -149,12 +149,12 @@ class Fin:
         s.sc = sc; s.bg, s.fg, s.acc = FONDS[sc.get("fond", "choco")]
         if sc.get("fond", "choco") == "terra": s.lg = pastille_logo(620)
         else: s.lg = logo(sc.get("fond", "choco")); s.lg = s.lg.resize((760, int(760 * s.lg.size[1] / s.lg.size[0])), Image.LANCZOS)
-        s.lignes = [ligne_img(l, taille_auto(l.replace("*", ""), 960, 118 if i == 0 else 78), s.fg, s.acc,
+        s.lignes = [ligne_img(l, taille_auto(l.replace("*", ""), 860, 118 if i == 0 else 78), s.fg, s.acc,
                               "InterDisplay-Black" if i == 0 else "InterDisplay-Bold") for i, l in enumerate(tx(sc["offre"]).split("|"))]
         lien = tx(sc.get("lien", {"fr": "gestorent.ch", "de": "gestorent.ch/de"})); f = font("InterDisplay-Black", 78)
         w = int(ImageDraw.Draw(Image.new("RGB", (1, 1))).textlength(lien, font=f))
-        p = Image.new("RGBA", (w + 130, 150)); d = ImageDraw.Draw(p); d.rounded_rectangle((0, 0, w + 129, 149), 75, fill=s.acc + (255,))
-        d.text((65, 26), lien, font=f, fill=s.bg if sum(s.acc) > 400 else (255, 255, 255)); s.pill = p
+        p = Image.new("RGBA", (w + 130, 150)); d = ImageDraw.Draw(p); d.rounded_rectangle((0, 0, w + 129, 149), 75, fill=(168, 94, 55, 255))  # bouton terracotta #A85E37, 02 § 3.2
+        d.text((65, 26), lien, font=f, fill=(255, 255, 255)); s.pill = p
     def frame(s, t):
         im = Image.new("RGBA", (W, H), s.bg + (255,))
         a = ease_out(t / 0.3); coller(im, s.lg, W / 2, 560 - 40 * (1 - a), 0.9 + 0.1 * a, alpha=a)

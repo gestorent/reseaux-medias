@@ -26,7 +26,7 @@ def fin_carte(t, offre, fond, lien):
     tp = t - 0.7
     if tp > 0:
         f = inter("InterDisplay-Black", 76 if len(lien) < 14 else 66); w = int(tl(lien, f)); p = Image.new("RGBA", (w + 130, 148)); d = ImageDraw.Draw(p)
-        d.rounded_rectangle((0, 0, w + 129, 147), 74, fill=(TERRA_C if sombre else TERRA) + (255,)); d.text((65, 74), lien, font=f, fill=CHOCO if sombre else (255, 255, 255), anchor="lm")
+        d.rounded_rectangle((0, 0, w + 129, 147), 74, fill=(168, 94, 55, 255)); d.text((65, 74), lien, font=f, fill=(255, 255, 255), anchor="lm")
         coller(im, p, W / 2, y + 150, (1 + 0.4 * (1 - pop(tp / 0.25)) if tp < 0.25 else 1) * (1 + 0.03 * math.sin(tp * 6)))
     return im
 
@@ -38,7 +38,7 @@ def offre_lignes(sombre):
 def style_d():
     src = chemin(J["avatar"]); deb, finp = parole(src); rd = lecteur(src); dv = J.get("duree_avatar", 8.0)
     crop = tuple(J.get("cadrage", [60, 330, 1020, 1330])); hv = int(900 * (crop[3] - crop[1]) / (crop[2] - crop[0]))
-    C = J["capture"]; cap = capture(C["image"].replace("{L}", L), tuple(C["zone"]), 900); sc = 900 / (C["zone"][2] - C["zone"][0])
+    C = J["capture"]; cap = capture(C["image"].replace("{L}", L), tuple(tx(C["zone"])), 940); sc = 940 / (tx(C["zone"])[2] - tx(C["zone"])[0])
     tag = badge_nom(J["nom"], tx(J["role"])); mots = tx(J["texte"]).split()
     dc, df = 3.2, 3.0; ch = J["chiffre"]; chl = tx(J["chiffre_lignes"]); chips = tx(J["pastilles"])
     def gen():
@@ -66,7 +66,7 @@ def style_d():
         for i in range(int(dc * FPS)):
             t = i / FPS; im = fond_grille(t + dv); coller(im, cadre(cap), W / 2, 680, 1 + 0.02 * t)
             if t > 0.4 and C.get("surligne"):
-                s = C["surligne"]; p = 0.5 + 0.5 * math.sin((t - 0.4) * 8); x0 = W / 2 - 450 + (s[0] - C["zone"][0]) * sc; y0 = 680 - cap.size[1] / 2 + (s[1] - C["zone"][1]) * sc
+                s = C["surligne"]; p = 0.5 + 0.5 * math.sin((t - 0.4) * 8); x0 = W / 2 - 470 + (s[0] - tx(C["zone"])[0]) * sc; y0 = 680 - cap.size[1] / 2 + (s[1] - tx(C["zone"])[1]) * sc
                 ImageDraw.Draw(im).rounded_rectangle((x0, y0, x0 + (s[2] - s[0]) * sc, y0 + (s[3] - s[1]) * sc), 18, outline=TERRA_C + (int(140 + 115 * p),), width=9)
             yt = 680 + cap.size[1] / 2 + 160
             li = mixte([(l1[0], inter("InterDisplay-Bold", 64), None), (l1[1], inter("InterDisplay-Bold", 64), TERRA_C)], CREME)
@@ -79,7 +79,7 @@ def style_d():
 
 def style_g():
     BG = (248, 244, 238); GRIS = (234, 228, 220); C = J["capture"]
-    cap = capture(C["image"].replace("{L}", L), tuple(C["zone"]), 680); fm = inter("Inter-Medium", 46)
+    cap = capture(C["image"].replace("{L}", L), tuple(tx(C["zone"])), C.get("largeur", 680)); fm = inter("Inter-Medium", 46)
     msgs = [(m["t"], m["cote"], tx(m["texte"]) if "texte" in m else m["type"].upper()) for m in J["messages"]]
     def bulle(txt, cote):
         if txt == "CAPTURE": return arrondi(cap, 30)

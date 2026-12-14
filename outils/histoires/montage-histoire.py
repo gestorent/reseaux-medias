@@ -37,8 +37,11 @@ def fin(sortie):
     lg = Image.open(os.path.join(ICI,"logo.png")).convert("RGBA"); lg = lg.resize((640, int(640*lg.size[1]/lg.size[0]))); im.paste(lg, ((W-640)//2,700), lg)
     det = [x for x in h["fin"][L].get("detail","").split("|") if x]
     lignes = [(h["fin"][L]["titre"], font("Bold",64), 880, CHOCO)] + [(x, font("Regular",42), 975 + 56*i, CHOCO) for i, x in enumerate(det)]
-    lignes += [(h["fin"][L]["lien"], font("Bold",56), 980 + (56*len(det) + 30 if det else 0), TERRA),
-               ({"fr":"Scène fictive générée par IA","de":"Fiktive, KI-generierte Szene"}[L], font("Regular",34), 1760, (120,100,85))]
+    # lien : bouton terracotta #A85E37, texte blanc (02 § 3.2 « Fin »)
+    fl = font("Bold",56); yl = 990 + (56*len(det) + 30 if det else 0); lien = h["fin"][L]["lien"]; wl = d.textlength(lien, font=fl)
+    d.rounded_rectangle(((W-wl)/2-60, yl-26, (W+wl)/2+60, yl+96), 61, fill=(168,94,55))
+    d.text(((W-wl)/2, yl), lien, font=fl, fill=(255,255,255))
+    lignes += [({"fr":"Scène fictive générée par IA","de":"Fiktive Szene, mit KI erstellt"}[L], font("Regular",34), 1760, (120,100,85))]
     for txt, f, y, c in lignes:
         d.text(((W-d.textlength(txt, font=f))/2, y), txt, font=f, fill=c)
     im.save(sortie)
@@ -89,7 +92,7 @@ for i, s in enumerate(segs):
     f.append(f"[{i}:v]setpts={ralenti:.4f}*(PTS-STARTPTS),scale=1080:1920,fps=25,trim=0:{s['d']:.3f},setpts=PTS-STARTPTS,format=yuv420p[v{i}];"
              f"[{i}:a]atrim=0:{s['dp']:.3f},asetpts=PTS-STARTPTS,volume=0.22,apad,atrim=0:{s['d']:.3f}[a{i}]")
 n = len(segs); ins += ["-loop","1","-t",f"{dfin:.2f}","-i",f"{TMP}/fin.png"]
-f.append(f"[{n}:v]scale=1080:1920,fps=25,format=yuv420p,fade=t=in:st=0:d=0.4[v{n}];anullsrc=r=48000:cl=stereo,atrim=0:{dfin:.2f}[a{n}]")
+f.append(f"[{n}:v]scale=1080:1920,fps=25,format=yuv420p,fade=t=in:st=0:d=0.4:color=0x{CREME[0]:02X}{CREME[1]:02X}{CREME[2]:02X}[v{n}];anullsrc=r=48000:cl=stereo,atrim=0:{dfin:.2f}[a{n}]")
 f.append("".join(f"[v{i}][a{i}]" for i in range(n+1)) + f"concat=n={n+1}:v=1:a=1[vb][ab]")
 k = n + 1; cur = "vb"
 lg = Image.open(os.path.join(ICI,"logo.png")).convert("RGBA"); lg = lg.resize((420, int(420*lg.size[1]/lg.size[0])))
