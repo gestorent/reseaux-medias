@@ -367,13 +367,13 @@
             ],
             "voix_off": "Vos baux et vos factures restent dans votre propre drive : OneDrive, Dropbox ou Google Drive, un dossier par bien.",
             "sous_titres": [
-              "Vos baux et vos factures restent\ndans votre propre drive :",
-              "OneDrive, Dropbox ou Google Drive,\nun dossier par bien."
+              "Vos baux et vos factures restent\ndans votre propre drive.",
+              "OneDrive, Dropbox ou Google Drive :\nun dossier par bien."
             ],
             "captures": [
               "documents.png"
             ],
-            "media_video": "medias/2026-12-22/histoire/histoire-2026-12-22-fr.mp4"
+            "media_video": "medias/2026-12-22/histoire/histoire-2026-12-22-fr-v2.mp4"
           },
           "de": {
             "texte": "Ihre Mietverträge und Rechnungen: in einer Software, oder bei Ihnen?\n\nMit Gestorent bleiben Ihre Dokumente in Ihrem eigenen Drive: OneDrive, Dropbox oder Google Drive, ein Ordner pro Liegenschaft.\n\nGratis für 1 Vermietung, ohne zeitliche Begrenzung.\nMehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte.\n👉 gestorent.ch/de\n\nFiktive Szene, mit KI erstellt.\n\n#Mietverwaltung #Dokumente #Vermieter #ImmobilienSchweiz",
@@ -389,13 +389,13 @@
             ],
             "voix_off": "Ihre Mietverträge und Rechnungen bleiben in Ihrem eigenen Drive: OneDrive, Dropbox oder Google Drive, ein Ordner pro Liegenschaft.",
             "sous_titres": [
-              "Ihre Mietverträge und Rechnungen\nbleiben in Ihrem eigenen Drive:",
-              "OneDrive, Dropbox oder Google Drive,\nein Ordner pro Liegenschaft."
+              "Ihre Mietverträge und Rechnungen\nbleiben in Ihrem eigenen Drive.",
+              "OneDrive, Dropbox oder Google Drive:\nein Ordner pro Liegenschaft."
             ],
             "captures": [
               "documents.png"
             ],
-            "media_video": "medias/2026-12-22/histoire/histoire-2026-12-22-de.mp4"
+            "media_video": "medias/2026-12-22/histoire/histoire-2026-12-22-de-v2.mp4"
           }
         }
       }
