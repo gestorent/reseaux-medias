@@ -152,6 +152,7 @@ Vouvoiement, phrases courtes, chiffres en CHF (`CHF 25.–`), aucun superlatif, 
 | Histoire IA / avatar / présentation H | 12 à 29,5 s **strict** | 4 plans de 4 à 5 s + capture 4 s + fin 4 s |
 
 - Jamais accélérer une voix pour tenir la durée : on raccourcit le texte. Vitesse **1.0x**.
+- **Ponctuation des titres et cartes** (Reels choc, écrans des diapos) : **jamais de point final** sur un titre, une carte ou un texte court à l'écran (« SON SUIVI », jamais « SON SUIVI. ») ; ailleurs, point final seulement s'il est vraiment nécessaire (les sous-titres de la voix gardent le leur) ; le **?** reste permis sur une question d'accroche (« VOUS GÉREZ POUR D'AUTRES ? ») ; le **!** reste rare : seulement s'il est vraiment utile, jamais deux dans un même post, et jamais s'il alourdit. (Gabriel, 15.12.2026)
 - **Sous-titres** : ≤ 38 caractères par ligne, 2 lignes au plus, phrase complète avec point final ; zone de sécurité : 100 px sur les côtés, 180 px en haut, 260 px en bas. Aucune lettre au bord de l'image. **[audit]** sur les champs texte.
 - **Sur-titre** « Avec Gestorent » / « Mit Gestorent » : **un seul écran** (le 2e). Jamais sur les écrans suivants. « Suisse » / « Schweiz » une fois à l'écran au plus. **[audit]**
 - **Synchronisation** : chaque écran apparaît quand la voix en parle ; l'ordre des écrans suit l'ordre de la voix.

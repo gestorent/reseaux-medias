@@ -217,7 +217,10 @@ fonctions:
     cta: CTA_GRATUIT
     capture_dispo: true
     fichier_capture: [bail-fiche-loyer.png]
-    dire: ["préciser « logements » (règle légale des 3 mois pour l'habitation)"]
+    dire: ["préciser « logements » (règle légale des 3 mois pour l'habitation)",
+           "type de garantie au choix : compte de dépôt (banque) ou cautionnement (ex. SwissCaution)",
+           "le propriétaire coche la garantie reçue sur preuve, ajoute une note et peut joindre le justificatif scanné"]
+    ne_pas_dire: ["vérifie automatiquement la garantie", "relié à la banque"]   # Gabriel 15.12.2026 : saisie manuelle
 
   - id: avis_fixation
     theme: Avis de fixation du loyer initial (formule officielle)
