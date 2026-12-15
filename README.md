@@ -6,7 +6,7 @@ Médias publics des publications Gestorent sur les réseaux sociaux (Metricool l
 
 1. `01-VERITE-PRODUIT.yaml` : paliers et prix (recopiés du code de l'app), fonctions, palier et offre de chaque fonction, captures autorisées.
 2. `02-REGLES-MARQUE.md` : blocs d'offre, lexique, contraintes chiffrées (textes, vidéos, captures), voix et prononciation, consignes IA, rotation, identité visuelle.
-3. `03-PROMPT-GENERATEUR.md` : instructions du générateur du lot (livré le mardi avant 8:00, du mercredi au mardi).
+3. `03-PROMPT-GENERATEUR.md` : instructions du générateur du lot (livré le samedi avant 8:00, du mercredi au mardi qui suivent).
 4. `04-PROMPT-RELECTURE.md` : instructions du projet de validation, grille en 8 points, aide-mémoire.
 
 ## Le reste

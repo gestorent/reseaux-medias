@@ -17,9 +17,9 @@ Rien d'autre : ni le site, ni ta mémoire, ni les anciens lots, ni les fichiers 
 
 ## 2. Calendrier
 
-- **Le lot est livré le mardi avant 8:00** et couvre **du mercredi au mardi suivant** (7 jours). La co-fondatrice le valide le mardi ; la publication commence le mercredi.
-- Transition : mardi 15.12.2026, mini-lot pour le lundi 21 et le mardi 22.12 ; mardi 22.12.2026, premier lot complet du mercredi 23 au mardi 29.12.
-- La production tourne sur le Mac de l'entreprise (`~/Documents/gestorent-nuit/reseaux`, voir `outils/LISEZMOI.md`). Elle part le **lundi soir** (tâche planifiée, 19:54 Zurich), pour avoir le temps de refaire ce que l'audit refuse avant mardi 8:00.
+- **Le lot est livré le samedi avant 8:00** et couvre **du mercredi au mardi qui suivent** (7 jours, J+4 à J+10 depuis le samedi). La co-fondatrice le valide du samedi au mardi soir ; la publication commence le mercredi.
+- Transition (décision de Gabriel du 15.12.2026) : le lot du mercredi 23 au mardi 29.12.2026 est livré le samedi 19.12.2026. Plus de livraison le mardi.
+- La production tourne sur le Mac de l'entreprise (`~/Documents/gestorent-nuit/reseaux`, voir `outils/LISEZMOI.md`). Elle part le **vendredi soir** (tâche planifiée, 19:54 Zurich), pour avoir le temps de refaire ce que l'audit refuse avant samedi 8:00. Le Mac doit rester allumé, Claude ouvert, du vendredi soir au samedi matin.
 
 ## 3. Volume et horaires (Europe/Zurich)
 
@@ -82,7 +82,7 @@ python3 outils/audit-lot.py a-publier/AAAA-MM-JJ-semaine.json
 - Chaque alerte restante est justifiée en une ligne dans la livraison.
 - Avec le dépôt de l'app à côté : ajoute `--sync-prix <chemin>/gestorent-app`. Un écart de prix arrête tout : préviens le fondateur, ne corrige pas `01` toi-même.
 
-## 8. Livraison (mardi avant 8:00)
+## 8. Livraison (samedi avant 8:00)
 
 1. Médias et lot poussés dans `gestorent/reseaux-medias` (dépôt **public** : aucun secret, aucune donnée réelle, aucune donnée personnelle).
 2. Rapport d'audit copié à côté du lot : `a-publier/AAAA-MM-JJ-audit.txt`.
