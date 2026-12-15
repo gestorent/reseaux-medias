@@ -11,10 +11,10 @@
  },
  "chiffre": "1",
  "chiffre_moment": 0.5,
- "chiffre_lignes": {"fr": ["dossier", "par bien."], "de": ["Ordner pro", "Liegenschaft."]},
+ "chiffre_lignes": {"fr": ["dossier", "par bien"], "de": ["Ordner pro", "Liegenschaft"]},
  "pastilles": {"fr": ["OneDrive", "Dropbox", "Google Drive"], "de": ["OneDrive", "Dropbox", "Google Drive"]},
  "capture": {"image": "documents-{L}.png", "zone": [528, 180, 2352, 520]},
- "capture_texte": {"fr": [["Vos documents, ", "chez vous."], "Retrouvés par bien."], "de": [["Ihre Dokumente, ", "bei Ihnen."], "Nach Liegenschaft gefunden."]},
+ "capture_texte": {"fr": [["Vos documents, ", "chez vous"], "Retrouvés par bien"], "de": [["Ihre Dokumente, ", "bei Ihnen"], "Nach Liegenschaft gefunden"]},
  "offre": {"fr": ["Votre drive", "Gratuit pour 1 location", "Sans limite de durée"], "de": ["Ihr Drive", "Gratis für 1 Vermietung", "Ohne zeitliche Begrenzung"]},
  "lien": {"fr": "gestorent.ch", "de": "gestorent.ch/de"}
 }
