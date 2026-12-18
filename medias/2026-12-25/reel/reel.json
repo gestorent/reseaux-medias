@@ -1,0 +1,82 @@
+{
+ "style": "g",
+ "musique": "pianopop",
+ "contact": {
+  "fr": "Paul (frère)",
+  "de": "Paul (Bruder)"
+ },
+ "mention": {
+  "fr": "Conversation fictive",
+  "de": "Fiktiver Chat"
+ },
+ "capture": {
+  "image": "bail-liste-{L}.png",
+  "zone": [
+   528,
+   560,
+   2352,
+   920
+  ],
+  "largeur": 940
+ },
+ "duree_conversation": 8.4,
+ "messages": [
+  {
+   "t": 0.3,
+   "cote": "g",
+   "texte": {
+    "fr": "Le bail de l'appartement, il court jusqu'à quand ?",
+    "de": "Bis wann läuft der Mietvertrag der Wohnung nochmal?"
+   }
+  },
+  {
+   "t": 2.1,
+   "cote": "d",
+   "texte": {
+    "fr": "Le prochain terme est noté pour chaque bail.",
+    "de": "Der nächste Termin steht bei jedem Vertrag."
+   }
+  },
+  {
+   "t": 3.6,
+   "cote": "d",
+   "type": "capture"
+  },
+  {
+   "t": 5.2,
+   "cote": "d",
+   "texte": {
+    "fr": "Locataires, loyer net et brut, au même endroit.",
+    "de": "Mieter, Netto- und Bruttomietzins an einem Ort."
+   }
+  },
+  {
+   "t": 6.8,
+   "cote": "g",
+   "texte": {
+    "fr": "Pratique, je note la date.",
+    "de": "Praktisch, ich notiere das Datum."
+   }
+  }
+ ],
+ "reaction": {
+  "message": 4,
+  "t": 7.5
+ },
+ "offre": {
+  "fr": [
+   "Vos baux",
+   "Gratuit pour 1 location",
+   "Sans limite de durée"
+  ],
+  "de": [
+   "Ihre Mietverträge",
+   "Gratis für 1 Vermietung",
+   "Ohne zeitliche Begrenzung"
+  ]
+ },
+ "lien": {
+  "fr": "gestorent.ch",
+  "de": "gestorent.ch/de"
+ }
+}

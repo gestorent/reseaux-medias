@@ -1,0 +1,18 @@
+
+=== Audit · cohérence 01 ↔ 02 ===
+CONFORME
+
+=== Audit · prix 01 ↔ gestorent-app (staging : src/lib/plans.ts, src/lib/billing/trial.ts) ===
+CONFORME
+
+=== Audit · 2026-12-23-semaine.json ===
+
+2026-12-26 · histoire · DE
+  ! ALERTE    capture decompte-detail.png : vérifier que le bandeau « Lecture seule » est coupé
+
+2026-12-26 · histoire · FR
+  ! ALERTE    capture decompte-detail.png : vérifier que le bandeau « Lecture seule » est coupé
+
+Verdict : CONFORME (avec alertes) · 0 bloquant(s), 2 alerte(s)
+
+Capture decompte-detail (histoire du 26.12) : zones FR [1460,740,2352,1000] et DE [1480,750,2352,1000], sous le bandeau « Lecture seule » (vérifié à l'image).

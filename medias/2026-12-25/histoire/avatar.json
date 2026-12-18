@@ -1,0 +1,22 @@
+{
+ "references": [
+  "ref.png"
+ ],
+ "portrait_prompt": "Photorealistic vertical portrait photo, soft daylight, of a fictional Swiss woman about 50 years old, grey bob haircut, round tortoiseshell glasses, navy blazer over a white blouse, sitting at a desk in a bright modern office with a large window and a few green plants, looking at the camera with a warm professional smile. Shot on 50mm, realistic skin texture, no text.",
+ "plans": [
+  {
+   "id": "avatar-fr",
+   "duree": 8,
+   "prompt": "Photorealistic webcam-style vertical video, static camera, soft daylight, bright modern office with a large window and a few green plants. Only the woman from the reference image is in the shot, alone (about 50 years old, grey bob haircut, round tortoiseshell glasses, navy blazer over a white blouse), sitting at a desk. She speaks directly to the camera, calm and friendly, like a presenter, with natural small hand gestures, lips perfectly synchronized. She says exactly, in standard French with a neutral accent: \"Un retard de paiement ? Vous êtes prévenu par e-mail et dans le centre de notifications de l'app.\" Only her voice and a quiet room tone, no music. Keep the exact same face, hair and clothes as in the reference image. No on-screen text, no subtitles, no logos, no watermark."
+  },
+  {
+   "id": "avatar-de",
+   "duree": 8,
+   "prompt": "Photorealistic webcam-style vertical video, static camera, soft daylight, bright modern office with a large window and a few green plants. Only the woman from the reference image is in the shot, alone (about 50 years old, grey bob haircut, round tortoiseshell glasses, navy blazer over a white blouse), sitting at a desk. She speaks directly to the camera, calm and friendly, like a presenter, with natural small hand gestures, lips perfectly synchronized. She says exactly, in standard Swiss High German (Hochdeutsch) with a clear neutral accent: \"Ein Zahlungsrückstand? Sie werden per E-Mail und im Benachrichtigungscenter der App informiert.\" Only her voice and a quiet room tone, no music. Keep the exact same face, hair and clothes as in the reference image. No on-screen text, no subtitles, no logos, no watermark."
+  }
+ ],
+ "texte": {
+  "fr": "Un retard de paiement ? Vous êtes prévenu par e-mail et dans le centre de notifications de l'app.",
+  "de": "Ein Zahlungsrückstand? Sie werden per E-Mail und im Benachrichtigungscenter der App informiert."
+ }
+}

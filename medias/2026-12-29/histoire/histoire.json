@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-29",
+ "references": [
+  "ref.png"
+ ],
+ "theme": "État des lieux de base : pièces, éléments, PDF",
+ "personnage": "Homme ~72 ans, propriétaire d'un appartement, remise des clés",
+ "voix_off": "Gemini Puck",
+ "offre": "Découverte (CTA_GRATUIT)",
+ "portrait_prompt": "Photorealistic vertical portrait photo, bright winter daylight, of a fictional Swiss man about 72 years old, bald with white hair on the sides, white moustache, wearing a brown corduroy jacket over a cream knitted sweater, standing in an empty bright apartment with white walls and light wooden floor, looking at the camera with a kind expression. Shot on 50mm, shallow depth of field, realistic skin texture, no text.",
+ "fin": {
+  "fr": {
+   "titre": "Gratuit pour 1 location",
+   "detail": "Sans limite de durée",
+   "lien": "gestorent.ch"
+  },
+  "de": {
+   "titre": "Gratis für 1 Vermietung",
+   "detail": "Ohne zeitliche Begrenzung",
+   "lien": "gestorent.ch/de"
+  }
+ },
+ "voixfin": {
+  "fr": "Gratuit pour une location, sans limite de durée.",
+  "de": "Gratis für eine Vermietung, ohne zeitliche Begrenzung."
+ },
+ "plans": [
+  {
+   "id": "p1",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Bright winter daylight. The man from the reference image walks slowly into an empty apartment holding a small paper notebook and a pen, writing a note, looking unsure. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Remise des clés demain, et l'état des lieux tient dans un carnet ?",
+    "de": "Schlüsselübergabe morgen, und das Protokoll steht in einem Notizbuch?"
+   },
+   "sous_titres": {
+    "fr": "Remise des clés demain, et l'état des|lieux tient dans un carnet ?",
+    "de": "Schlüsselübergabe morgen, und das|Protokoll steht in einem Notizbuch?"
+   }
+  },
+  {
+   "id": "p2",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Bright winter daylight. The same man bends down carefully and looks closely at a small scratch on the wooden floor near the window. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Une rayure ici, une tache là : on oublie vite.",
+    "de": "Ein Kratzer hier, ein Fleck dort: Das vergisst man schnell."
+   },
+   "sous_titres": {
+    "fr": "Une rayure ici, une tache là :|on oublie vite.",
+    "de": "Ein Kratzer hier, ein Fleck dort:|Das vergisst man schnell."
+   }
+  },
+  {
+   "id": "p3",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Bright winter daylight. The same man stands in the kitchen of the empty apartment holding a tablet, its back facing the camera, tapping it and looking around the room. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes). The laptop or tablet is a plain unbranded device: its back is completely blank, with no logo, no apple, no brand mark anywhere.",
+   "voix": {
+    "fr": "Dans l'application, chaque pièce et chaque élément sont listés.",
+    "de": "In der App sind jeder Raum und jedes Element aufgelistet."
+   },
+   "sous_titres": {
+    "fr": "Chaque pièce et chaque élément|sont listés dans l'application.",
+    "de": "Jeder Raum und jedes Element|sind in der App aufgelistet."
+   }
+  },
+  {
+   "id": "p4",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Bright winter daylight at the apartment door. The same man hands a set of keys to a young man about 28 with short red hair and a green parka, both smiling. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Et l'état des lieux sort en PDF.",
+    "de": "Und das Protokoll gibt es als PDF."
+   },
+   "sous_titres": {
+    "fr": "Et l'état des lieux sort en PDF.",
+    "de": "Und das Protokoll gibt es als PDF."
+   }
+  }
+ ]
+}

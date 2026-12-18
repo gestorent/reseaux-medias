@@ -1,0 +1,63 @@
+{
+ "musique": "synthwave",
+ "scenes": [
+  {
+   "type": "choc",
+   "d": 2.0,
+   "fond": "terra",
+   "lignes": {
+    "fr": [
+     "ENTRÉE",
+     "*LE 15 JANVIER ?*"
+    ],
+    "de": [
+     "EINZUG",
+     "*AM 15. JANUAR?*"
+    ]
+   }
+  },
+  {
+   "type": "choc",
+   "d": 1.8,
+   "fond": "choco",
+   "lignes": {
+    "fr": [
+     "LE LOYER",
+     "*AU PRORATA*"
+    ],
+    "de": [
+     "DER MIETZINS",
+     "*ANTEILIG*"
+    ]
+   }
+  },
+  {
+   "type": "choc",
+   "d": 1.8,
+   "fond": "creme",
+   "lignes": {
+    "fr": [
+     "AU JOUR",
+     "*PRÈS*"
+    ],
+    "de": [
+     "AUF DEN",
+     "*TAG GENAU*"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "d": 3.0,
+   "fond": "choco",
+   "offre": {
+    "fr": "Gratuit pour 1 location|Sans limite de durée",
+    "de": "Gratis für 1 Vermietung|Ohne zeitliche Begrenzung"
+   },
+   "lien": {
+    "fr": "gestorent.ch",
+    "de": "gestorent.ch/de"
+   }
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-27",
+ "references": [
+  "ref.png"
+ ],
+ "theme": "Fin d'année : fichier pour Banana et Crésus",
+ "personnage": "Femme ~62 ans, propriétaire de deux immeubles, boucle l'année",
+ "voix_off": "Gemini Kore",
+ "offre": "Business (CTA_ESSAI_BUSINESS)",
+ "portrait_prompt": "Photorealistic vertical portrait photo, soft winter evening light with a warm desk lamp, of a fictional Swiss woman about 62 years old, chin-length silver grey hair, red reading glasses, wearing a dark green turtleneck sweater, sitting at a home office desk, looking at the camera with a thoughtful expression. Shot on 50mm, shallow depth of field, realistic skin texture, no text.",
+ "fin": {
+  "fr": {
+   "titre": "Essai gratuit de 30 jours",
+   "detail": "Ensuite Business : CHF 59.– / mois",
+   "lien": "gestorent.ch"
+  },
+  "de": {
+   "titre": "30 Tage gratis testen",
+   "detail": "Danach Business: CHF 59.– pro Monat",
+   "lien": "gestorent.ch/de"
+  }
+ },
+ "voixfin": {
+  "fr": "Essai gratuit de trente jours, sans carte bancaire. Ensuite, Business à cinquante-neuf francs par mois.",
+  "de": "Dreissig Tage gratis testen, ohne Kreditkarte. Danach Business für neunundfünfzig Franken pro Monat."
+ },
+ "plans": [
+  {
+   "id": "p1",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Winter evening, warm desk lamp. The woman from the reference image sits at a home office desk surrounded by thick ring binders, flipping through papers with a tired sigh. Small fairy lights in the dark window behind her. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Fin décembre : l'année à boucler, et tout est dans des classeurs ?",
+    "de": "Ende Dezember: Das Jahr abschliessen, und alles liegt in Ordnern?"
+   },
+   "sous_titres": {
+    "fr": "Fin décembre : l'année à boucler,|et tout est dans des classeurs ?",
+    "de": "Ende Dezember: Das Jahr abschliessen,|und alles liegt in Ordnern?"
+   }
+  },
+  {
+   "id": "p2",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Winter evening, warm desk lamp. The same woman closes the binders one by one and places them on a shelf behind the desk, calm. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Ici, l'application prépare un fichier pour Banana et Crésus.",
+    "de": "Hier bereitet die App eine Datei für Banana Buchhaltung und Crésus vor."
+   },
+   "sous_titres": {
+    "fr": "L'application prépare un fichier|pour Banana et Crésus.",
+    "de": "Die App bereitet eine Datei vor,|für Banana Buchhaltung und Crésus."
+   }
+  },
+  {
+   "id": "p3",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Winter evening, warm desk lamp. The same woman sits at the desk with a laptop seen from the side so the screen is not visible, presses a key and leans back with a small smile. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Vous l'envoyez à votre fiduciaire, ou vous l'importez vous-même.",
+    "de": "Sie senden sie Ihrem Treuhänder oder importieren sie selbst."
+   },
+   "sous_titres": {
+    "fr": "Vous l'envoyez à votre fiduciaire,|ou vous l'importez vous-même.",
+    "de": "Sie senden sie Ihrem Treuhänder,|oder importieren sie selbst."
+   }
+  },
+  {
+   "id": "p4",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Winter evening, warm living room light. The same woman sits relaxed in an armchair by a window with snow outside, reading a paperback book, smiling. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Et janvier commence plus léger.",
+    "de": "Und der Januar beginnt leichter."
+   },
+   "sous_titres": {
+    "fr": "Et janvier commence plus léger.",
+    "de": "Und der Januar beginnt leichter."
+   }
+  }
+ ]
+}

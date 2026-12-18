@@ -1,0 +1,83 @@
+{
+ "style": "d",
+ "musique": "house",
+ "avatar": "plans/avatar-{L}.mp4",
+ "cadrage": [
+  40,
+  330,
+  1040,
+  1370
+ ],
+ "nom": "Claire",
+ "role": {
+  "fr": "Présentatrice virtuelle · IA",
+  "de": "Virtuelle Moderatorin · KI"
+ },
+ "texte": {
+  "fr": "Un retard de paiement ? Vous êtes prévenu par e-mail et dans le centre de notifications de l'app.",
+  "de": "Ein Zahlungsrückstand? Sie werden per E-Mail und im Benachrichtigungscenter der App informiert."
+ },
+ "chiffre": "2",
+ "chiffre_moment": 0.5,
+ "chiffre_lignes": {
+  "fr": [
+   "canaux",
+   "e-mail et app"
+  ],
+  "de": [
+   "Kanäle",
+   "E-Mail und App"
+  ]
+ },
+ "pastilles": {
+  "fr": [
+   "Retard de paiement",
+   "Loyer reçu"
+  ],
+  "de": [
+   "Zahlungsrückstand",
+   "Mietzins erhalten"
+  ]
+ },
+ "capture": {
+  "image": "notifications-{L}.png",
+  "zone": [
+   528,
+   740,
+   1620,
+   1010
+  ]
+ },
+ "capture_texte": {
+  "fr": [
+   [
+    "Vos alertes, ",
+    "au même endroit"
+   ],
+   "Centre de notifications"
+  ],
+  "de": [
+   [
+    "Ihre Hinweise, ",
+    "an einem Ort"
+   ],
+   "Benachrichtigungscenter"
+  ]
+ },
+ "offre": {
+  "fr": [
+   "Notifications",
+   "Gratuit pour 1 location",
+   "Sans limite de durée"
+  ],
+  "de": [
+   "Hinweise",
+   "Gratis für 1 Vermietung",
+   "Ohne zeitliche Begrenzung"
+  ]
+ },
+ "lien": {
+  "fr": "gestorent.ch",
+  "de": "gestorent.ch/de"
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "style": "g",
+ "musique": "trap",
+ "contact": {
+  "fr": "Sophie (sœur)",
+  "de": "Sophie (Schwester)"
+ },
+ "mention": {
+  "fr": "Conversation fictive",
+  "de": "Fiktiver Chat"
+ },
+ "capture": {
+  "image": "decompte-detail-{L}.png",
+  "zone": {
+   "fr": [
+    1460,
+    740,
+    2352,
+    1000
+   ],
+   "de": [
+    1480,
+    750,
+    2352,
+    1000
+   ]
+  },
+  "largeur": 940
+ },
+ "duree_conversation": 12.5,
+ "messages": [
+  {
+   "t": 0.3,
+   "cote": "g",
+   "texte": {
+    "fr": "Le décompte de charges de l'immeuble, il est prêt ?",
+    "de": "Ist die Nebenkostenabrechnung fürs Haus bereit?"
+   }
+  },
+  {
+   "t": 2.3,
+   "cote": "d",
+   "texte": {
+    "fr": "Le total et la part refacturable s'affichent avant l'enregistrement.",
+    "de": "Total und weiterverrechenbarer Anteil werden vor dem Speichern angezeigt."
+   }
+  },
+  {
+   "t": 4.2,
+   "cote": "d",
+   "type": "capture"
+  },
+  {
+   "t": 6.4,
+   "cote": "d",
+   "texte": {
+    "fr": "Aux millièmes ou au compteur, au choix.",
+    "de": "Nach Tausendsteln oder nach Zähler, wie du willst."
+   }
+  },
+  {
+   "t": 8.6,
+   "cote": "g",
+   "texte": {
+    "fr": "Plus de calculatrice en janvier, alors.",
+    "de": "Also kein Taschenrechner mehr im Januar."
+   }
+  },
+  {
+   "t": 10.4,
+   "cote": "d",
+   "texte": {
+    "fr": "Tu vérifies, puis tu enregistres.",
+    "de": "Du prüfst und speicherst dann."
+   }
+  }
+ ],
+ "reaction": {
+  "message": 4,
+  "t": 9.6
+ },
+ "offre": {
+  "fr": [
+   "Décomptes",
+   "Essai gratuit de 30 jours",
+   "Ensuite Pro : CHF 25.– / mois"
+  ],
+  "de": [
+   "Abrechnungen",
+   "30 Tage gratis testen",
+   "Danach Pro: CHF 25.– pro Monat"
+  ]
+ },
+ "lien": {
+  "fr": "gestorent.ch",
+  "de": "gestorent.ch/de"
+ }
+}

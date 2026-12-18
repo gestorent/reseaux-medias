@@ -1,0 +1,22 @@
+{
+ "references": [
+  "ref.png"
+ ],
+ "portrait_prompt": "Photorealistic vertical portrait photo, soft daylight, of a fictional ordinary Swiss man about 63 years old, bald head, round tortoiseshell glasses, clean-shaven, navy cardigan over a white shirt, sitting at a table in a bright modern kitchen with plants, looking at the camera with a calm friendly expression. Shot on 50mm, realistic skin texture, no text.",
+ "plans": [
+  {
+   "id": "avatar-fr",
+   "duree": 8,
+   "prompt": "Photorealistic webcam-style vertical video, static camera, soft daylight, bright modern kitchen with plants. Only the man from the reference image is in the shot, alone (about 63 years old, bald head, round tortoiseshell glasses, clean-shaven, navy cardigan over a white shirt), sitting at a table. He speaks directly to the camera, calm and friendly, like a presenter, with natural small hand gestures, lips perfectly synchronized. He says exactly, in standard French with a neutral accent: \"Chaque loyer reçu est rattaché à son bail. Vous contrôlez, puis vous validez.\" Only his voice and a quiet room tone, no music. Keep the exact same face, hair and clothes as in the reference image. No on-screen text, no subtitles, no logos, no watermark."
+  },
+  {
+   "id": "avatar-de",
+   "duree": 8,
+   "prompt": "Photorealistic webcam-style vertical video, static camera, soft daylight, bright modern kitchen with plants. Only the man from the reference image is in the shot, alone (about 63 years old, bald head, round tortoiseshell glasses, clean-shaven, navy cardigan over a white shirt), sitting at a table. He speaks directly to the camera, calm and friendly, like a presenter, with natural small hand gestures, lips perfectly synchronized. He says exactly, in standard Swiss High German (Hochdeutsch) with a clear neutral accent: \"Jeder eingegangene Mietzins wird seinem Vertrag zugeordnet. Sie prüfen und bestätigen.\" Only his voice and a quiet room tone, no music. Keep the exact same face, hair and clothes as in the reference image. No on-screen text, no subtitles, no logos, no watermark."
+  }
+ ],
+ "texte": {
+  "fr": "Chaque loyer reçu est rattaché à son bail. Vous contrôlez, puis vous validez.",
+  "de": "Jeder eingegangene Mietzins wird seinem Vertrag zugeordnet. Sie prüfen und bestätigen."
+ }
+}

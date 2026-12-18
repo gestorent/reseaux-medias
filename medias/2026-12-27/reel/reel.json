@@ -1,0 +1,90 @@
+{
+ "style": "g",
+ "musique": "house",
+ "contact": {
+  "fr": "Julie (amie)",
+  "de": "Julie (Freundin)"
+ },
+ "mention": {
+  "fr": "Conversation fictive",
+  "de": "Fiktiver Chat"
+ },
+ "capture": {
+  "image": "bail-fiche-{L}.png",
+  "zone": {
+   "fr": [
+    1580,
+    235,
+    2370,
+    340
+   ],
+   "de": [
+    1500,
+    330,
+    2370,
+    435
+   ]
+  },
+  "largeur": 940
+ },
+ "duree_conversation": 8.8,
+ "messages": [
+  {
+   "t": 0.3,
+   "cote": "g",
+   "texte": {
+    "fr": "Ma locataire veut partir fin mars. Je fais comment ?",
+    "de": "Meine Mieterin will Ende März ausziehen. Wie gehe ich vor?"
+   }
+  },
+  {
+   "t": 2.1,
+   "cote": "d",
+   "texte": {
+    "fr": "La date de sortie est proposée d'après la réception, le délai et les termes.",
+    "de": "Das Auszugsdatum wird nach Eingang, Frist und Terminen vorgeschlagen."
+   }
+  },
+  {
+   "t": 4.0,
+   "cote": "d",
+   "type": "capture"
+  },
+  {
+   "t": 5.6,
+   "cote": "d",
+   "texte": {
+    "fr": "Tu relis, tu signes et tu envoies toi-même.",
+    "de": "Du prüfst, unterschreibst und versendest selbst."
+   }
+  },
+  {
+   "t": 7.0,
+   "cote": "g",
+   "texte": {
+    "fr": "D'accord, je regarde ça ce soir.",
+    "de": "Gut, ich schaue es mir heute Abend an."
+   }
+  }
+ ],
+ "reaction": {
+  "message": 4,
+  "t": 7.7
+ },
+ "offre": {
+  "fr": [
+   "Fin de bail",
+   "Gratuit pour 1 location",
+   "Sans limite de durée"
+  ],
+  "de": [
+   "Kündigung",
+   "Gratis für 1 Vermietung",
+   "Ohne zeitliche Begrenzung"
+  ]
+ },
+ "lien": {
+  "fr": "gestorent.ch",
+  "de": "gestorent.ch/de"
+ }
+}

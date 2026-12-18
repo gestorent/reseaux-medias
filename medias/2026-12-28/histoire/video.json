@@ -1,0 +1,85 @@
+{
+ "style": "d",
+ "musique": "funk",
+ "avatar": "plans/avatar-{L}.mp4",
+ "cadrage": [
+  40,
+  330,
+  1040,
+  1370
+ ],
+ "nom": "Bernard",
+ "role": {
+  "fr": "Présentateur virtuel · IA",
+  "de": "Virtueller Moderator · KI"
+ },
+ "texte": {
+  "fr": "Chaque loyer reçu est rattaché à son bail. Vous contrôlez, puis vous validez.",
+  "de": "Jeder eingegangene Mietzins wird seinem Vertrag zugeordnet. Sie prüfen und bestätigen."
+ },
+ "chiffre": "1",
+ "chiffre_moment": 0.45,
+ "chiffre_lignes": {
+  "fr": [
+   "bail",
+   "par versement"
+  ],
+  "de": [
+   "Vertrag",
+   "pro Zahlung"
+  ]
+ },
+ "pastilles": {
+  "fr": [
+   "camt.053",
+   "camt.054",
+   "Vous validez"
+  ],
+  "de": [
+   "camt.053",
+   "camt.054",
+   "Sie bestätigen"
+  ]
+ },
+ "capture": {
+  "image": "rapprochement-{L}.png",
+  "zone": [
+   528,
+   690,
+   1800,
+   1025
+  ]
+ },
+ "capture_texte": {
+  "fr": [
+   [
+    "Chaque versement, ",
+    "à son bail"
+   ],
+   "Relevé de l'e-banking"
+  ],
+  "de": [
+   [
+    "Jede Zahlung, ",
+    "ihrem Vertrag"
+   ],
+   "Auszug aus dem E-Banking"
+  ]
+ },
+ "offre": {
+  "fr": [
+   "Relevés bancaires",
+   "Gratuit pour 1 location",
+   "Sans limite de durée"
+  ],
+  "de": [
+   "Kontoauszüge",
+   "Gratis für 1 Vermietung",
+   "Ohne zeitliche Begrenzung"
+  ]
+ },
+ "lien": {
+  "fr": "gestorent.ch",
+  "de": "gestorent.ch/de"
+ }
+}

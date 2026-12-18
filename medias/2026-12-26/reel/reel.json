@@ -1,0 +1,63 @@
+{
+ "musique": "techno",
+ "scenes": [
+  {
+   "type": "choc",
+   "d": 2.0,
+   "fond": "terra",
+   "lignes": {
+    "fr": [
+     "UN CLASSEUR",
+     "*PAR PROPRIÉTAIRE ?*"
+    ],
+    "de": [
+     "EIN ORDNER",
+     "*PRO EIGENTÜMER?*"
+    ]
+   }
+  },
+  {
+   "type": "choc",
+   "d": 1.8,
+   "fond": "choco",
+   "lignes": {
+    "fr": [
+     "DES MANDATS",
+     "*À SUIVRE ?*"
+    ],
+    "de": [
+     "MANDATE",
+     "*IM BLICK?*"
+    ]
+   }
+  },
+  {
+   "type": "choc",
+   "d": 1.8,
+   "fond": "creme",
+   "lignes": {
+    "fr": [
+     "TOUT",
+     "*AU MÊME ENDROIT*"
+    ],
+    "de": [
+     "ALLES",
+     "*AN EINEM ORT*"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "d": 3.0,
+   "fond": "choco",
+   "offre": {
+    "fr": "Essai gratuit de 30 jours|Petits gestionnaires :|CHF 99.– / mois",
+    "de": "30 Tage gratis testen|Kleine Immobilienverwalter:|CHF 99.– pro Monat"
+   },
+   "lien": {
+    "fr": "gestorent.ch",
+    "de": "gestorent.ch/de"
+   }
+  }
+ ]
+}

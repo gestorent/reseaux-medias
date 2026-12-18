@@ -37,6 +37,21 @@ PROGRAMMES["baux-de"] = [("titre", "Sie sind Vermieter. Kein Jurist."),
           ("formules", "Das amtliche Formular wird ausgefüllt. Sie prüfen und versenden es."),
           ("offre", "Eine Vermietung gratis, ohne zeitliche Begrenzung."),
           ("fin", "Jetzt kostenlos testen.")]
+# Programme conforme (REGLES v2) : contrat de bail en PDF, angle avant/après, fin = bloc écran du CTA + bouton terracotta
+PROGRAMMES["bailpdf"] = [("titre", "Vous êtes propriétaire. Pas rédacteur de contrats."),
+          ("papiers", "Avant, un vieux modèle de bail, recopié et corrigé à la main."),
+          ("logo", "Maintenant, une application de gestion locative s'en charge."),
+          ("baux", "Vos baux sont listés, chacun avec sa fiche."),
+          ("pdf", "Habitation ou locaux commerciaux, le contrat sort en PDF avec ses conditions générales."),
+          ("relis", "Vous le relisez, le signez et l'envoyez vous-même."),
+          ("fin", "Gratuit pour une location, sans limite de durée.")]
+PROGRAMMES["bailpdf-de"] = [("titre", "Sie sind Vermieter. Kein Vertragsjurist."),
+          ("papiers", "Früher: eine alte Vorlage, von Hand korrigiert."),
+          ("logo", "Heute übernimmt das eine App für Vermieter."),
+          ("baux", "Ihre Mietverträge sind aufgelistet, jeder mit seiner Übersicht."),
+          ("pdf", "Wohnung oder Geschäftsraum: Vertrag als PDF, mit allgemeinen Bedingungen."),
+          ("relis", "Sie lesen ihn durch, unterschreiben und versenden ihn selbst."),
+          ("fin", "Gratis für eine Vermietung, ohne zeitliche Begrenzung.")]
 PROG = sys.argv[3] if len(sys.argv) > 3 else "general"
 L = sys.argv[4] if len(sys.argv) > 4 else "fr"  # le DE n'existe que pour « baux » (programme baux-de)
 if L == "de": PROG = PROG + "-de"
@@ -51,6 +66,11 @@ TX = {"fr": {"vous": "Vous êtes", "proprio": "propriétaire.", "main": "à la m
              "loc": "Eine Vermietung", "gratuit": "gratis", "duree": "ohne zeitliche Begrenzung", "etape": "Schritt 1 von 3",
              "justifie": "Erhöhung berechnet", "formules": ["Anfangsmietzins", "Mietzinserhöhung", "Kündigung"],
              "envoyez": "✓ Sie prüfen und versenden", "essai": "Kostenlos testen", "mention": "Sprecherstimme mit KI erzeugt"}}[L]
+if PROG.startswith("bailpdf"):
+    TX.update({"fr": {"pdf": ["Habitation", "Locaux commerciaux", "Conditions générales"], "relis": "✓ Vous relisez, signez et envoyez",
+                      "cta": ["Gratuit pour 1 location", "Sans limite de durée"], "lien": "gestorent.ch", "mention": "Voix off générée par IA."},
+               "de": {"pdf": ["Wohnung", "Geschäftsraum", "Allgemeine Bedingungen"], "relis": "✓ Sie lesen, unterschreiben, versenden",
+                      "cta": ["Gratis für 1 Vermietung", "Ohne zeitliche Begrenzung"], "lien": "gestorent.ch/de", "mention": "KI-generierte Stimme."}}[L])
 def duree(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
 D = [duree(f"{DOS}/v{i + 1}.wav") + 0.45 for i in range(NP)]; D[-1] += 1.6
 
@@ -95,6 +115,7 @@ BAUXL = cap(f"bail-liste-{L}.png", (520, 180, 1900, 1150), 960); BAUXF = cap(f"b
 FIX = cap(f"avis-fixation-{L}.png", (330, 160, 1550, 1080), 980); HAU1 = cap(f"hausse-calcul-{L}.png", (330, 100, 2080, 1160), 1000)
 HAU2 = cap(f"hausse-calcul-detail-{L}.png", (370, 470, 1500, 840), 1000); FICHE = cap(f"bail-fiche-{L}.png", (520, 180, 2370, 720), 960)
 BOUTONS = cap(f"bail-fiche-{L}.png", (1200, 330, 2370, 430), 1000)
+GEN = cap(f"bail-fiche-{L}.png", {"fr": (2030, 235, 2370, 340), "de": (2050, 330, 2370, 435)}[L], 520)
 def plan(k, t, T):
     im = fd(T); K = SEQ[k]
     if K == "titre":
@@ -157,6 +178,22 @@ def plan(k, t, T):
             tj = t - 0.5 - j * 0.45
             if tj > 0: pastille(im, s_, TERRA if j == 0 else CHOCO, W / 2, 1180 + j * 95, tj)
         if t > 2.4: pastille(im, TX["envoyez"], (60, 130, 80), W / 2, 1480, t - 2.4)
+    elif K == "pdf":
+        a = ease(t / 0.4); coller(im, carte(FICHE), W / 2, 640 + 60 * (1 - a), 1, a)
+        if t > 0.4: coller(im, carte(GEN, 24), W / 2, 1000 + 40 * (1 - ease((t - 0.4) / 0.4)), 1, ease((t - 0.4) / 0.3))
+        for j, s_ in enumerate(TX["pdf"]):
+            tj = t - 0.9 - j * 0.45
+            if tj > 0: pastille(im, s_, TERRA if j == 0 else CHOCO, W / 2, 1200 + j * 95, tj)
+    elif K == "relis":
+        a = ease(t / 0.4); coller(im, carte(BAUXF), W / 2, 760 + 60 * (1 - a), 1, a)
+        if t > 0.8: pastille(im, TX["relis"], (60, 130, 80), W / 2, 1160, t - 0.8)
+    elif K == "fin" and PROG.startswith("bailpdf"):
+        c = arrondi(Image.new("RGBA", (900, 640), (255, 255, 255, 255)), 40); d = ImageDraw.Draw(c); lg = logo(520); c.alpha_composite(lg, (190, 80))
+        d.text((450, 270), TX["cta"][0], font=inter("InterDisplay-Bold", 62), fill=CHOCO, anchor="mm")
+        d.text((450, 350), TX["cta"][1], font=inter("Inter-SemiBold", 44), fill=TERRA, anchor="mm")
+        f = inter("Inter-Bold", 50); w = tl(TX["lien"], f); d.rounded_rectangle((450 - w / 2 - 50, 440, 450 + w / 2 + 50, 540), 50, fill=(0xA8, 0x5E, 0x37)); d.text((450, 490), TX["lien"], font=f, fill="white", anchor="mm")
+        coller(im, ombre(c, 40, a=70), W / 2, 880, 0.94 + 0.06 * ease(t / 0.4), ease(t / 0.3))
+        d2 = ImageDraw.Draw(im); d2.text((W / 2, 1800), TX["mention"], font=inter("Inter-Regular", 28), fill=(140, 110, 90), anchor="mm")
     else:
         c = arrondi(Image.new("RGBA", (900, 560), (255, 255, 255, 255)), 40); d = ImageDraw.Draw(c); lg = logo(520); c.alpha_composite(lg, (190, 90))
         d.text((450, 300), TX["essai"], font=inter("InterDisplay-Bold", 66), fill=CHOCO, anchor="mm")

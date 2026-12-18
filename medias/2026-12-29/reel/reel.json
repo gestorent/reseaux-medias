@@ -1,0 +1,90 @@
+{
+ "style": "g",
+ "musique": "doux",
+ "contact": {
+  "fr": "Marc (associé)",
+  "de": "Marc (Partner)"
+ },
+ "mention": {
+  "fr": "Conversation fictive",
+  "de": "Fiktiver Chat"
+ },
+ "capture": {
+  "image": "dashboard-{L}.png",
+  "zone": {
+   "fr": [
+    1600,
+    1010,
+    2360,
+    1260
+   ],
+   "de": [
+    1600,
+    1100,
+    2360,
+    1240
+   ]
+  },
+  "largeur": 940
+ },
+ "duree_conversation": 8.4,
+ "messages": [
+  {
+   "t": 0.3,
+   "cote": "g",
+   "texte": {
+    "fr": "On a encaissé combien de loyers cette année ?",
+    "de": "Wie viel Mietzins haben wir dieses Jahr eingenommen?"
+   }
+  },
+  {
+   "t": 2.0,
+   "cote": "d",
+   "texte": {
+    "fr": "C'est sur l'accueil, sur 12 mois.",
+    "de": "Das steht auf der Startseite, über 12 Monate."
+   }
+  },
+  {
+   "t": 3.3,
+   "cote": "d",
+   "type": "capture"
+  },
+  {
+   "t": 4.9,
+   "cote": "d",
+   "texte": {
+    "fr": "Valeur, dette et rendement sont là aussi.",
+    "de": "Wert, Schulden und Rendite sind auch dort."
+   }
+  },
+  {
+   "t": 6.5,
+   "cote": "g",
+   "texte": {
+    "fr": "Utile pour le bilan.",
+    "de": "Nützlich für den Jahresabschluss."
+   }
+  }
+ ],
+ "reaction": {
+  "message": 4,
+  "t": 7.2
+ },
+ "offre": {
+  "fr": [
+   "Votre accueil",
+   "Gratuit pour 1 location",
+   "Sans limite de durée"
+  ],
+  "de": [
+   "Ihre Startseite",
+   "Gratis für 1 Vermietung",
+   "Ohne zeitliche Begrenzung"
+  ]
+ },
+ "lien": {
+  "fr": "gestorent.ch",
+  "de": "gestorent.ch/de"
+ }
+}

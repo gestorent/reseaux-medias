@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-23",
+ "references": [
+  "ref.png"
+ ],
+ "theme": "Candidatures : lien public, formulaire guidé, pièces cochées",
+ "personnage": "Homme ~58 ans, propriétaire d'un petit immeuble, cherche un locataire",
+ "voix_off": "Gemini Leda",
+ "offre": "Pro (CTA_ESSAI_PRO)",
+ "portrait_prompt": "Photorealistic vertical portrait photo, warm indoor daylight, of a fictional Swiss man about 58 years old, short grey hair, trimmed grey beard, rectangular glasses, wearing a navy blue cardigan over a light blue shirt, sitting at a wooden kitchen table, looking at the camera with a friendly but tired expression. Shot on 50mm, shallow depth of field, realistic skin texture, no text.",
+ "fin": {
+  "fr": {
+   "titre": "Essai gratuit de 30 jours",
+   "detail": "Ensuite Pro : CHF 25.– / mois",
+   "lien": "gestorent.ch"
+  },
+  "de": {
+   "titre": "30 Tage gratis testen",
+   "detail": "Danach Pro: CHF 25.– pro Monat",
+   "lien": "gestorent.ch/de"
+  }
+ },
+ "voixfin": {
+  "fr": "Essai gratuit de trente jours, sans carte bancaire. Ensuite, Pro à vingt-cinq francs par mois.",
+  "de": "Dreissig Tage gratis testen, ohne Kreditkarte. Danach Pro für fünfundzwanzig Franken pro Monat."
+ },
+ "plans": [
+  {
+   "id": "p1",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Warm indoor daylight. The man from the reference image sits at a kitchen table covered with many stacks of paper folders and loose sheets, rubbing his forehead, overwhelmed. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Vingt dossiers de location sur la table, et des pièces qui manquent ?",
+    "de": "Zwanzig Bewerbungen auf dem Tisch, und es fehlen Unterlagen?"
+   },
+   "sous_titres": {
+    "fr": "Vingt dossiers sur la table,|et des pièces qui manquent ?",
+    "de": "Zwanzig Bewerbungen auf dem Tisch,|und es fehlen Unterlagen?"
+   }
+  },
+  {
+   "id": "p2",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Warm indoor daylight. The same man pushes the paper stacks aside, opens a laptop on the kitchen table seen from the side so the screen is not visible, and starts typing calmly. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Ici, un lien public, et chaque candidat remplit un formulaire guidé.",
+    "de": "Hier gibt es einen öffentlichen Link und ein geführtes Formular."
+   },
+   "sous_titres": {
+    "fr": "Un lien public,|et un formulaire guidé pour chacun.",
+    "de": "Ein öffentlicher Link,|und ein geführtes Formular."
+   }
+  },
+  {
+   "id": "p3",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Warm indoor daylight. Close shot of the same man at the table, looking at the laptop seen from behind its lid, nodding slowly with a small satisfied smile. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes). The laptop or tablet is a plain unbranded device: its back is completely blank, with no logo, no apple, no brand mark anywhere.",
+   "voix": {
+    "fr": "Les pièces sont cochées, le taux d'effort affiché.",
+    "de": "Die Unterlagen sind abgehakt, die Mietzinsbelastung angezeigt."
+   },
+   "sous_titres": {
+    "fr": "Les pièces sont cochées,|le taux d'effort affiché.",
+    "de": "Unterlagen abgehakt,|Mietzinsbelastung angezeigt."
+   }
+  },
+  {
+   "id": "p4",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Soft daylight in an empty bright apartment. The same man shakes hands with a young woman about 30 with long dark curly hair in a beige coat, both smiling, in the middle of the empty living room. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Le candidat retenu devient locataire, sans ressaisie.",
+    "de": "Die gewählte Person wird Mieterin, ohne erneute Eingabe."
+   },
+   "sous_titres": {
+    "fr": "Le candidat retenu devient locataire,|sans ressaisie.",
+    "de": "Die gewählte Person wird Mieterin,|ohne erneute Eingabe."
+   }
+  }
+ ]
+}

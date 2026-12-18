@@ -1,0 +1,78 @@
+{
+ "musique": "trap",
+ "scenes": [
+  {
+   "type": "choc",
+   "d": 1.5,
+   "fond": "terra",
+   "lignes": {
+    "fr": [
+     "UNE FACTURE ?",
+     "*PHOTOGRAPHIEZ*"
+    ],
+    "de": [
+     "EINE RECHNUNG?",
+     "*FOTOGRAFIEREN*"
+    ]
+   }
+  },
+  {
+   "type": "choc",
+   "d": 1.6,
+   "fond": "choco",
+   "lignes": {
+    "fr": [
+     "L'IA SUISSE",
+     "*LIT LE MONTANT*"
+    ],
+    "de": [
+     "DIE SCHWEIZER KI",
+     "*LIEST DEN BETRAG*"
+    ]
+   }
+  },
+  {
+   "type": "choc",
+   "d": 1.4,
+   "fond": "creme",
+   "lignes": {
+    "fr": [
+     "VOUS",
+     "*VALIDEZ*"
+    ],
+    "de": [
+     "SIE",
+     "*BESTÄTIGEN*"
+    ]
+   }
+  },
+  {
+   "type": "choc",
+   "d": 1.4,
+   "fond": "rouge",
+   "lignes": {
+    "fr": [
+     "RIEN",
+     "*SANS VOUS*"
+    ],
+    "de": [
+     "NICHTS",
+     "*OHNE SIE*"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "d": 3.0,
+   "fond": "choco",
+   "offre": {
+    "fr": "Gratuit pour 1 location|Sans limite de durée",
+    "de": "Gratis für 1 Vermietung|Ohne zeitliche Begrenzung"
+   },
+   "lien": {
+    "fr": "gestorent.ch",
+    "de": "gestorent.ch/de"
+   }
+  }
+ ]
+}
