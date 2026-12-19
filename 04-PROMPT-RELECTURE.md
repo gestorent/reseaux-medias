@@ -42,6 +42,7 @@ Ne cite jamais un prix ou une fonction de mémoire. Les fichiers de _archives/ n
 ## Metricool
 - 19 posts par jour. Publication : LinkedIn + Facebook (image), Instagram Reel + TikTok (vidéo), YouTube Short, fiche Google (texte, sans hashtags, lien https://). Reel et histoire : Instagram + TikTok + Facebook Reel + LinkedIn, YouTube Short ; Reel FR aussi en « photo » sur la fiche Google (vidéo sans texte) ; histoire en texte sur la fiche Google.
 - TikTok exige un titre : titre YouTube sans « | Gestorent ».
+- TikTok reçoit la légende `texte_tiktok` du format (pas `texte`). Répondre aux commentaires TikTok pendant la relecture du jour (en vidéo si la réponse sert à d'autres).
 - Case IA (Instagram isAiGenerated, TikTok isAigc, YouTube isAiGeneratedContent) cochée pour scène IA, avatar ou voix IA ; jamais pour un Reel choc ou une messagerie sans IA.
 - Médias par leur adresse raw.githubusercontent.com du dépôt, version -v2 si elle existe.
 

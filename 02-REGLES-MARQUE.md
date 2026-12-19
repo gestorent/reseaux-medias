@@ -175,12 +175,32 @@ Vouvoiement, phrases courtes, chiffres en CHF (`CHF 25.–`), aucun superlatif, 
 - Les 8 angles : `douleur` (le problème du propriétaire) · `methode` (comment l'app le fait) · `saison` (échéance du calendrier) · `controle` (vous gardez la main) · `calcul` (un exemple chiffré fictif) · `erreur` (l'erreur fréquente évitée) · `avant_apres` (classeur → app) · `question` (FAQ d'un propriétaire). 30 fonctions × 8 angles = 240 couples, de quoi tenir 21 posts par semaine.
 - Thèmes visuels : `chocolat` · `clair` · `terracotta` · `capture`. Styles : A à H, `choc`, `histoire` (voir `03`).
 
+### 3.6 TikTok **[audit]** sur `texte_tiktok`
+
+Décidé par Gabriel le 19.12.2026 : chaque format a sa légende TikTok, `texte_tiktok` (FR et DE), publiée sur TikTok à la place de `texte`. Les autres réseaux gardent `texte`.
+
+| Élément | Règle |
+|---|---|
+| 1re ligne | l'accroche seule, ≤ 70 caractères (ce qui se lit avant « plus »), une situation concrète du propriétaire avec le mot-clé |
+| Corps | 1 à 2 phrases utiles, avec les formulations de `01 › dire` ; aucune pub creuse |
+| Question | une question ouverte qui invite à commenter (« Et vous, vous suivez ça comment aujourd'hui ? »), jamais un faux témoignage |
+| Offre | le même bloc `cta` que `texte`, copié caractère pour caractère, puis le lien |
+| Mentions | mêmes mentions IA que `texte` (§ 2.1), mention légale comprise |
+| Hashtags | 3 à 5, CamelCase, ciblés propriétaires suisses : le mot-clé du thème + `#ProprietaireSuisse #Bailleur #ImmobilierSuisse` (DE : `#VermieterSchweiz #Vermieter #ImmobilienSchweiz`) ; jamais `#fyp`, `#foryou`, `#viral` |
+| Longueur | ≤ 600 caractères, ≤ 2 émojis |
+
+- **Les 2 premières secondes** de la vidéo montrent l'accroche (question ou chiffre écrit en grand) : c'est déjà la règle des Reels choc et messagerie (§ 3.2), elle vaut aussi pour la 1re diapo et le 1er plan d'une histoire.
+- **Sons** : un compte TikTok d'entreprise ne peut utiliser que la bibliothèque de musique commerciale de TikTok. Nos vidéos gardent leur musique (synthétisée par nos outils, libre de droits) ; un son tendance s'ajoute seulement à la main dans TikTok, depuis cette bibliothèque.
+- **Commentaires** : répondre aux questions sous les vidéos, en vidéo quand la réponse est utile à d'autres (geste manuel dans l'app TikTok, pendant la relecture du jour).
+- **Publicité payante** : jamais sans l'accord écrit de Gabriel sur le budget.
+
 ### 3.5 Formats par réseau
 
 | Réseau | Publication | Reel / histoire |
 |---|---|---|
 | LinkedIn, Facebook | image 1080×1350 | vidéo 9:16 |
-| Instagram, TikTok | vidéo 9:16 (Reel) | vidéo 9:16 |
+| Instagram | vidéo 9:16 (Reel) | vidéo 9:16 |
+| TikTok | vidéo 9:16, légende `texte_tiktok` (§ 3.6) | idem |
 | YouTube | Short 9:16, titre, `madeForKids: false` | idem |
 | Fiche Google | texte | Reel FR en « photo » ; histoire en texte |
 

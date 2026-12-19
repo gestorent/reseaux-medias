@@ -54,6 +54,7 @@ Dans cet ordre, pour chaque créneau :
 1. **Lis l'entrée de la fonction dans `01`** : `palier_min`, `cta`, `dire`, `ne_pas_dire`, `capture_dispo`, `fichier_capture`, `alternative_visuelle`, `mention_legale`.
 2. **Texte FR** : accroche concrète (une situation du propriétaire) avec le mot-clé dans les 2 premières lignes ; 2 à 4 phrases sur la fonction, avec les formulations de `dire` ; si `mention_legale`, la clause des cantons et « vous relisez, signez et envoyez vous-même » ; puis le **bloc `cta` de la fonction copié caractère pour caractère** (2 lignes) ; le lien ; 3 à 5 hashtags CamelCase ; la mention IA si besoin (`02` § 2.1). 2 émojis au plus.
 3. **Texte DE** : adapté, pas traduit. Schweizer Hochdeutsch (« ss »), « Mietzins », « Vermietung(en) », « Treuhänder ».
+3 bis. **Légende TikTok** (`texte_tiktok`, FR et DE) selon `02` § 3.6 : accroche ≤ 70 caractères en 1re ligne, 1 à 2 phrases utiles, une question qui invite à commenter, le même bloc `cta` et le lien, les mêmes mentions, 3 à 5 hashtags ciblés.
 4. **Titres** : `titre_youtube` ≤ 60 caractères, mot-clé en tête, fin « | Gestorent » ; `titre_tiktok` = le même sans « | Gestorent ».
 5. **Écrans et sous-titres** : « Avec Gestorent » / « Mit Gestorent » sur le 2e écran seulement ; sous-titres ≤ 38 caractères par ligne, 2 lignes au plus ; écran final unique : logo + bloc `ecran` du CTA + bouton terracotta « gestorent.ch » (ou « gestorent.ch/de »).
 6. **Voix** : choisis-la selon `02` § 4.1. Seule Vivienne dit « Gestorent » et le site. Écris le script avec le dictionnaire de `02` § 4.2, mets l'offre (`01 › cta › voix`), micro-pauses de 0,3 s, vitesse 1.0x. Trop long ? Raccourcis le texte, n'accélère jamais.
@@ -68,7 +69,7 @@ Dans cet ordre, pour chaque créneau :
 
 - `version: 2`, `semaine`, `media_base`, `jours[]` ;
 - chaque jour : `date`, `formats.publication|reel|histoire` ;
-- chaque format : `fonction_id`, `angle`, `cta`, `theme_visuel` (publication), `style`, `voix`, `ia` (scène ou avatar IA), `voix_ia` (voix seule IA), puis `fr` et `de` avec `texte`, `titre_youtube`, `titre_tiktok`, `tags_youtube`, `fiche_google`, `voix_off`, `ecrans`, `sous_titres`, `captures`, `media_video` (et `media_image`, `alt` pour la publication).
+- chaque format : `fonction_id`, `angle`, `cta`, `theme_visuel` (publication), `style`, `voix`, `ia` (scène ou avatar IA), `voix_ia` (voix seule IA), puis `fr` et `de` avec `texte`, `texte_tiktok`, `titre_youtube`, `titre_tiktok`, `tags_youtube`, `fiche_google`, `voix_off`, `ecrans`, `sous_titres`, `captures`, `media_video` (et `media_image`, `alt` pour la publication).
 
 Médias dans `medias/AAAA-MM-JJ/` (publication), `…/reel/`, `…/histoire/`. Un média refait garde l'original et prend le suffixe `-v2`.
 

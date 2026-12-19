@@ -202,6 +202,29 @@ def controle_portee(r: Rapport, ou: str, f: dict, langue: str, fmt: str):
         r.bloque(ou, "tags_youtube : fonction retirée citée")
 
 
+def controle_tiktok(r: Rapport, ou: str, o: dict, f: dict, langue: str, fid: str, attendu: str, verite: dict, lexique: list, legale: bool):
+    """Légende TikTok (02 § 3.6) : mêmes règles que `texte`, plus accroche courte et longueur."""
+    tt = f.get("texte_tiktok")
+    if not tt:
+        r.alerte(ou, "texte_tiktok absent : TikTok recevra `texte` (02 § 3.6)")
+        return
+    tt = norm(tt)
+    ouT = f"{ou} · TikTok"
+    controle_cta(r, ouT, tt, langue, attendu, verite)
+    controle_lexique(r, ouT, "texte_tiktok", tt, langue, fid, lexique)
+    g = dict(f, texte=tt, fiche_google=None, media_image=None)
+    controle_portee(r, ouT, g, langue, "tiktok")
+    controle_formule(r, ouT, g, langue, legale)
+    controle_ia(r, ouT, o, g, langue)
+    premiere = tt.strip().splitlines()[0]
+    if len(premiere) > 70:
+        r.bloque(ouT, f"texte_tiktok : 1re ligne de {len(premiere)} caractères (≤ 70) « {premiere} »")
+    if len(tt) > 600:
+        r.bloque(ouT, f"texte_tiktok : {len(tt)} caractères (≤ 600)")
+    if "?" not in "\n".join(tt.splitlines()[1:]):
+        r.alerte(ouT, "texte_tiktok : pas de question qui invite à commenter")
+
+
 def controle_formule(r: Rapport, ou: str, f: dict, langue: str, obligatoire: bool):
     tout = "\n".join([f.get("texte", ""), f.get("voix_off", ""), f.get("fiche_google", "") or ""]
                      + [" ".join(str(v) for v in e.values()) for e in f.get("ecrans", [])])
@@ -443,6 +466,7 @@ def auditer_lot(chemin: Path, sans_medias: bool) -> int:
                 controle_voix(r, ou, o, f, langue)
                 controle_ia(r, ou, o, f, langue)
                 controle_captures(r, ou, f, fonction, verite)
+                controle_tiktok(r, ou, o, f, langue, fid, attendu, verite, lexique, bool(fonction.get("mention_legale")))
                 if not sans_medias:
                     controle_media(r, ou, f, fmt, base)
     controle_rotation(r, lot, charger_journal())
