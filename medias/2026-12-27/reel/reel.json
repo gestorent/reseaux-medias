@@ -27,7 +27,7 @@
   },
   "largeur": 940
  },
- "duree_conversation": 9.5,
+ "duree_conversation": 9.3,
  "messages": [
   {
    "t": -0.3,
@@ -88,5 +88,5 @@
   "de": "gestorent.ch/de"
  },
  "bas_bulles": 1450,
- "duree_fin": 2.5
+ "duree_fin": 2.1
 }
