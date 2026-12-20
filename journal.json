@@ -370,6 +370,30 @@
       "angle": "controle",
       "style": "D avatar · house",
       "voix": "voix propre de l'avatar"
+    },
+    {
+      "date": "2026-12-26",
+      "format": "publication",
+      "fonction_id": "etat_des_lieux_complet",
+      "angle": "douleur",
+      "style": "diapos",
+      "voix": "Gemini Leda"
+    },
+    {
+      "date": "2026-12-26",
+      "format": "reel",
+      "fonction_id": "mandats",
+      "angle": "douleur",
+      "style": "choc · techno",
+      "voix": "musique seule"
+    },
+    {
+      "date": "2026-12-26",
+      "format": "histoire",
+      "fonction_id": "decomptes_charges",
+      "angle": "calcul",
+      "style": "G messagerie · trap",
+      "voix": "musique seule"
     }
   ],
   "publications": [
