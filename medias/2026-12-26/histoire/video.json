@@ -27,58 +27,38 @@
   },
   "largeur": 940
  },
- "duree_conversation": 12.5,
+ "duree_conversation": 8.0,
  "messages": [
   {
-   "t": 0.3,
+   "t": -0.3,
    "cote": "g",
    "texte": {
-    "fr": "Le décompte de charges de l'immeuble, il est prêt ?",
-    "de": "Ist die Nebenkostenabrechnung fürs Haus bereit?"
+    "fr": "Tu as fini le décompte de charges ?",
+    "de": "Bist du mit der Nebenkostenabrechnung fertig?"
    }
   },
   {
-   "t": 2.3,
+   "t": 2.0,
    "cote": "d",
    "texte": {
-    "fr": "Le total et la part refacturable s'affichent avant l'enregistrement.",
-    "de": "Total und weiterverrechenbarer Anteil werden vor dem Speichern angezeigt."
+    "fr": "Oui, les montants sont déjà calculés.",
+    "de": "Ja, die Beträge sind schon berechnet."
    }
   },
   {
-   "t": 4.2,
+   "t": 4.0,
    "cote": "d",
    "type": "capture"
   },
   {
-   "t": 6.4,
-   "cote": "d",
-   "texte": {
-    "fr": "Aux millièmes ou au compteur, au choix.",
-    "de": "Nach Tausendsteln oder nach Zähler, wie du willst."
-   }
-  },
-  {
-   "t": 8.6,
+   "t": 6.0,
    "cote": "g",
    "texte": {
-    "fr": "Plus de calculatrice en janvier, alors.",
-    "de": "Also kein Taschenrechner mehr im Januar."
-   }
-  },
-  {
-   "t": 10.4,
-   "cote": "d",
-   "texte": {
-    "fr": "Tu vérifies, puis tu enregistres.",
-    "de": "Du prüfst und speicherst dann."
+    "fr": "Plus besoin de calculatrice.",
+    "de": "Kein Taschenrechner mehr nötig."
    }
   }
  ],
- "reaction": {
-  "message": 4,
-  "t": 9.6
- },
  "offre": {
   "fr": [
    "Décomptes",
@@ -95,5 +75,6 @@
   "fr": "gestorent.ch",
   "de": "gestorent.ch/de"
  },
- "duree_fin": 3.5
+ "duree_fin": 3.0,
+ "bas_bulles": 1450
 }
