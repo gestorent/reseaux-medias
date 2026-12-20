@@ -19,39 +19,26 @@
   ],
   "largeur": 940
  },
- "duree_conversation": 7.9,
+ "duree_conversation": 6.5,
  "messages": [
   {
    "t": -0.3,
    "cote": "g",
    "texte": {
-    "fr": "Tu pointes encore chaque versement sur le relevé ?",
-    "de": "Hakst du jeden Zahlungseingang noch auf dem Auszug ab?"
+    "fr": "Tu pointes encore tes loyers à la main ?",
+    "de": "Hakst du deine Mietzinse noch von Hand ab?"
    }
   },
   {
-   "t": 1.4,
+   "t": 2.0,
    "cote": "d",
    "texte": {
-    "fr": "Il suffit de déposer le relevé de l'e-banking.",
-    "de": "Einfach den Auszug aus dem E-Banking hochladen."
+    "fr": "Non, je dépose le fichier de ma banque.",
+    "de": "Nein, ich lade die Datei meiner Bank hoch."
    }
   },
   {
-   "t": 2.8,
-   "cote": "d",
-   "type": "capture"
-  },
-  {
-   "t": 4.3,
-   "cote": "d",
-   "texte": {
-    "fr": "Chaque versement est rattaché à son bail.",
-    "de": "Jede Zahlung wird ihrem Mietvertrag zugeordnet."
-   }
-  },
-  {
-   "t": 5.9,
+   "t": 4.5,
    "cote": "g",
    "texte": {
     "fr": "Fini le surligneur, alors.",
@@ -60,8 +47,8 @@
   }
  ],
  "reaction": {
-  "message": 4,
-  "t": 6.4
+  "message": 2,
+  "t": 5.2
  },
  "offre": {
   "fr": [
