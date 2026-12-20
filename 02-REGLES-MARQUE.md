@@ -194,7 +194,20 @@ Décidé par Gabriel le 19.12.2026 : chaque format a sa légende TikTok, `texte_
 - **Commentaires** : répondre aux questions sous les vidéos, en vidéo quand la réponse est utile à d'autres (geste manuel dans l'app TikTok, pendant la relecture du jour).
 - **Publicité payante** : jamais sans l'accord écrit de Gabriel sur le budget.
 
-### 3.5 Formats par réseau
+### 3.5 Rythme et formats par réseau
+
+Décidé par Gabriel le 20.12.2026, dès le lot du 30.12.2026 : **un format par jour, en FR et en DE**. Par semaine : 3 Reels, 3 histoires, 1 publication (lundi, mercredi ou vendredi). Mesure à l'origine : à 6 contenus par jour et par réseau, les vues Instagram sont passées de 1 028 à 367 d'une semaine à l'autre et les réseaux n'ont amené que 3 inscriptions sur 17 en 28 jours.
+
+| Réseau | Jours | Par semaine et par langue |
+|---|---|---|
+| Instagram, TikTok | tous les jours | 7 |
+| LinkedIn, Facebook | lundi, mercredi, vendredi | 3 |
+| YouTube (Short) | mardi, jeudi, samedi | 3 |
+| Fiche Google | mercredi | 1 |
+
+Chaque jour du lot porte ces réseaux dans `reseaux` (`instagram`, `tiktok`, `linkedin`, `facebook`, `youtube`, `google`). La programmation ne crée de post que sur ces réseaux. **[audit]**
+
+Selon le format :
 
 | Réseau | Publication | Reel / histoire |
 |---|---|---|
