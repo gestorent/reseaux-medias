@@ -27,7 +27,7 @@
   },
   "largeur": 940
  },
- "duree_conversation": 8.4,
+ "duree_conversation": 7.7,
  "messages": [
   {
    "t": 0.3,
@@ -38,7 +38,7 @@
    }
   },
   {
-   "t": 2.0,
+   "t": 1.2,
    "cote": "d",
    "texte": {
     "fr": "C'est sur l'accueil, sur 12 mois.",
@@ -46,12 +46,12 @@
    }
   },
   {
-   "t": 3.3,
+   "t": 2.7,
    "cote": "d",
    "type": "capture"
   },
   {
-   "t": 4.9,
+   "t": 4.2,
    "cote": "d",
    "texte": {
     "fr": "Valeur, dette et rendement sont là aussi.",
@@ -59,7 +59,7 @@
    }
   },
   {
-   "t": 6.5,
+   "t": 5.7,
    "cote": "g",
    "texte": {
     "fr": "Utile pour le bilan.",
@@ -69,7 +69,7 @@
  ],
  "reaction": {
   "message": 4,
-  "t": 7.2
+  "t": 6.2
  },
  "offre": {
   "fr": [
@@ -86,5 +86,8 @@
  "lien": {
   "fr": "gestorent.ch",
   "de": "gestorent.ch/de"
- }
+ },
+ "duree_fin": 3.0,
+ "bas_bulles": 1450,
+ "frappe": 0.4
 }

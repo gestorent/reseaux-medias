@@ -300,6 +300,30 @@
       "voix": "voix propre de l'avatar"
     },
     {
+      "date": "2026-12-23",
+      "format": "publication",
+      "fonction_id": "tableau_de_bord",
+      "angle": "saison",
+      "style": "diapos",
+      "voix": "Gemini Aoede"
+    },
+    {
+      "date": "2026-12-23",
+      "format": "reel",
+      "fonction_id": "rapprochement_camt",
+      "angle": "question",
+      "style": "G messagerie · funk",
+      "voix": "musique seule"
+    },
+    {
+      "date": "2026-12-23",
+      "format": "histoire",
+      "fonction_id": "candidatures",
+      "angle": "douleur",
+      "style": "histoire IA",
+      "voix": "Gemini Leda"
+    },
+    {
       "date": "2026-12-24",
       "format": "publication",
       "fonction_id": "multi_societes",
@@ -322,6 +346,30 @@
       "angle": "avant_apres",
       "style": "H présentation · doux",
       "voix": "Gemini Charon"
+    },
+    {
+      "date": "2026-12-25",
+      "format": "publication",
+      "fonction_id": "loyers_qr_factures",
+      "angle": "methode",
+      "style": "diapos",
+      "voix": "Gemini Kore"
+    },
+    {
+      "date": "2026-12-25",
+      "format": "reel",
+      "fonction_id": "baux_locataires",
+      "angle": "question",
+      "style": "G messagerie · pianopop",
+      "voix": "musique seule"
+    },
+    {
+      "date": "2026-12-25",
+      "format": "histoire",
+      "fonction_id": "notifications",
+      "angle": "controle",
+      "style": "D avatar · house",
+      "voix": "voix propre de l'avatar"
     }
   ],
   "publications": [
