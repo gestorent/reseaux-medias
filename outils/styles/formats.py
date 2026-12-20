@@ -92,7 +92,7 @@ def style_g():
         for j, l in enumerate(lignes): d.text((32, 18 + 62 * j), l, font=fm, fill="white" if cote == "d" else CHOCO, embedded_color=True)
         return im
     bulles = [(t0, c, bulle(x, c)) for t0, c, x in msgs]; total_c = J["duree_conversation"]; reac = J.get("reaction")
-    nom = tx(J["contact"]); sous = tx(J["mention"]); df = 2.6
+    nom = tx(J["contact"]); sous = tx(J["mention"]); df = J.get("duree_fin", 2.6); bas = J.get("bas_bulles", 1680)
     def gen():
         for i in range(int(total_c * FPS)):
             t = i / FPS; im = Image.new("RGBA", (W, H), BG + (255,)); d = ImageDraw.Draw(im)
@@ -100,7 +100,7 @@ def style_g():
             d.ellipse((60, 90, 160, 190), fill=TERRA_C); d.text((110, 140), nom[0], font=inter("Inter-Bold", 48), fill="white", anchor="mm")
             d.text((190, 100), nom, font=inter("Inter-SemiBold", 42), fill=CHOCO); d.text((190, 152), sous, font=inter("Inter-Regular", 30), fill=(140, 125, 112))
             vis = [(k, t0, c, b) for k, (t0, c, b) in enumerate(bulles) if t >= t0]
-            hs = sum(b.size[1] + 28 for *_, b in vis); y = max(290, 1680 - hs)
+            hs = sum(b.size[1] + 28 for *_, b in vis); y = max(290, bas - hs)
             for k, t0, c, b in vis:
                 a = ease((t - t0) / 0.25); s = 0.85 + 0.15 * (pop((t - t0) / 0.3) if t - t0 < 0.3 else 1)
                 x = 60 + b.size[0] / 2 if c == "g" else W - 60 - b.size[0] / 2
@@ -111,7 +111,7 @@ def style_g():
                     coller(im, hr, x + b.size[0] / 2 - 10, y - 30, pop((t - reac["t"]) / 0.3) if t < reac["t"] + 0.3 else 1)
             for t0, c, b in bulles:
                 if c == "d" and t0 - 0.6 < t < t0:
-                    yy = min(1660, y) + 4; dd = ImageDraw.Draw(im); dd.rounded_rectangle((W - 220, yy, W - 60, yy + 80), 40, fill=GRIS + (255,))
+                    yy = min(bas - 20, y) + 4; dd = ImageDraw.Draw(im); dd.rounded_rectangle((W - 220, yy, W - 60, yy + 80), 40, fill=GRIS + (255,))
                     for j in range(3): r = 9 + 3 * math.sin(t * 10 + j); dd.ellipse((W - 190 + j * 40 - r, yy + 40 - r, W - 190 + j * 40 + r, yy + 40 + r), fill=(150, 135, 122))
             d.rectangle((0, 1770, W, H), fill=(255, 255, 255, 255)); d.rounded_rectangle((50, 1795, W - 160, 1885), 45, outline=(220, 210, 200), width=2)
             d.text((90, 1820), "Message" if L == "fr" else "Nachricht", font=inter("Inter-Regular", 36), fill=(170, 160, 150)); d.ellipse((W - 135, 1795, W - 45, 1885), fill=TERRA)

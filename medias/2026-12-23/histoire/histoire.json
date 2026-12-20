@@ -34,7 +34,7 @@
     "de": "Zwanzig Bewerbungen auf dem Tisch, und es fehlen Unterlagen?"
    },
    "sous_titres": {
-    "fr": "Vingt dossiers sur la table,|et des pièces qui manquent ?",
+    "fr": "Vingt dossiers sur la table|et des pièces qui manquent ?",
     "de": "Zwanzig Bewerbungen auf dem Tisch,|und es fehlen Unterlagen?"
    }
   },
@@ -47,8 +47,8 @@
     "de": "Hier gibt es einen öffentlichen Link und ein geführtes Formular."
    },
    "sous_titres": {
-    "fr": "Un lien public,|et un formulaire guidé pour chacun.",
-    "de": "Ein öffentlicher Link,|und ein geführtes Formular."
+    "fr": "Un lien public|et un formulaire guidé pour chacun.",
+    "de": "Ein öffentlicher Link|und ein geführtes Formular."
    }
   },
   {
@@ -62,7 +62,8 @@
    "sous_titres": {
     "fr": "Les pièces sont cochées,|le taux d'effort affiché.",
     "de": "Unterlagen abgehakt,|Mietzinsbelastung angezeigt."
-   }
+   },
+   "fondu": 0.4
   },
   {
    "id": "p4",

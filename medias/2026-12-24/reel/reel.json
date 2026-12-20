@@ -18,7 +18,7 @@
   },
   {
    "type": "choc",
-   "d": 1.6,
+   "d": 1.5,
    "fond": "choco",
    "lignes": {
     "fr": [
@@ -33,7 +33,7 @@
   },
   {
    "type": "choc",
-   "d": 1.4,
+   "d": 1.0,
    "fond": "creme",
    "lignes": {
     "fr": [
