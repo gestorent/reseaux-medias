@@ -11,18 +11,26 @@
  },
  "capture": {
   "image": "bail-liste-{L}.png",
-  "zone": [
-   528,
-   560,
-   2352,
-   920
-  ],
+  "zone": {
+   "fr": [
+    1385,
+    545,
+    2228,
+    880
+   ],
+   "de": [
+    1400,
+    545,
+    2290,
+    845
+   ]
+  },
   "largeur": 940
  },
- "duree_conversation": 8.4,
+ "duree_conversation": 7.9,
  "messages": [
   {
-   "t": 0.3,
+   "t": -0.3,
    "cote": "g",
    "texte": {
     "fr": "Le bail de l'appartement, il court jusqu'à quand ?",
@@ -30,7 +38,7 @@
    }
   },
   {
-   "t": 2.1,
+   "t": 1.4,
    "cote": "d",
    "texte": {
     "fr": "Le prochain terme est noté pour chaque bail.",
@@ -38,12 +46,12 @@
    }
   },
   {
-   "t": 3.6,
+   "t": 2.8,
    "cote": "d",
    "type": "capture"
   },
   {
-   "t": 5.2,
+   "t": 4.3,
    "cote": "d",
    "texte": {
     "fr": "Locataires, loyer net et brut, au même endroit.",
@@ -51,7 +59,7 @@
    }
   },
   {
-   "t": 6.8,
+   "t": 5.9,
    "cote": "g",
    "texte": {
     "fr": "Pratique, je note la date.",
@@ -61,7 +69,7 @@
  ],
  "reaction": {
   "message": 4,
-  "t": 7.5
+  "t": 6.4
  },
  "offre": {
   "fr": [
@@ -78,5 +86,7 @@
  "lien": {
   "fr": "gestorent.ch",
   "de": "gestorent.ch/de"
- }
+ },
+ "duree_fin": 3.0,
+ "bas_bulles": 1450
 }

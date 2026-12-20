@@ -298,6 +298,30 @@
       "angle": "controle",
       "style": "D avatar · pianopop",
       "voix": "voix propre de l'avatar"
+    },
+    {
+      "date": "2026-12-24",
+      "format": "publication",
+      "fonction_id": "multi_societes",
+      "angle": "avant_apres",
+      "style": "diapos",
+      "voix": "Gemini Puck"
+    },
+    {
+      "date": "2026-12-24",
+      "format": "reel",
+      "fonction_id": "ia_documents",
+      "angle": "question",
+      "style": "choc · trap",
+      "voix": "musique seule"
+    },
+    {
+      "date": "2026-12-24",
+      "format": "histoire",
+      "fonction_id": "contrat_bail_pdf",
+      "angle": "avant_apres",
+      "style": "H présentation · doux",
+      "voix": "Gemini Charon"
     }
   ],
   "publications": [

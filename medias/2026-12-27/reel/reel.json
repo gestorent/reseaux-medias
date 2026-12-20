@@ -13,36 +13,36 @@
   "image": "bail-fiche-{L}.png",
   "zone": {
    "fr": [
-    1580,
-    235,
-    2370,
-    340
+    1592,
+    335,
+    2040,
+    435
    ],
    "de": [
-    1500,
-    330,
-    2370,
+    1530,
+    335,
+    2040,
     435
    ]
   },
   "largeur": 940
  },
- "duree_conversation": 8.8,
+ "duree_conversation": 9.5,
  "messages": [
   {
-   "t": 0.3,
+   "t": -0.3,
    "cote": "g",
    "texte": {
-    "fr": "Ma locataire veut partir fin mars. Je fais comment ?",
-    "de": "Meine Mieterin will Ende März ausziehen. Wie gehe ich vor?"
+    "fr": "Ma locataire a envoyé sa résiliation aujourd'hui. Elle part quand ?",
+    "de": "Meine Mieterin hat heute gekündigt. Wann zieht sie aus?"
    }
   },
   {
-   "t": 2.1,
+   "t": 2.0,
    "cote": "d",
    "texte": {
-    "fr": "La date de sortie est proposée d'après la réception, le délai et les termes.",
-    "de": "Das Auszugsdatum wird nach Eingang, Frist und Terminen vorgeschlagen."
+    "fr": "Tu entres la date de réception : l'app propose la date de sortie selon le bail.",
+    "de": "Du gibst das Eingangsdatum ein: Die App schlägt das Auszugsdatum laut Vertrag vor."
    }
   },
   {
@@ -51,25 +51,25 @@
    "type": "capture"
   },
   {
-   "t": 5.6,
+   "t": 6.0,
    "cote": "d",
    "texte": {
-    "fr": "Tu relis, tu signes et tu envoies toi-même.",
-    "de": "Du prüfst, unterschreibst und versendest selbst."
+    "fr": "Tu vérifies la date, puis tu réponds toi-même.",
+    "de": "Du prüfst das Datum und antwortest selbst."
    }
   },
   {
-   "t": 7.0,
+   "t": 8.0,
    "cote": "g",
    "texte": {
-    "fr": "D'accord, je regarde ça ce soir.",
-    "de": "Gut, ich schaue es mir heute Abend an."
+    "fr": "Ok, je vérifie la date ce soir.",
+    "de": "Gut, ich prüfe das Datum heute Abend."
    }
   }
  ],
  "reaction": {
   "message": 4,
-  "t": 7.7
+  "t": 8.7
  },
  "offre": {
   "fr": [
@@ -86,5 +86,7 @@
  "lien": {
   "fr": "gestorent.ch",
   "de": "gestorent.ch/de"
- }
+ },
+ "bas_bulles": 1450,
+ "duree_fin": 2.5
 }
