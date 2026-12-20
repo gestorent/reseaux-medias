@@ -41,8 +41,8 @@
    "t": 2.0,
    "cote": "d",
    "texte": {
-    "fr": "Oui, les montants sont déjà calculés.",
-    "de": "Ja, die Beträge sind schon berechnet."
+    "fr": "Oui, la répartition s'affiche avant d'enregistrer.",
+    "de": "Ja, die Verteilung wird vor dem Speichern angezeigt."
    }
   },
   {
