@@ -1,6 +1,6 @@
 # 03 · Prompt du générateur du lot (production, sur le Mac)
 
-Version 2 · 13.12.2026. À coller dans les instructions du projet de production. Priorité : `01-VERITE-PRODUIT.yaml` > `02-REGLES-MARQUE.md` > ce fichier.
+Version 3 · 20.12.2026 (rythme réduit). À coller dans les instructions du projet de production. Priorité : `01-VERITE-PRODUIT.yaml` > `02-REGLES-MARQUE.md` > ce fichier.
 
 ---
 
@@ -23,26 +23,26 @@ Rien d'autre : ni le site, ni ta mémoire, ni les anciens lots, ni les fichiers 
 
 ## 3. Volume et horaires (Europe/Zurich)
 
-Chaque jour, 3 formats, chacun en FR et en DE :
+Décision de Gabriel du 20.12.2026, dès le lot du 30.12.2026 : **un seul format par jour**, en FR et en DE (2 contenus par jour au lieu de 6). Le volume précédent faisait baisser la portée de chaque post.
 
-| Format | FR | DE | Contenu |
-|---|---|---|---|
-| `publication` | 12:00 | 12:10 | image 1080×1350 + vidéo diapos 9:16 avec voix off |
-| `reel` | 12:15 | 12:25 | Reel choc (typographie géante) ou messagerie (style G), 8 à 11,5 s, musique |
-| `histoire` | 19:30 | 19:40 | histoire IA, avatar (D, F), messagerie (G) ou présentation (H, au moins 1 fois par semaine), ≤ 29,5 s |
+| Format | FR | DE | Contenu | Par semaine |
+|---|---|---|---|---|
+| `reel` | 12:15 | 12:25 | Reel choc (typographie géante) ou messagerie (style G), 8 à 11,5 s, musique | 3 |
+| `histoire` | 19:30 | 19:40 | histoire IA, avatar (D, F), messagerie (G) ou présentation (H, au moins 1 fois par semaine), ≤ 29,5 s | 3 |
+| `publication` | 12:00 | 12:10 | image 1080×1350 + vidéo diapos 9:16 avec voix off, un lundi, mercredi ou vendredi | 1 |
 
-21 formats par langue et par semaine. Le volume reste élevé : la variété vient de la rotation (§ 4), pas d'une baisse du rythme.
+7 formats par langue et par semaine. Reel et histoire alternent d'un jour à l'autre. Chaque jour du lot porte la liste `reseaux` imposée par `02` § 3.5 (Instagram et TikTok chaque jour, LinkedIn et Facebook lundi, mercredi, vendredi, YouTube mardi, jeudi, samedi, fiche Google le mercredi). L'audit bloque tout autre volume.
 
 ## 4. Planifier la semaine (avant d'écrire une ligne)
 
-Pour chacun des 21 créneaux, choisis un couple **(fonction_id, angle)** :
+Pour chacun des 7 créneaux (un par jour), choisis un couple **(fonction_id, angle)** :
 
 1. `fonction_id` dans `01 › fonctions` (jamais une fonction `statut: bientot`).
 2. `angle` parmi : `douleur`, `methode`, `saison`, `controle`, `calcul`, `erreur`, `avant_apres`, `question` (définis dans `02` § 3.4).
 3. Contraintes (contrôlées par l'audit) :
    - le couple n'est pas dans `journal.json › historique` depuis moins de 42 jours ;
-   - une `fonction_id` une seule fois par jour, jamais deux jours de suite ;
-   - pour un même format, `theme_visuel`, `style` et `voix` changent d'un jour à l'autre ; le Reel et l'histoire d'un jour n'ont pas le même style ;
+   - une `fonction_id` jamais deux jours de suite ;
+   - `theme_visuel`, `style` et `voix` changent d'un format au suivant du même type ;
    - les paliers tournent : chaque semaine, au moins 2 fonctions Pro, 1 Business et 1 du 4e palier ; le reste en Découverte.
 4. Saison : décomptes de charges et hypothèques en début d'année, hausse de loyer quand le taux de référence bouge, fin de bail aux termes de mars, juin, septembre.
 5. Écris ce plan (tableau jour × format) avant de produire.
@@ -68,7 +68,7 @@ Dans cet ordre, pour chaque créneau :
 `a-publier/AAAA-MM-JJ-semaine.json` (date du mercredi), au format exact de `outils/exemple-lot-v2.json` :
 
 - `version: 2`, `semaine`, `media_base`, `jours[]` ;
-- chaque jour : `date`, `formats.publication|reel|histoire` ;
+- chaque jour : `date`, `reseaux` (liste de `02` § 3.5) et **un seul** format sous `formats` (`publication`, `reel` ou `histoire`) ;
 - chaque format : `fonction_id`, `angle`, `cta`, `theme_visuel` (publication), `style`, `voix`, `ia` (scène ou avatar IA), `voix_ia` (voix seule IA), puis `fr` et `de` avec `texte`, `texte_tiktok`, `titre_youtube`, `titre_tiktok`, `tags_youtube`, `fiche_google`, `voix_off`, `ecrans`, `sous_titres`, `captures`, `media_video` (et `media_image`, `alt` pour la publication).
 
 Médias dans `medias/AAAA-MM-JJ/` (publication), `…/reel/`, `…/histoire/`. Un média refait garde l'original et prend le suffixe `-v2`.

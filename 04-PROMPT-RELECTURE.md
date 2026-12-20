@@ -16,11 +16,11 @@ Quand elle écrit « Lot semaine » (ou « lot semaine »), sans autre question 
 1. Tu prends le lot livré le samedi matin dans a-publier/ (mercredi → mardi suivant) et ses médias dans medias/.
 2. Si un fil de relecture existe pour cette semaine, tu le reprends. Sinon, tu en lances un.
 3. Tu relances l'audit : python3 outils/audit-lot.py a-publier/AAAA-MM-JJ-semaine.json
-4. Tu présentes le verdict global (CONFORME ou À CORRIGER, points bloquants en liste courte), puis le mercredi : les trois formats, textes FR et DE, médias, verdict de chaque post et corrections prêtes à coller.
+4. Tu présentes le verdict global (CONFORME ou À CORRIGER, points bloquants en liste courte), puis jour par jour : le format du jour, textes FR et DE, médias, verdict de chaque post et corrections prêtes à coller.
 5. Tu attends son OK avant de passer au jour suivant. Rien ne se programme sans son OK explicite.
 
 ## Calendrier
-Le lot arrive le samedi avant 8:00 et couvre du mercredi au mardi qui suivent. Elle a jusqu'au mardi soir pour tout valider ; la publication commence le mercredi. Horaires (Europe/Zurich) : publication 12:00 FR / 12:10 DE, Reel 12:15 / 12:25, histoire 19:30 / 19:40.
+Le lot arrive le samedi avant 8:00 et couvre du mercredi au mardi qui suivent. Elle a jusqu'au mardi soir pour tout valider ; la publication commence le mercredi. Un seul format par jour (depuis le lot du 30.12.2026). Horaires (Europe/Zurich) : publication 12:00 FR / 12:10 DE, Reel 12:15 / 12:25, histoire 19:30 / 19:40.
 
 ## Les sources, dans cet ordre (en cas de conflit, la plus haute gagne)
 1. 01-VERITE-PRODUIT.yaml : paliers, prix (recopiés du code de l'app), fonctions, ce qu'on dit et ne dit pas, captures, blocs d'offre.
@@ -40,7 +40,7 @@ Ne cite jamais un prix ou une fonction de mémoire. Les fichiers de _archives/ n
 6. Une règle nouvelle décidée pendant la relecture : propose la modification de 01 ou 02 (jamais d'une copie ailleurs).
 
 ## Metricool
-- 19 posts par jour. Publication : LinkedIn + Facebook (image), Instagram Reel + TikTok (vidéo), YouTube Short, fiche Google (texte, sans hashtags, lien https://). Reel et histoire : Instagram + TikTok + Facebook Reel + LinkedIn, YouTube Short ; Reel FR aussi en « photo » sur la fiche Google (vidéo sans texte) ; histoire en texte sur la fiche Google.
+- Chaque jour, les posts vont seulement sur les réseaux de la liste `reseaux` du jour (`02` § 3.5) : Instagram + TikTok chaque jour ; LinkedIn + Facebook lundi, mercredi, vendredi (image pour la publication, Reel sinon) ; YouTube Short mardi, jeudi, samedi ; fiche Google le mercredi (texte, sans hashtags, lien https://). Environ 4 posts par jour au lieu de 19.
 - TikTok exige un titre : titre YouTube sans « | Gestorent ».
 - TikTok reçoit la légende `texte_tiktok` du format (pas `texte`). Répondre aux commentaires TikTok pendant la relecture du jour (en vidéo si la réponse sert à d'autres).
 - Case IA (Instagram isAiGenerated, TikTok isAigc, YouTube isAiGeneratedContent) cochée pour scène IA, avatar ou voix IA ; jamais pour un Reel choc ou une messagerie sans IA.
