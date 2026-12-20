@@ -93,7 +93,18 @@ for i, s in enumerate(segs):
              f"[{i}:a]atrim=0:{s['dp']:.3f},asetpts=PTS-STARTPTS,volume=0.22,apad,atrim=0:{s['d']:.3f}[a{i}]")
 n = len(segs); ins += ["-loop","1","-t",f"{dfin:.2f}","-i",f"{TMP}/fin.png"]
 f.append(f"[{n}:v]scale=1080:1920,fps=25,format=yuv420p,fade=t=in:st=0:d=0.4:color=0x{CREME[0]:02X}{CREME[1]:02X}{CREME[2]:02X}[v{n}];anullsrc=r=48000:cl=stereo,atrim=0:{dfin:.2f}[a{n}]")
-f.append("".join(f"[v{i}][a{i}]" for i in range(n+1)) + f"concat=n={n+1}:v=1:a=1[vb][ab]")
+# Vidéo : concaténation ; un plan avec "fondu": s (ex. 0.4) entre en fondu enchaîné sur le plan précédent,
+# prolongé de s secondes sur sa dernière image, pour garder la durée et la synchro avec la voix.
+f.append("".join(f"[a{i}]" for i in range(n+1)) + f"concat=n={n+1}:v=0:a=1[ab]")
+durs = [s["d"] for s in segs] + [dfin]; vc = "v0"; tv = durs[0]
+for i in range(1, n+1):
+    fd = segs[i]["p"].get("fondu", 0) if i < n else 0
+    if fd:
+        f.append(f"[{vc}]tpad=stop_mode=clone:stop_duration={fd:.2f}[vp{i}];[vp{i}][v{i}]xfade=transition=fade:duration={fd:.2f}:offset={tv:.3f}[vc{i}]")
+    else:
+        f.append(f"[{vc}][v{i}]concat=n=2:v=1:a=0[vc{i}]")
+    vc = f"vc{i}"; tv += durs[i]
+f.append(f"[{vc}]null[vb]")
 k = n + 1; cur = "vb"
 lg = Image.open(os.path.join(ICI,"logo.png")).convert("RGBA"); lg = lg.resize((420, int(420*lg.size[1]/lg.size[0])))
 pas = Image.new("RGBA", (lg.size[0]+64, lg.size[1]+36), (255,255,255,0)); ImageDraw.Draw(pas).rounded_rectangle((0,0,pas.size[0]-1,pas.size[1]-1), radius=(lg.size[1]+36)//2, fill=(255,255,255,235))
