@@ -40,7 +40,7 @@ def style_d():
     crop = tuple(J.get("cadrage", [60, 330, 1020, 1330])); hv = int(900 * (crop[3] - crop[1]) / (crop[2] - crop[0]))
     C = J["capture"]; cap = capture(C["image"].replace("{L}", L), tuple(tx(C["zone"])), 940); sc = 940 / (tx(C["zone"])[2] - tx(C["zone"])[0])
     tag = badge_nom(J["nom"], tx(J["role"])); mots = tx(J["texte"]).split()
-    dc, df = 3.2, 3.0; ch = J["chiffre"]; chl = tx(J["chiffre_lignes"]); chips = tx(J["pastilles"])
+    dc, df = 3.2, J.get("duree_fin", 3.0); ch = J["chiffre"]; chl = tx(J["chiffre_lignes"]); chips = tx(J["pastilles"])
     def gen():
         for i in range(int(dv * FPS)):
             t = i / FPS; im = fond_grille(t); v = rd.suivante().crop(crop).resize((900, hv), Image.LANCZOS)

@@ -51,14 +51,14 @@
  "capture_texte": {
   "fr": [
    [
-    "Vos alertes, ",
+    "Vos alertes ",
     "au même endroit"
    ],
    "Centre de notifications"
   ],
   "de": [
    [
-    "Ihre Hinweise, ",
+    "Ihre Benachrichtigungen ",
     "an einem Ort"
    ],
    "Benachrichtigungscenter"
@@ -71,7 +71,7 @@
    "Sans limite de durée"
   ],
   "de": [
-   "Hinweise",
+   "Benachrichtigungen",
    "Gratis für 1 Vermietung",
    "Ohne zeitliche Begrenzung"
   ]
@@ -79,5 +79,6 @@
  "lien": {
   "fr": "gestorent.ch",
   "de": "gestorent.ch/de"
- }
+ },
+ "duree_fin": 3.75
 }
