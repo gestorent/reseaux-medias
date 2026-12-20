@@ -300,6 +300,30 @@
       "voix": "voix propre de l'avatar"
     },
     {
+      "date": "2026-12-23",
+      "format": "publication",
+      "fonction_id": "tableau_de_bord",
+      "angle": "saison",
+      "style": "diapos",
+      "voix": "Gemini Aoede"
+    },
+    {
+      "date": "2026-12-23",
+      "format": "reel",
+      "fonction_id": "rapprochement_camt",
+      "angle": "question",
+      "style": "G messagerie · funk",
+      "voix": "musique seule"
+    },
+    {
+      "date": "2026-12-23",
+      "format": "histoire",
+      "fonction_id": "candidatures",
+      "angle": "douleur",
+      "style": "histoire IA",
+      "voix": "Gemini Leda"
+    },
+    {
       "date": "2026-12-24",
       "format": "publication",
       "fonction_id": "multi_societes",
