@@ -38,6 +38,20 @@ DUREES = {"publication": (14.0, 29.5), "reel": (8.0, 11.5), "histoire": (12.0, 2
 SOUS_TITRE_MAX, SOUS_TITRE_LIGNES = 38, 2
 TITRE_YT_MAX = 60
 SUFFIXE_YT = " | Gestorent"
+# Rythme décidé par Gabriel le 20.12.2026 (02 § 3.5) : 1 format par jour, en FR et DE.
+MIX_SEMAINE = {"reel": 3, "histoire": 3, "publication": 1}   # pour un lot de 7 jours
+# Réseaux par jour de semaine (0 = lundi … 6 = dimanche).
+RESEAUX_TOUS_LES_JOURS = {"instagram", "tiktok"}
+RESEAUX_PAR_JOUR = {
+    "linkedin": {0, 2, 4}, "facebook": {0, 2, 4},   # lundi, mercredi, vendredi
+    "youtube": {1, 3, 5},                           # mardi, jeudi, samedi
+    "google": {2},                                  # mercredi
+}
+
+
+def reseaux_attendus(date_iso: str) -> set[str]:
+    jour = dt.date.fromisoformat(date_iso[:10]).weekday()
+    return RESEAUX_TOUS_LES_JOURS | {r for r, jours in RESEAUX_PAR_JOUR.items() if jour in jours}
 PALIER_CTA = {"decouverte": "CTA_GRATUIT", "pro": "CTA_ESSAI_PRO",
               "business": "CTA_ESSAI_BUSINESS", "palier_4": "CTA_ESSAI_P99"}
 CANTONS = {"fr": "dans les cantons dont la formule est disponible dans Gestorent",
@@ -419,13 +433,24 @@ def auditer_lot(chemin: Path, sans_medias: bool) -> int:
         r.bloque("lot", "format du lot non reconnu : « version »: 2 et « jours » attendus (voir 03-PROMPT-GENERATEUR.md § 6)")
         return r.afficher(chemin.name)
     base = lot.get("media_base", "")
+    mix: dict[str, int] = {}
     for j in lot["jours"]:
-        for fmt in FORMATS:
-            o = j.get("formats", {}).get(fmt)
+        presents = [f for f in FORMATS if j.get("formats", {}).get(f)]
+        inconnus = sorted(set(j.get("formats", {})) - set(FORMATS))
+        if inconnus:
+            r.bloque(str(j.get("date")), f"format(s) inconnu(s) : {inconnus}")
+        if len(presents) != 1:
+            r.bloque(str(j.get("date")), f"{len(presents)} formats ce jour-là : 1 seul par jour (02 § 3.5)")
+        attendus = reseaux_attendus(str(j.get("date")))
+        if "publication" in presents and not {"linkedin", "facebook"} & attendus:
+            r.bloque(f"{j.get('date')} · publication", "la publication (image) tombe un jour LinkedIn/Facebook (lundi, mercredi, vendredi)")
+        reseaux = set(j.get("reseaux") or [])
+        if reseaux != attendus:
+            r.bloque(str(j.get("date")), f"reseaux {sorted(reseaux)} ≠ attendu {sorted(attendus)} (02 § 3.5)")
+        for fmt in presents:
+            mix[fmt] = mix.get(fmt, 0) + 1
+            o = j["formats"][fmt]
             ou0 = f"{j.get('date')} · {fmt}"
-            if not o:
-                r.bloque(ou0, "format absent")
-                continue
             fid = o.get("fonction_id")
             fonction = fonctions.get(fid)
             if not fonction:
@@ -469,6 +494,8 @@ def auditer_lot(chemin: Path, sans_medias: bool) -> int:
                 controle_tiktok(r, ou, o, f, langue, fid, attendu, verite, lexique, bool(fonction.get("mention_legale")))
                 if not sans_medias:
                     controle_media(r, ou, f, fmt, base)
+    if len(lot["jours"]) == 7 and mix != MIX_SEMAINE:
+        r.bloque("semaine", f"répartition {mix} ≠ {MIX_SEMAINE} (02 § 3.5)")
     controle_rotation(r, lot, charger_journal())
     return r.afficher(chemin.name)
 
