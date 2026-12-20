@@ -110,7 +110,7 @@ def style_g():
                     hd.text((35, 37), "♥", font=ImageFont.truetype(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "polices", "DejaVuSans.ttf"), 40), fill=(220, 60, 70), anchor="mm")
                     coller(im, hr, x + b.size[0] / 2 - 10, y - 30, pop((t - reac["t"]) / 0.3) if t < reac["t"] + 0.3 else 1)
             for t0, c, b in bulles:
-                if c == "d" and t0 - 0.6 < t < t0:
+                if c == "d" and t0 - J.get("frappe", 0.6) < t < t0:
                     yy = min(bas - 20, y) + 4; dd = ImageDraw.Draw(im); dd.rounded_rectangle((W - 220, yy, W - 60, yy + 80), 40, fill=GRIS + (255,))
                     for j in range(3): r = 9 + 3 * math.sin(t * 10 + j); dd.ellipse((W - 190 + j * 40 - r, yy + 40 - r, W - 190 + j * 40 + r, yy + 40 + r), fill=(150, 135, 122))
             d.rectangle((0, 1770, W, H), fill=(255, 255, 255, 255)); d.rounded_rectangle((50, 1795, W - 160, 1885), 45, outline=(220, 210, 200), width=2)
