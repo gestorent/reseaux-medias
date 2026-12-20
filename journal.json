@@ -394,6 +394,78 @@
       "angle": "calcul",
       "style": "G messagerie · trap",
       "voix": "musique seule"
+    },
+    {
+      "date": "2026-12-27",
+      "format": "publication",
+      "fonction_id": "depenses",
+      "angle": "douleur",
+      "style": "diapos",
+      "voix": "Gemini Zephyr"
+    },
+    {
+      "date": "2026-12-27",
+      "format": "reel",
+      "fonction_id": "resiliation_bail",
+      "angle": "saison",
+      "style": "G messagerie · house",
+      "voix": "musique seule"
+    },
+    {
+      "date": "2026-12-27",
+      "format": "histoire",
+      "fonction_id": "export_comptable_banana_cresus",
+      "angle": "saison",
+      "style": "histoire IA",
+      "voix": "Gemini Kore"
+    },
+    {
+      "date": "2026-12-28",
+      "format": "publication",
+      "fonction_id": "biens_ppe",
+      "angle": "douleur",
+      "style": "diapos",
+      "voix": "Gemini Charon"
+    },
+    {
+      "date": "2026-12-28",
+      "format": "reel",
+      "fonction_id": "prorata",
+      "angle": "saison",
+      "style": "choc · synthwave",
+      "voix": "musique seule"
+    },
+    {
+      "date": "2026-12-28",
+      "format": "histoire",
+      "fonction_id": "rapprochement_camt",
+      "angle": "controle",
+      "style": "D avatar · funk",
+      "voix": "voix propre de l'avatar"
+    },
+    {
+      "date": "2026-12-29",
+      "format": "publication",
+      "fonction_id": "securite_suisse",
+      "angle": "question",
+      "style": "diapos",
+      "voix": "Gemini Orus"
+    },
+    {
+      "date": "2026-12-29",
+      "format": "reel",
+      "fonction_id": "tableau_de_bord",
+      "angle": "calcul",
+      "style": "G messagerie · doux",
+      "voix": "musique seule"
+    },
+    {
+      "date": "2026-12-29",
+      "format": "histoire",
+      "fonction_id": "etat_des_lieux_base",
+      "angle": "douleur",
+      "style": "histoire IA",
+      "voix": "Gemini Puck"
     }
   ],
   "publications": [
