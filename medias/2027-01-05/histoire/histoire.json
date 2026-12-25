@@ -1,0 +1,81 @@
+{
+ "id": "2027-01-05",
+ "references": [
+  "ref.png"
+ ],
+ "theme": "Biens en CHF et en EUR, au même endroit",
+ "personnage": "Femme ~40 ans, un appartement en Suisse et un autre à l'étranger",
+ "voix_off": "Gemini Aoede",
+ "offre": "Business (CTA_ESSAI_BUSINESS)",
+ "portrait_prompt": "Photorealistic vertical portrait photo, soft winter morning daylight, of a fictional woman about 40 years old with short black curly hair and warm brown skin, small gold earrings, wearing a mustard yellow knitted sweater, sitting at a light wooden dining table in a bright apartment with large windows, looking at the camera with a friendly confident expression. Shot on 50mm, shallow depth of field, realistic skin texture, no text.",
+ "fin": {
+  "fr": {
+   "titre": "Essai gratuit de 30 jours",
+   "detail": "Ensuite Business : CHF 59.– / mois",
+   "lien": "gestorent.ch"
+  },
+  "de": {
+   "titre": "30 Tage gratis testen",
+   "detail": "Danach Business: CHF 59.– pro Monat",
+   "lien": "gestorent.ch/de"
+  }
+ },
+ "voixfin": {
+  "fr": "Essai gratuit de trente jours, sans carte bancaire. Ensuite, Business à cinquante-neuf francs par mois.",
+  "de": "Dreissig Tage gratis testen, ohne Kreditkarte. Danach Business für neunundfünfzig Franken pro Monat."
+ },
+ "plans": [
+  {
+   "id": "p1",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Soft winter morning daylight. The woman from the reference image sits at the dining table with two separate piles of envelopes and a calculator, looking from one pile to the other, puzzled, tapping a pen on her chin. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens or papers. Any laptop is a plain unbranded device with no logo. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Un appartement en Suisse, un autre en France : un loyer en francs, l'autre en euros ?",
+    "de": "Eine Wohnung hier, eine in Deutschland: Mietzins in Franken und in Euro?"
+   },
+   "sous_titres": {
+    "fr": "Un bien en Suisse, un en France :|des francs et des euros ?",
+    "de": "Hier eine Wohnung, dort eine:|Franken und Euro?"
+   }
+  },
+  {
+   "id": "p2",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Soft winter morning daylight. The same woman pushes the two piles of envelopes together into one neat stack, then opens a plain unbranded laptop on the table, seen from the side so the screen is not visible. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens or papers. Any laptop is a plain unbranded device with no logo. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Ici, vos biens en francs et en euros sont réunis au même endroit.",
+    "de": "Hier sind Ihre Liegenschaften in Franken und in Euro an einem Ort."
+   },
+   "sous_titres": {
+    "fr": "Vos biens en francs et en euros,|au même endroit.",
+    "de": "Liegenschaften in Franken und Euro,|an einem Ort."
+   }
+  },
+  {
+   "id": "p3",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Soft winter morning daylight. Close shot of the same woman looking at the laptop seen from behind its lid, nodding slowly with a small satisfied smile, holding a cup of coffee. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens or papers. Any laptop is a plain unbranded device with no logo. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Chaque bien garde sa devise.",
+    "de": "Jede Liegenschaft behält ihre Währung."
+   },
+   "sous_titres": {
+    "fr": "Chaque bien garde sa devise.",
+    "de": "Jede Liegenschaft behält|ihre Währung."
+   }
+  },
+  {
+   "id": "p4",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Bright winter daylight outdoors. The same woman walks along a lakeside promenade with snowy mountains in the background, wearing a long camel coat over the yellow sweater, smiling, relaxed. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens or papers. Any laptop is a plain unbranded device with no logo. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Et un seul tableau, au lieu de deux.",
+    "de": "Und eine Übersicht statt zwei."
+   },
+   "sous_titres": {
+    "fr": "Et un seul tableau, au lieu de deux.",
+    "de": "Und eine Übersicht statt zwei."
+   }
+  }
+ ]
+}

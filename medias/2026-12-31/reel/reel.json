@@ -1,0 +1,78 @@
+{
+ "musique": "house",
+ "scenes": [
+  {
+   "type": "choc",
+   "d": 2.0,
+   "fond": "terra",
+   "lignes": {
+    "fr": [
+     "CETTE RAYURE",
+     "*ÉTAIT LÀ ?*"
+    ],
+    "de": [
+     "DER KRATZER",
+     "*WAR ER SCHON DA?*"
+    ]
+   }
+  },
+  {
+   "type": "choc",
+   "d": 1.6,
+   "fond": "choco",
+   "lignes": {
+    "fr": [
+     "DES PHOTOS",
+     "*PAR PIÈCE*"
+    ],
+    "de": [
+     "FOTOS",
+     "*PRO RAUM*"
+    ]
+   }
+  },
+  {
+   "type": "choc",
+   "d": 1.5,
+   "fond": "creme",
+   "lignes": {
+    "fr": [
+     "SIGNÉ",
+     "*SUR PLACE*"
+    ],
+    "de": [
+     "UNTERSCHRIEBEN",
+     "*VOR ORT*"
+    ]
+   }
+  },
+  {
+   "type": "choc",
+   "d": 1.6,
+   "fond": "rouge",
+   "lignes": {
+    "fr": [
+     "ENTRÉE ET SORTIE",
+     "*COMPARÉES*"
+    ],
+    "de": [
+     "EIN- UND AUSZUG",
+     "*VERGLICHEN*"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "d": 3.0,
+   "fond": "choco",
+   "offre": {
+    "fr": "Essai gratuit de 30 jours|Ensuite Pro :|CHF 25.– / mois",
+    "de": "30 Tage gratis testen|Danach Pro:|CHF 25.– pro Monat"
+   },
+   "lien": {
+    "fr": "gestorent.ch",
+    "de": "gestorent.ch/de"
+   }
+  }
+ ]
+}

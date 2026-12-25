@@ -1,0 +1,90 @@
+{
+ "style": "g",
+ "musique": "synthwave",
+ "contact": {
+  "fr": "Sophie (sœur)",
+  "de": "Sophie (Schwester)"
+ },
+ "mention": {
+  "fr": "Conversation fictive",
+  "de": "Fiktiver Chat"
+ },
+ "capture": {
+  "image": "loyers-{L}.png",
+  "zone": {
+   "fr": [
+    1500,
+    624,
+    2352,
+    957
+   ],
+   "de": [
+    1500,
+    724,
+    2352,
+    1052
+   ]
+  },
+  "largeur": 940
+ },
+ "duree_conversation": 8.4,
+ "messages": [
+  {
+   "t": 0.3,
+   "cote": "g",
+   "texte": {
+    "fr": "Tu prépares encore les QR-factures de janvier à la main ?",
+    "de": "Machst du die QR-Rechnungen für Januar noch von Hand?"
+   }
+  },
+  {
+   "t": 2.1,
+   "cote": "d",
+   "texte": {
+    "fr": "Plus maintenant : les échéances se créent seules.",
+    "de": "Nicht mehr: Die Fälligkeiten entstehen von selbst."
+   }
+  },
+  {
+   "t": 3.5,
+   "cote": "d",
+   "type": "capture"
+  },
+  {
+   "t": 5.0,
+   "cote": "d",
+   "texte": {
+    "fr": "Une facture par locataire, chaque mois.",
+    "de": "Eine Rechnung pro Mieter, jeden Monat."
+   }
+  },
+  {
+   "t": 6.6,
+   "cote": "g",
+   "texte": {
+    "fr": "Je change ça pour février, alors.",
+    "de": "Dann ändere ich das ab Februar."
+   }
+  }
+ ],
+ "reaction": {
+  "message": 4,
+  "t": 7.3
+ },
+ "offre": {
+  "fr": [
+   "QR-factures",
+   "Gratuit pour 1 location",
+   "Sans limite de durée"
+  ],
+  "de": [
+   "QR-Rechnungen",
+   "Gratis für 1 Vermietung",
+   "Ohne zeitliche Begrenzung"
+  ]
+ },
+ "lien": {
+  "fr": "gestorent.ch",
+  "de": "gestorent.ch/de"
+ }
+}

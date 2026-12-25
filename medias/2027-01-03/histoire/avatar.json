@@ -1,0 +1,22 @@
+{
+ "references": [
+  "ref.png"
+ ],
+ "portrait_prompt": "Photorealistic vertical portrait photo, soft daylight, of a fictional ordinary Swiss woman about 45 years old, shoulder-length auburn hair, light freckles, dark green blouse, sitting at a desk in a calm living room with a wooden bookshelf and a large window, looking at the camera with a warm professional smile. Shot on 50mm, realistic skin texture, no text.",
+ "plans": [
+  {
+   "id": "avatar-fr",
+   "duree": 8,
+   "prompt": "Photorealistic webcam-style vertical video, static camera, soft daylight, calm living room with a wooden bookshelf and a large window. Only the woman from the reference image is in the shot, alone (about 45 years old, shoulder-length auburn hair, light freckles, dark green blouse), sitting at a desk. She speaks directly to the camera, calm and friendly, like a presenter, with natural small hand gestures, lips perfectly synchronized. She says exactly, in standard French with a neutral accent: \"Un nouveau locataire ? L'avis de fixation du loyer initial reprend les montants du bail.\" Only her voice and a quiet room tone, no music. Keep the exact same face, hair and clothes as in the reference image. No on-screen text, no subtitles, no logos, no watermark."
+  },
+  {
+   "id": "avatar-de",
+   "duree": 8,
+   "prompt": "Photorealistic webcam-style vertical video, static camera, soft daylight, calm living room with a wooden bookshelf and a large window. Only the woman from the reference image is in the shot, alone (about 45 years old, shoulder-length auburn hair, light freckles, dark green blouse), sitting at a desk. She speaks directly to the camera, calm and friendly, like a presenter, with natural small hand gestures, lips perfectly synchronized. She says exactly, in standard Swiss High German (Hochdeutsch) with a clear neutral accent: \"Ein neuer Mieter? Die Mitteilung des Anfangsmietzinses übernimmt die Beträge aus dem Vertrag.\" Only her voice and a quiet room tone, no music. Keep the exact same face, hair and clothes as in the reference image. No on-screen text, no subtitles, no logos, no watermark."
+  }
+ ],
+ "texte": {
+  "fr": "Un nouveau locataire ? L'avis de fixation du loyer initial reprend les montants du bail.",
+  "de": "Ein neuer Mieter? Die Mitteilung des Anfangsmietzinses übernimmt die Beträge aus dem Vertrag."
+ }
+}

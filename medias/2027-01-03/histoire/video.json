@@ -1,0 +1,18 @@
+{
+ "style": "d",
+ "musique": "pianopop",
+ "avatar": "plans/avatar-{L}.mp4",
+ "cadrage": [40, 330, 1040, 1370],
+ "nom": "Nathalie",
+ "role": {"fr": "Présentatrice virtuelle · IA", "de": "Virtuelle Moderatorin · KI"},
+ "texte": {"fr": "Un nouveau locataire ? L'avis de fixation du loyer initial reprend les montants du bail.",
+           "de": "Ein neuer Mieter? Die Mitteilung des Anfangsmietzinses übernimmt die Beträge aus dem Vertrag."},
+ "chiffre": "3",
+ "chiffre_moment": 0.45,
+ "chiffre_lignes": {"fr": ["étapes", "pour l'avis"], "de": ["Schritte", "zur Mitteilung"]},
+ "pastilles": {"fr": ["Montants du bail", "Sans ressaisie", "Vous relisez"], "de": ["Beträge aus dem Vertrag", "Ohne Neueingabe", "Sie prüfen"]},
+ "capture": {"image": "avis-fixation-{L}.png", "zone": [350, 330, 2050, 940]},
+ "capture_texte": {"fr": [["Loyer initial, ", "sans ressaisie"], "Avis de fixation"], "de": [["Anfangsmietzins, ", "ohne Neueingabe"], "Amtliches Formular"]},
+ "offre": {"fr": ["Avis de fixation", "Gratuit pour 1 location", "Sans limite de durée"], "de": ["Anfangsmietzins", "Gratis für 1 Vermietung", "Ohne zeitliche Begrenzung"]},
+ "lien": {"fr": "gestorent.ch", "de": "gestorent.ch/de"}
+}
