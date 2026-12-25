@@ -52,6 +52,21 @@ PROGRAMMES["bailpdf-de"] = [("titre", "Sie sind Vermieter. Kein Vertragsjurist."
           ("pdf", "Wohnung oder Geschäftsraum: Vertrag als PDF, mit allgemeinen Bedingungen."),
           ("relis", "Sie lesen ihn durch, unterschreiben und versenden ihn selbst."),
           ("fin", "Gratis für eine Vermietung, ohne zeitliche Begrenzung.")]
+# Programme conforme : décompte de charges (Pro), angle erreur, même fin que « bailpdf » avec le CTA Pro
+PROGRAMMES["decomptes"] = [("titre", "Vous êtes propriétaire. Pas comptable."),
+          ("papiers", "Une erreur dans la répartition, et tout le décompte est à refaire."),
+          ("logo", "Maintenant, une application de gestion locative vous aide."),
+          ("decompte", "Vos décomptes de charges sont listés, avec leur état."),
+          ("repartition", "La répartition s'affiche avant l'enregistrement, aux millièmes ou au compteur."),
+          ("verifie", "Vous vérifiez, puis vous enregistrez."),
+          ("fin", "Essai gratuit de trente jours, sans carte bancaire. Ensuite, Pro à vingt-cinq francs par mois.")]
+PROGRAMMES["decomptes-de"] = [("titre", "Sie sind Vermieter. Kein Rechenkünstler."),
+          ("papiers", "Ein Fehler in der Verteilung, und die ganze Abrechnung ist neu zu machen."),
+          ("logo", "Heute hilft Ihnen eine App für Vermieter."),
+          ("decompte", "Ihre Nebenkostenabrechnungen sind aufgelistet, mit ihrem Status."),
+          ("repartition", "Die Verteilung sehen Sie vor dem Speichern, nach Tausendsteln oder nach Zähler."),
+          ("verifie", "Sie prüfen und speichern dann."),
+          ("fin", "Dreissig Tage gratis testen, ohne Kreditkarte. Danach Pro für fünfundzwanzig Franken pro Monat.")]
 PROG = sys.argv[3] if len(sys.argv) > 3 else "general"
 L = sys.argv[4] if len(sys.argv) > 4 else "fr"  # le DE n'existe que pour « baux » (programme baux-de)
 if L == "de": PROG = PROG + "-de"
@@ -71,6 +86,12 @@ if PROG.startswith("bailpdf"):
                       "cta": ["Gratuit pour 1 location", "Sans limite de durée"], "lien": "gestorent.ch", "mention": "Voix off générée par IA."},
                "de": {"pdf": ["Wohnung", "Geschäftsraum", "Allgemeine Bedingungen"], "relis": "✓ Sie lesen, unterschreiben, versenden",
                       "cta": ["Gratis für 1 Vermietung", "Ohne zeitliche Begrenzung"], "lien": "gestorent.ch/de", "mention": "KI-generierte Stimme."}}[L])
+if PROG.startswith("decomptes"):
+    TX.update({"fr": {"proprio": "propriétaire", "rep": ["Millièmes", "Compteur", "Avant l'enregistrement"], "verifie": "✓ Vous vérifiez, puis enregistrez",
+                      "cta": ["Essai gratuit de 30 jours", "Ensuite Pro : CHF 25.– / mois"], "lien": "gestorent.ch", "mention": "Voix off générée par IA."},
+               "de": {"proprio": "Vermieter", "rep": ["Tausendstel", "Zähler", "Vor dem Speichern"], "verifie": "✓ Sie prüfen, dann speichern",
+                      "cta": ["30 Tage gratis testen", "Danach Pro: CHF 25.– pro Monat"], "lien": "gestorent.ch/de", "mention": "KI-generierte Stimme."}}[L])
+CONFORME = PROG.startswith(("bailpdf", "decomptes"))
 def duree(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
 D = [duree(f"{DOS}/v{i + 1}.wav") + 0.45 for i in range(NP)]; D[-1] += 1.6
 
@@ -115,6 +136,12 @@ BAUXL = cap(f"bail-liste-{L}.png", (520, 180, 1900, 1150), 960); BAUXF = cap(f"b
 FIX = cap(f"avis-fixation-{L}.png", (330, 160, 1550, 1080), 980); HAU1 = cap(f"hausse-calcul-{L}.png", (330, 100, 2080, 1160), 1000)
 HAU2 = cap(f"hausse-calcul-detail-{L}.png", (370, 470, 1500, 840), 1000); FICHE = cap(f"bail-fiche-{L}.png", (520, 180, 2370, 720), 960)
 BOUTONS = cap(f"bail-fiche-{L}.png", (1200, 330, 2370, 430), 1000)
+if PROG.startswith("decomptes"):
+    _t, _r = Image.open(f"{CAP}/decompte-{L}.png").convert("RGBA").crop((520, 370, 2370, 590)), Image.open(f"{CAP}/decompte-{L}.png").convert("RGBA").crop((520, 806, 2370, 1005))
+    DLIST = Image.new("RGBA", (1850, 220 + 199), (250, 248, 244, 255)); DLIST.alpha_composite(_t, (0, 0)); DLIST.alpha_composite(_r, (0, 220))
+    DLIST = DLIST.resize((1010, int(DLIST.size[1] * 1010 / 1850)), Image.LANCZOS)  # titre + onglets + ligne, sans l'en-tête du tableau
+    DTIT = cap(f"decompte-detail-{L}.png", (520, 360, 2370, 680), 980)
+    DMONT = cap(f"decompte-detail-{L}.png", (1460, 720, 2370, 1150), 820)
 GEN = cap(f"bail-fiche-{L}.png", {"fr": (2030, 235, 2370, 340), "de": (2050, 330, 2370, 435)}[L], 520)
 def plan(k, t, T):
     im = fd(T); K = SEQ[k]
@@ -187,7 +214,19 @@ def plan(k, t, T):
     elif K == "relis":
         a = ease(t / 0.4); coller(im, carte(BAUXF), W / 2, 760 + 60 * (1 - a), 1, a)
         if t > 0.8: pastille(im, TX["relis"], (60, 130, 80), W / 2, 1160, t - 0.8)
-    elif K == "fin" and PROG.startswith("bailpdf"):
+    elif K == "decompte":
+        a = ease(t / 0.4); coller(im, carte(DLIST), W / 2, 820 + 60 * (1 - a), 0.97 + 0.03 * a + 0.01 * t, a)
+    elif K == "repartition":
+        a = ease(t / 0.4); coller(im, carte(DTIT), W / 2, 470 + 60 * (1 - a), 1, a)
+        tb = t - 0.5
+        if tb > 0: coller(im, carte(DMONT), W / 2, 880 + 50 * (1 - ease(tb / 0.4)), 1, ease(tb / 0.3))
+        for j, s_ in enumerate(TX["rep"]):
+            tj = t - 1.4 - j * 0.5
+            if tj > 0: pastille(im, s_, TERRA if j < 2 else CHOCO, W / 2, 1200 + j * 95, tj)
+    elif K == "verifie":
+        a = ease(t / 0.4); coller(im, carte(DMONT), W / 2, 820 + 60 * (1 - a), 1, a)
+        if t > 0.6: pastille(im, TX["verifie"], (60, 130, 80), W / 2, 1240, t - 0.6)
+    elif K == "fin" and CONFORME:
         c = arrondi(Image.new("RGBA", (900, 640), (255, 255, 255, 255)), 40); d = ImageDraw.Draw(c); lg = logo(520); c.alpha_composite(lg, (190, 80))
         d.text((450, 270), TX["cta"][0], font=inter("InterDisplay-Bold", 62), fill=CHOCO, anchor="mm")
         d.text((450, 350), TX["cta"][1], font=inter("Inter-SemiBold", 44), fill=TERRA, anchor="mm")
