@@ -1,0 +1,124 @@
+{
+ "style": "d",
+ "musique": "pianopop",
+ "avatar": "plans/avatar-{L}-v2.mp4",
+ "cadrage": [
+  0,
+  160,
+  1080,
+  1283
+ ],
+ "nom": "Nathalie",
+ "role": {
+  "fr": "Présentatrice virtuelle · IA",
+  "de": "Virtuelle Moderatorin · KI"
+ },
+ "texte": {
+  "fr": "Nouveau locataire ? Pensez à la formule officielle, si votre canton l'exige. L'avis de fixation reprend les montants du bail, sans ressaisie.",
+  "de": "Neuer Mieter? Denken Sie an das amtliche Formular, falls Ihr Kanton es verlangt. Die Mitteilung übernimmt die Beträge aus dem Vertrag, ohne Neueingabe."
+ },
+ "chiffre": "✓",
+ "chiffre_moment": 0.42,
+ "chiffre_lignes": {
+  "fr": [
+   "3 étapes",
+   "pour l'avis"
+  ],
+  "de": [
+   "3 Schritte",
+   "zur Mitteilung"
+  ]
+ },
+ "pastilles": {
+  "fr": [
+   "1. Bail repris",
+   "2. Formule remplie",
+   "3. Vous signez"
+  ],
+  "de": [
+   "1. Vertrag übernommen",
+   "2. Formular ausgefüllt",
+   "3. Sie unterschreiben"
+  ]
+ },
+ "capture": {
+  "image": "avis-fixation-{L}.png",
+  "zone": [
+   350,
+   330,
+   2050,
+   940
+  ]
+ },
+ "capture_texte": {
+  "fr": [
+   [
+    "Loyer initial, ",
+    "sans ressaisie"
+   ],
+   "Avis de fixation"
+  ],
+  "de": [
+   [
+    "Anfangsmietzins, ",
+    "ohne Neueingabe"
+   ],
+   "Amtliches Formular"
+  ]
+ },
+ "offre": {
+  "fr": [
+   "Avis de fixation",
+   "Gratuit pour 1 location",
+   "Sans limite de durée"
+  ],
+  "de": [
+   "Anfangsmietzins",
+   "Gratis für 1 Vermietung",
+   "Ohne zeitliche Begrenzung"
+  ]
+ },
+ "lien": {
+  "fr": "gestorent.ch",
+  "de": "gestorent.ch/de"
+ },
+ "duree_avatar": 10.0,
+ "duree_fin": 3.5,
+ "pastilles_colonne": true,
+ "sous_titres": {
+  "fr": [
+   "Nouveau locataire ?",
+   "Pensez à la formule officielle,",
+   "si votre canton l'exige",
+   "L'avis de fixation reprend",
+   "les montants du bail,",
+   "sans ressaisie"
+  ],
+  "de": [
+   "Neuer Mieter?",
+   "Denken Sie an das amtliche Formular,",
+   "falls Ihr Kanton es verlangt",
+   "Die Mitteilung übernimmt",
+   "die Beträge aus dem Vertrag,",
+   "ohne Neueingabe"
+  ]
+ },
+ "sous_titres_t": {
+  "fr": [
+   1.2,
+   2.64,
+   3.97,
+   5.74,
+   7.2,
+   8.5
+  ],
+  "de": [
+   1.15,
+   2.2,
+   3.87,
+   5.86,
+   6.97,
+   8.45
+  ]
+ }
+}

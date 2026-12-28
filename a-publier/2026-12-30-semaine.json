@@ -69,7 +69,7 @@
        "le justificatif scanné. Gratuit pour\nune location, sans limite de durée."
       ],
       "captures": [],
-      "media_image": "medias/2026-12-30/gestorent-2026-12-30-fr-v2.png",
+      "media_image": "medias/2026-12-30/gestorent-2026-12-30-fr-v3.png",
       "media_video": "medias/2026-12-30/gestorent-2026-12-30-fr-v4.mp4",
       "texte_tiktok": "Fin d'année : toutes vos garanties de loyer sont-elles à jour ?\n\nNe laissez pas traîner d'attestations volantes pour 2027. Dans Gestorent, chaque bail centralise l'état de la garantie (compte de dépôt ou cautionnement) et son justificatif scanné directement dans votre Drive\n\nCompte de dépôt ou cautionnement : que choisissent vos locataires ?\n\nGratuit pour 1 location, sans limite de durée\nPlusieurs locations ? Essai gratuit de 30 jours, sans carte bancaire\n👉 gestorent.ch\n\nVoix off générée par IA\n\n#GarantieDeLoyer #ProprietaireSuisse #Bailleur #ImmobilierSuisse #GestionLocative"
      },
@@ -119,7 +119,7 @@
        "Nachweis an. Gratis für eine\nVermietung, ohne zeitliche Begrenzung."
       ],
       "captures": [],
-      "media_image": "medias/2026-12-30/gestorent-2026-12-30-de-v2.png",
+      "media_image": "medias/2026-12-30/gestorent-2026-12-30-de-v3.png",
       "media_video": "medias/2026-12-30/gestorent-2026-12-30-de-v4.mp4",
       "texte_tiktok": "Jahresende: Sind alle Mietkautionen sauber dokumentiert?\n\nStarten Sie ohne lose Belege ins Jahr 2027. In Gestorent hält jeder Mietvertrag den Status der Kaution fest und legt den gescannten Nachweis direkt in Ihrem eigenen Drive ab\n\nMietkautionskonto oder Bürgschaft: Was wählen Ihre Mieter?\n\nGratis für 1 Vermietung, ohne zeitliche Begrenzung\nMehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte\n👉 gestorent.ch/de\n\nKI-generierte Stimme\n\n#Mietkaution #VermieterSchweiz #Mietverwaltung #ImmobilienSchweiz #Mietrecht"
      }
@@ -138,7 +138,7 @@
      "fonction_id": "etat_des_lieux_complet",
      "angle": "controle",
      "cta": "CTA_ESSAI_PRO",
-     "style": "choc · house",
+     "style": "choc · flash",
      "voix": "musique seule",
      "ia": false,
      "voix_ia": false,
@@ -160,7 +160,7 @@
        "ENTRÉE ET SORTIE\nCOMPARÉES"
       ],
       "captures": [],
-      "media_video": "medias/2026-12-31/reel/reel-2026-12-31-fr.mp4",
+      "media_video": "medias/2026-12-31/reel/reel-2026-12-31-fr-v2.mp4",
       "texte_tiktok": "Cette rayure sur le parquet, elle était là à l'entrée ? 🔎\n\nDans Gestorent, l'état des lieux intègre les photos pièce par pièce et la signature sur place. L'entrée et la sortie se comparent, pièce par pièce\n\nPhotos ou papier : comment faites-vous vos états des lieux ?\n\nEssai gratuit de 30 jours, sans carte bancaire\nEnsuite Pro : CHF 25.– / mois, jusqu'à 10 locations, sans engagement\n👉 gestorent.ch\n\n#EtatDesLieux #ProprietaireSuisse #Bailleur #ImmobilierSuisse"
      },
      "de": {
@@ -181,7 +181,7 @@
        "EIN- UND AUSZUG\nVERGLICHEN"
       ],
       "captures": [],
-      "media_video": "medias/2026-12-31/reel/reel-2026-12-31-de.mp4",
+      "media_video": "medias/2026-12-31/reel/reel-2026-12-31-de-v2.mp4",
       "texte_tiktok": "Der Kratzer im Parkett: War er beim Einzug schon da? 🔎\n\nIn Gestorent erstellen Sie das Übergabeprotokoll mit Fotos pro Raum und Unterschrift vor Ort. Einzug und Auszug werden verglichen, Raum für Raum\n\nFotos oder Papier: Wie machen Sie Ihre Übergabeprotokolle?\n\n30 Tage gratis testen, ohne Kreditkarte\nDanach Pro: CHF 25.– pro Monat, bis 10 Vermietungen, ohne Mindestlaufzeit\n👉 gestorent.ch/de\n\n#Übergabeprotokoll #VermieterSchweiz #Mietverwaltung #ImmobilienSchweiz"
      }
     }
@@ -217,21 +217,21 @@
       ],
       "voix_off": "Vous êtes propriétaire. Pas comptable. Une erreur dans la répartition, et tout le décompte est à refaire. Maintenant, une application de gestion locative vous aide. Vos décomptes de charges sont listés, avec leur état. La répartition s'affiche avant l'enregistrement, aux millièmes ou au compteur. Vous vérifiez, puis vous enregistrez. Essai gratuit de trente jours, sans carte bancaire. Ensuite, Pro à vingt-cinq francs par mois.",
       "sous_titres": [
-       "Vous êtes propriétaire. Pas comptable.",
-       "Une erreur dans la répartition, et\ntout le décompte est à refaire.",
-       "Maintenant, une application de gestion\nlocative vous aide.",
-       "Vos décomptes de charges sont listés,\navec leur état.",
+       "Vous êtes propriétaire. Pas comptable",
+       "Une erreur dans la répartition, et\ntout le décompte est à refaire",
+       "Maintenant, une application de gestion\nlocative vous aide",
+       "Vos décomptes de charges sont listés,\navec leur état",
        "La répartition s'affiche avant\nl'enregistrement,",
-       "aux millièmes ou au compteur.",
-       "Vous vérifiez, puis vous enregistrez.",
+       "aux millièmes ou au compteur",
+       "Vous vérifiez, puis vous enregistrez",
        "Essai gratuit de trente jours, sans\ncarte bancaire. Ensuite, Pro à vingt-",
-       "cinq francs par mois."
+       "cinq francs par mois"
       ],
       "captures": [
        "decompte.png",
        "decompte-detail.png"
       ],
-      "media_video": "medias/2027-01-01/histoire/histoire-2027-01-01-fr-v2.mp4",
+      "media_video": "medias/2027-01-01/histoire/histoire-2027-01-01-fr-v3.mp4",
       "texte_tiktok": "Nouveau décompte de charges : et si la répartition était fausse ? 📊\n\nFini les erreurs sur Excel. Dans Gestorent, vous contrôlez la répartition aux millièmes ou au compteur avant d'enregistrer\n\nVotre décompte de charges, vous le faites en janvier ou plus tard ?\n\nEssai gratuit de 30 jours, sans carte bancaire\nEnsuite Pro : CHF 25.– / mois, jusqu'à 10 locations, sans engagement\n👉 gestorent.ch\n\nVoix off générée par IA\n\n#DecompteDeCharges #ProprietaireSuisse #Bailleur #ImmobilierSuisse"
      },
      "de": {
@@ -247,21 +247,21 @@
       ],
       "voix_off": "Sie sind Vermieter. Kein Rechenkünstler. Ein Fehler in der Verteilung, und die ganze Abrechnung ist neu zu machen. Heute hilft Ihnen eine App für Vermieter. Ihre Nebenkostenabrechnungen sind aufgelistet, mit ihrem Status. Die Verteilung sehen Sie vor dem Speichern, nach Tausendsteln oder nach Zähler. Sie prüfen und speichern dann. Dreissig Tage gratis testen, ohne Kreditkarte. Danach Pro für fünfundzwanzig Franken pro Monat.",
       "sous_titres": [
-       "Sie sind Vermieter. Kein\nRechenkünstler.",
-       "Ein Fehler in der Verteilung, und die\nganze Abrechnung ist neu zu machen.",
-       "Heute hilft Ihnen eine App für\nVermieter.",
-       "Ihre Nebenkostenabrechnungen sind\naufgelistet, mit ihrem Status.",
+       "Sie sind Vermieter. Kein\nRechenkünstler",
+       "Ein Fehler in der Verteilung, und die\nganze Abrechnung ist neu zu machen",
+       "Heute hilft Ihnen eine App für\nVermieter",
+       "Ihre Nebenkostenabrechnungen sind\naufgelistet, mit ihrem Status",
        "Die Verteilung sehen Sie vor dem\nSpeichern,",
-       "nach Tausendsteln oder nach Zähler.",
-       "Sie prüfen und speichern dann.",
+       "nach Tausendsteln oder nach Zähler",
+       "Sie prüfen und speichern dann",
        "Dreissig Tage gratis testen, ohne\nKreditkarte. Danach Pro für",
-       "fünfundzwanzig Franken pro Monat."
+       "fünfundzwanzig Franken pro Monat"
       ],
       "captures": [
        "decompte.png",
        "decompte-detail.png"
       ],
-      "media_video": "medias/2027-01-01/histoire/histoire-2027-01-01-de-v3.mp4",
+      "media_video": "medias/2027-01-01/histoire/histoire-2027-01-01-de-v4.mp4",
       "texte_tiktok": "Nebenkostenabrechnung: Und wenn die Verteilung falsch ist? 📊\n\nSchluss mit Excel-Fehlern. In Gestorent prüfen Sie die Verteilung nach Tausendsteln oder Zähler vor dem Speichern\n\nMachen Sie Ihre Nebenkostenabrechnung im Januar oder später?\n\n30 Tage gratis testen, ohne Kreditkarte\nDanach Pro: CHF 25.– pro Monat, bis 10 Vermietungen, ohne Mindestlaufzeit\n👉 gestorent.ch/de\n\nKI-generierte Stimme\n\n#Nebenkostenabrechnung #VermieterSchweiz #Mietverwaltung #ImmobilienSchweiz"
      }
     }
@@ -296,14 +296,14 @@
       ],
       "sous_titres": [
        "Tu prépares encore tes QR-factures à\nla main ?",
-       "Plus maintenant : les échéances se\ncréent seules.",
-       "Une facture par locataire, chaque\nmois.",
-       "Je change ça dès le mois prochain,\nalors."
+       "Plus maintenant : les échéances se\ncréent seules",
+       "Une facture par locataire, chaque\nmois",
+       "Je change ça dès le mois prochain,\nalors"
       ],
       "captures": [
        "loyers.png"
       ],
-      "media_video": "medias/2027-01-02/reel/reel-2027-01-02-fr-v3.mp4",
+      "media_video": "medias/2027-01-02/reel/reel-2027-01-02-fr-v4.mp4",
       "texte_tiktok": "Les QR-factures de janvier, encore préparées à la main ?\n\nDans Gestorent, les échéances se créent seules, avec une facture par locataire. Chaque loyer est suivi, mois après mois\n\nVos locataires paient par QR-facture ou par ordre permanent ?\n\nGratuit pour 1 location, sans limite de durée\nPlusieurs locations ? Essai gratuit de 30 jours, sans carte bancaire\n👉 gestorent.ch\n\n#QRFacture #ProprietaireSuisse #Bailleur #ImmobilierSuisse"
      },
      "de": {
@@ -319,14 +319,14 @@
       ],
       "sous_titres": [
        "Machst du deine QR-Rechnungen noch\nvon Hand?",
-       "Nicht mehr: Die Fälligkeiten entstehen\nvon selbst.",
-       "Eine Rechnung pro Mieter, jeden Monat.",
-       "Dann ändere ich das ab nächstem\nMonat."
+       "Nicht mehr: Die Fälligkeiten entstehen\nvon selbst",
+       "Eine Rechnung pro Mieter, jeden Monat",
+       "Dann ändere ich das ab nächstem\nMonat"
       ],
       "captures": [
        "loyers.png"
       ],
-      "media_video": "medias/2027-01-02/reel/reel-2027-01-02-de-v3.mp4",
+      "media_video": "medias/2027-01-02/reel/reel-2027-01-02-de-v4.mp4",
       "texte_tiktok": "Die QR-Rechnungen für Januar, noch von Hand erstellt?\n\nIn Gestorent entstehen die Fälligkeiten von selbst, mit einer Rechnung pro Mieter. Jeder Mietzins wird verfolgt, Monat für Monat\n\nZahlen Ihre Mieter per QR-Rechnung oder per Dauerauftrag?\n\nGratis für 1 Vermietung, ohne zeitliche Begrenzung\nMehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte\n👉 gestorent.ch/de\n\n#QRRechnung #VermieterSchweiz #Vermieter #ImmobilienSchweiz"
      }
     }
@@ -362,15 +362,15 @@
       "sous_titres": [
        "Nouveau locataire ?",
        "Pensez à la formule officielle,",
-       "si votre canton l'exige.",
+       "si votre canton l'exige",
        "L'avis de fixation reprend",
        "les montants du bail,",
-       "sans ressaisie."
+       "sans ressaisie"
       ],
       "captures": [
        "avis-fixation.png"
       ],
-      "media_video": "medias/2027-01-03/histoire/histoire-2027-01-03-fr-v3.mp4",
+      "media_video": "medias/2027-01-03/histoire/histoire-2027-01-03-fr-v4.mp4",
       "texte_tiktok": "Nouveau locataire : votre formule officielle est prête ? 📄\n\nDans Gestorent, l'avis de fixation du loyer initial reprend les montants du bail, sans ressaisie (dans les cantons dont la formule est disponible dans Gestorent). Vous relisez, signez et envoyez vous-même\n\nDans votre canton, cet avis est-il obligatoire ?\n\nGratuit pour 1 location, sans limite de durée\nPlusieurs locations ? Essai gratuit de 30 jours, sans carte bancaire\n👉 gestorent.ch\n\nScène fictive générée par IA\n\n#AvisDeFixation #ProprietaireSuisse #Bailleur #ImmobilierSuisse"
      },
      "de": {
@@ -388,15 +388,15 @@
       "sous_titres": [
        "Neuer Mieter?",
        "Denken Sie an das amtliche Formular,",
-       "falls Ihr Kanton es verlangt.",
+       "falls Ihr Kanton es verlangt",
        "Die Mitteilung übernimmt",
        "die Beträge aus dem Vertrag,",
-       "ohne Neueingabe."
+       "ohne Neueingabe"
       ],
       "captures": [
        "avis-fixation.png"
       ],
-      "media_video": "medias/2027-01-03/histoire/histoire-2027-01-03-de-v3.mp4",
+      "media_video": "medias/2027-01-03/histoire/histoire-2027-01-03-de-v4.mp4",
       "texte_tiktok": "Neuer Mieter: Ist das amtliche Formular bereit? 📄\n\nIn Gestorent übernimmt die Mitteilung des Anfangsmietzinses die Beträge aus dem Vertrag, ohne Neueingabe (in den Kantonen, deren Formular in Gestorent verfügbar ist). Sie prüfen, unterschreiben und versenden selbst\n\nIst das Formular in Ihrem Kanton Pflicht?\n\nGratis für 1 Vermietung, ohne zeitliche Begrenzung\nMehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte\n👉 gestorent.ch/de\n\nFiktive Szene, mit KI erstellt\n\n#Anfangsmietzins #VermieterSchweiz #Mietverwaltung #ImmobilienSchweiz"
      }
     }
@@ -492,12 +492,12 @@
       "voix_off": "Un appartement en Suisse, un autre en France : un loyer en francs, l'autre en euros ? Ici, vos biens en francs et en euros sont réunis au même endroit. Chaque bien garde sa devise. Et un seul tableau, au lieu de deux. Essai gratuit de trente jours, sans carte bancaire. Ensuite, Business à cinquante-neuf francs par mois.",
       "sous_titres": [
        "Un bien en Suisse, un en France :\ndes francs et des euros ?",
-       "Vos biens en francs et en euros,\nau même endroit.",
-       "Chaque bien garde sa devise.",
-       "Et un seul tableau, au lieu de deux."
+       "Vos biens en francs et en euros,\nau même endroit",
+       "Chaque bien garde sa devise",
+       "Et un seul tableau, au lieu de deux"
       ],
       "captures": [],
-      "media_video": "medias/2027-01-05/histoire/histoire-2027-01-05-fr-v2.mp4",
+      "media_video": "medias/2027-01-05/histoire/histoire-2027-01-05-fr-v3.mp4",
       "texte_tiktok": "Un bien en Suisse, un en France : francs et euros ?\n\nDans Gestorent, vos biens en CHF et en EUR sont réunis au même endroit. Chaque bien garde sa devise\n\nVous avez aussi un bien hors de Suisse ?\n\nEssai gratuit de 30 jours, sans carte bancaire\nEnsuite Business : CHF 59.– / mois, 30 locations comprises\n👉 gestorent.ch\n\nScène fictive générée par IA\n\n#ImmobilierEtranger #ProprietaireSuisse #Bailleur #ImmobilierSuisse"
      },
      "de": {
@@ -514,12 +514,12 @@
       "voix_off": "Eine Wohnung hier, eine in Deutschland: Mietzins in Franken und in Euro? Hier sind Ihre Liegenschaften in Franken und in Euro an einem Ort. Jede Liegenschaft behält ihre Währung. Und eine Übersicht statt zwei. Dreissig Tage gratis testen, ohne Kreditkarte. Danach Business für neunundfünfzig Franken pro Monat.",
       "sous_titres": [
        "Hier eine Wohnung, dort eine:\nFranken und Euro?",
-       "Liegenschaften in Franken und Euro,\nan einem Ort.",
-       "Jede Liegenschaft behält\nihre Währung.",
-       "Und eine Übersicht statt zwei."
+       "Liegenschaften in Franken und Euro,\nan einem Ort",
+       "Jede Liegenschaft behält\nihre Währung",
+       "Und eine Übersicht statt zwei"
       ],
       "captures": [],
-      "media_video": "medias/2027-01-05/histoire/histoire-2027-01-05-de-v2.mp4",
+      "media_video": "medias/2027-01-05/histoire/histoire-2027-01-05-de-v3.mp4",
       "texte_tiktok": "Eine Wohnung hier, eine in Deutschland: Franken und Euro?\n\nIn Gestorent sind Ihre Liegenschaften in CHF und in EUR an einem Ort. Jede Liegenschaft behält ihre Währung\n\nHaben Sie auch eine Liegenschaft ausserhalb der Schweiz?\n\n30 Tage gratis testen, ohne Kreditkarte\nDanach Business: CHF 59.– pro Monat, 30 Vermietungen inklusive\n👉 gestorent.ch/de\n\nFiktive Szene, mit KI erstellt\n\n#ImmobilienImAusland #VermieterSchweiz #Vermieter #ImmobilienSchweiz"
      }
     }
