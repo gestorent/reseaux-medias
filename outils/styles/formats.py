@@ -6,7 +6,7 @@ Chemins relatifs : par rapport au dossier du JSON ; captures : /mnt/project-file
 import json, math, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import essais2 as E
-from essais2 import W, H, FPS, CHOCO, CREME, TERRA, TERRA_C, inter, serif, ease, pop, coller, mixte, chip, cadre, badge_nom, fond_grille, capture, lecteur, parole, sous_titre, arrondi, tl
+from essais2 import W, H, FPS, CHOCO, CREME, TERRA, TERRA_C, inter, serif, ease, pop, coller, mixte, chip, cadre, badge_nom, fond_grille, capture, lecteur, parole, sous_titre, sans_point, arrondi, tl
 from PIL import Image, ImageDraw, ImageFont
 
 FJ, L, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
@@ -94,7 +94,7 @@ def style_d():
 def style_g():
     BG = (248, 244, 238); GRIS = (234, 228, 220); C = J["capture"]
     cap = capture(C["image"].replace("{L}", L), tuple(tx(C["zone"])), C.get("largeur", 680)); fm = inter("Inter-Medium", 46)
-    msgs = [(m["t"], m["cote"], tx(m["texte"]) if "texte" in m else m["type"].upper()) for m in J["messages"]]
+    msgs = [(m["t"], m["cote"], sans_point(tx(m["texte"])) if "texte" in m else m["type"].upper()) for m in J["messages"]]
     def bulle(txt, cote):
         if txt == "CAPTURE": return arrondi(cap, 30)
         lignes, cur = [], ""

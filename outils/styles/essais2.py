@@ -88,7 +88,10 @@ def parole(f):
     ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", out)]; starts = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", out)]
     deb = ends[0] if ends and (not starts or starts[0] < 0.2) else 0.2
     fin = [s for s in starts if s > deb + 1]; return deb, (fin[-1] if fin else 7.6)
+def sans_point(s):  # 02 § 2.5 : pas de point au bout d'un texte affiché (« … » reste)
+    return s[:-1] if s.endswith(".") and not s.endswith("..") else s
 def sous_titre(im, txt, y=1800):
+    txt = sans_point(txt)
     f = inter("InterDisplay-Bold", 46); w = tl(txt, f); d = ImageDraw.Draw(im)
     d.rounded_rectangle((W / 2 - w / 2 - 26, y - 14, W / 2 + w / 2 + 26, y + 62), 20, fill=(0, 0, 0, 150)); d.text((W / 2 - w / 2, y), txt, font=f, fill="white")
 
@@ -208,7 +211,7 @@ def essai_f():
                 y += 68
             if t > finp:
                 tt = t - finp; d.text((90, y + 30), "Gestorent", font=inter("Inter-SemiBold", 30), fill=TERRA)
-                if tt > 0.2: d.text((90, y + 75), "Gratuit pour 1 location, sans limite de durée.", font=fl, fill=CHOCO)
+                if tt > 0.2: d.text((90, y + 75), "Gratuit pour 1 location, sans limite de durée", font=fl, fill=CHOCO)
             yield im
         offre = [("Gratuit pour 1 location", inter("InterDisplay-Black", 82), CHOCO), ("sans limite de durée", inter("InterDisplay-Bold", 58), TERRA)]
         for i in range(int(2.6 * FPS)): yield fin_carte(i / FPS, offre, CREME)

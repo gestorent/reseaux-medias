@@ -61,7 +61,7 @@ Chaque post, chaque format, chaque langue. Un seul point raté = À CORRIGER.
 | 1 | **Offre juste** | CTA = celui de la fonction (`01`), bloc copié tel quel, « sans carte » jamais avec le gratuit ni un prix | Le visuel, l'écran final et la voix disent la même offre que le texte |
 | 2 | **Fonction réelle** | Mots interdits par fonction (`reçu`, `se connecte`, `bail se crée`…), fonction « bientôt » refusée | Rien n'est promis au-delà de `01 › dire` ; pas de sur-promesse implicite (langue des courriers, automatisme) |
 | 3 | **Clause légale** | Clause des cantons + « relisez, signez et envoyez vous-même » si formule officielle | Aucune promesse juridique sous une autre forme |
-| 4 | **Lexique et langue** | Lexique `02` § 2.3 (FR et DE), `ß`, `Miete`, unité « location / Vermietung » | Orthographe, DE adapté et naturel, accroche concrète, ton (pas de superlatif ni de « ! ») |
+| 4 | **Lexique et langue** | Lexique `02` § 2.3 (FR et DE), `ß`, `Miete`, unité « location / Vermietung », pas de point au bout des lignes (`02` § 2.5) | Orthographe, DE adapté et naturel, accroche concrète, ton (pas de superlatif ni de « ! ») |
 | 5 | **Portée** | Titre YouTube ≤ 60 + « \| Gestorent », titre TikTok, 3–5 hashtags, ≤ 2 émojis, lien, fiche Google | Mot-clé dans les 2 premières lignes ; alt fidèle au média final ; tags alignés |
 | 6 | **Image et captures** | Fichiers de capture autorisés ; 1080×1350 / 1080×1920 | Capture lisible (≥ 85 % de largeur, gros plan), dans la bonne langue, sans « (fictif) » ni « Lecture seule » ; aucune interface IA ; logo net ; bouton terracotta final |
 | 7 | **Vidéo et son** | Durée par format ; « Avec Gestorent » 1 fois ; sous-titres ≤ 38 car. × 2 lignes ; script de voix (P.P.E., chiffres en lettres, nom réservé à Vivienne) | Écouter : prononciation, rythme, pauses, fin claire ; écrans synchrones avec la voix ; aucun artefact IA (selfie, logo fantôme, vapeur, flash noir) ; mention IA à l'écran |
@@ -73,9 +73,9 @@ Verdict écrit en tête : **CONFORME** ou **À CORRIGER — point n° X : …**,
 
 ## C. Aide-mémoire pour retoucher un post à la main
 
-Avant d'envoyer une retouche, relis ces 12 lignes.
+Avant d'envoyer une retouche, relis ces 13 lignes.
 
-1. **L'offre se copie, elle ne s'écrit pas** : prends le bloc `cta` de la fonction dans `01`, 2 lignes, tel quel.
+1. **L'offre se copie, elle ne s'écrit pas** : prends le bloc `cta` de la fonction dans `01`, 2 lignes, tel quel, sans point au bout.
 2. **« Sans carte bancaire »** : seulement dans la phrase de l'essai, jamais sur la ligne du gratuit ni d'un prix.
 3. **Gratuit à vie ≠ essai** : jamais « Testez » ou « Essayez » à côté de « sans limite de durée ».
 4. **On compte des locations** : « 1 location », « 1 Vermietung ». Jamais bien, logement, Objekt, Mietobjekt.
@@ -86,4 +86,5 @@ Avant d'envoyer une retouche, relis ces 12 lignes.
 9. **Mots exacts de l'app** : « Payé / À payer » ; « prépare un fichier pour Banana et Crésus » ; « le candidat retenu devient locataire, sans ressaisie ».
 10. **Allemand** : ss, Mietzins, Vermietung, Mietzinsbelastung, Treuhänder.
 11. **Compte** : 2 émojis, 3 à 5 hashtags dans la langue du post, titre YouTube ≤ 60 avec « | Gestorent », lien gestorent.ch ou gestorent.ch/de.
-12. **Relance l'audit** sur le texte retouché avant de dire OK.
+12. **Pas de point au bout** d'une ligne, d'un paragraphe ou d'un sous-titre ; il reste entre deux phrases, « ? » et « ! » restent.
+13. **Relance l'audit** sur le texte retouché avant de dire OK.
