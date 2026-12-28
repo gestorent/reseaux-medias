@@ -482,6 +482,14 @@
       "angle": "controle",
       "style": "choc · flash",
       "voix": "musique seule"
+    },
+    {
+      "date": "2027-01-01",
+      "format": "histoire",
+      "fonction_id": "decomptes_charges",
+      "angle": "erreur",
+      "style": "H présentation · doux",
+      "voix": "Gemini Charon"
     }
   ],
   "publications": [
