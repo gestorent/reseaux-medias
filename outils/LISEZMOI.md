@@ -34,13 +34,15 @@ Toujours par `reseaux-medias/outils/lancer.sh`, qui pose les chemins et lit les 
 | Commande | Ce qu'elle fait | Coût |
 |---|---|---|
 | `lancer.sh voix <texte.txt> <sortie.mp3> [--langue de] [--voix xx-YY-NomNeural]` | Voix Azure (Vivienne par défaut, phonème « Gestorent ») | quota Azure |
-| `lancer.sh tts --voix Charon --sortie x.wav --texte "…"` | Autre voix (Gemini TTS) ; ne jamais mettre de consigne de style, elle est lue à voix haute | centimes |
+| `lancer.sh tts --voix Charon --langue fr --sortie x.wav --texte "…"` | Autre voix (Gemini TTS) ; ne jamais mettre de consigne de style, elle est lue à voix haute | centimes |
 | `lancer.sh omni portrait --prompt "…" --sortie ref.png` | Portrait de référence d'un personnage | centimes |
 | `lancer.sh omni plans --histoire histoire.json --dossier plans/ [--ids p2]` | Plans vidéo IA d'une histoire (une reprise au plus par plan) | ~USD 0.10 par seconde |
 | `lancer.sh histoire <histoire.json> <fr\|de> <plans/> <voix/> <captures/> <sortie.mp4>` | Montage d'une histoire (voix `<id>-<langue>.mp3` et `fin-<langue>.mp3`) | gratuit |
 | `lancer.sh reel <reel.json> <fr\|de> <captures/> <sortie.mp4>` | Reel percutant, musique synthétisée (champ `musique`) | gratuit |
 | `lancer.sh formats <format.json> <fr\|de> <sortie.mp4>` | Styles D (avatar) et G (messagerie) | gratuit |
 | `lancer.sh presentation <dossier-voix> <sortie.mp4> <general\|baux>` | Style H (voix `v1.wav` … `vN.wav`) | gratuit |
+
+Prononciation : on écrit toujours l'orthographe affichée (« Business ») dans le script, l'écran et les sous-titres. `outils/voix/prononciation.json` donne, par langue, la graphie envoyée à la voix (« Bizness » en FR, « Bizzness » en DE) ; `voix` et `tts` l'appliquent seuls. `tts … --essai` montre le texte envoyé, sans rien générer.
 
 Les crédits Google sont prépayés, sans recharge automatique : si l'API refuse pour solde vide, prévenir Gabriel, ne jamais acheter soi-même. Google renvoie 429 au-delà de ~3 histoires en parallèle ; 2 montages en parallèle au plus.
 
