@@ -246,7 +246,7 @@ Selon le format :
 | Banana (DE) | `Banana Buchhaltung` |
 | gestorent.ch | `gestorent point c h` / `gestorent punkt c h` (Vivienne seulement) |
 | LTV | `L.T.V.` |
-| Gestorent | rester sur « Gestorent » ; g doux partout (« Jéstorent », comme dans « gestion »). L'outil envoie FR `Jéstorent` · DE `Schestorent` ; Vivienne garde son phonème, qui dit déjà ce g doux |
+| Gestorent | rester sur « Gestorent » ; g doux partout (« Jéstorent », comme dans « gestion »). L'outil envoie FR `Jéstorènte` · DE `Schestorent` (« -ent » seul se lit « an ») ; Vivienne garde son phonème, qui dit déjà ce g doux |
 | Business | rester sur « Business » ; l'outil envoie FR `Bizness` · DE `Bizzness` |
 
 - Une phrase = une idée. **Micro-pause de 0,3 s** entre les phrases ; articuler (« rattachée », « trente »).
