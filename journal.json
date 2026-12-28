@@ -514,6 +514,14 @@
       "angle": "controle",
       "style": "choc · flash",
       "voix": "musique seule"
+    },
+    {
+      "date": "2027-01-05",
+      "format": "histoire",
+      "fonction_id": "multi_devises",
+      "angle": "question",
+      "style": "histoire IA",
+      "voix": "Gemini Aoede"
     }
   ],
   "publications": [
