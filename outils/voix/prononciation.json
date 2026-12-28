@@ -1,4 +1,4 @@
 {
- "fr": { "Business": "Bizness" },
- "de": { "Business": "Bizzness" }
+ "fr": { "Business": "Bizness", "Gestorent": "Jéstorent", "gestorent": "jéstorent" },
+ "de": { "Business": "Bizzness", "Gestorent": "Schestorent", "gestorent": "schestorent" }
 }

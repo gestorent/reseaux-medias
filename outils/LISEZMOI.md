@@ -42,7 +42,7 @@ Toujours par `reseaux-medias/outils/lancer.sh`, qui pose les chemins et lit les 
 | `lancer.sh formats <format.json> <fr\|de> <sortie.mp4>` | Styles D (avatar) et G (messagerie) | gratuit |
 | `lancer.sh presentation <dossier-voix> <sortie.mp4> <general\|baux>` | Style H (voix `v1.wav` … `vN.wav`) | gratuit |
 
-Prononciation : on écrit toujours l'orthographe affichée (« Business ») dans le script, l'écran et les sous-titres. `outils/voix/prononciation.json` donne, par langue, la graphie envoyée à la voix (« Bizness » en FR, « Bizzness » en DE) ; `voix` et `tts` l'appliquent seuls. `tts … --essai` montre le texte envoyé, sans rien générer.
+Prononciation : on écrit toujours l'orthographe affichée (« Business ») dans le script, l'écran et les sous-titres. `outils/voix/prononciation.json` donne, par langue, la graphie envoyée à la voix (« Bizness » en FR, « Bizzness » en DE ; « Jéstorent » / « Schestorent » pour Gestorent, que Vivienne dit par son phonème) ; `voix` et `tts` l'appliquent seuls. `tts … --essai` montre le texte envoyé, sans rien générer.
 
 Les crédits Google sont prépayés, sans recharge automatique : si l'API refuse pour solde vide, prévenir Gabriel, ne jamais acheter soi-même. Google renvoie 429 au-delà de ~3 histoires en parallèle ; 2 montages en parallèle au plus.
 

@@ -161,13 +161,14 @@ export function construireSsml(texte, options = {}) {
     throw new Error("Débit refusé : un pourcentage signé, ex. -3%.");
   }
 
-  const corps = baliserMarque(
-    baliserPrononciation(
+  // La marque d'abord : son phonème (g doux) prime sur la graphie du dictionnaire, prévue pour les autres voix.
+  const corps = baliserPrononciation(
+    baliserMarque(
       segmenter(texte)
         .map((segment) => ("balise" in segment ? segment.balise : echapper(segment.texte)))
         .join(""),
-      langue,
     ),
+    langue,
   );
 
   return (
