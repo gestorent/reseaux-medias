@@ -39,6 +39,7 @@ Toujours par `reseaux-medias/outils/lancer.sh`, qui pose les chemins et lit les 
 | `lancer.sh omni plans --histoire histoire.json --dossier plans/ [--ids p2]` | Plans vidéo IA d'une histoire (une reprise au plus par plan) | ~USD 0.10 par seconde |
 | `lancer.sh histoire <histoire.json> <fr\|de> <plans/> <voix/> <captures/> <sortie.mp4>` | Montage d'une histoire (voix `<id>-<langue>.mp3` et `fin-<langue>.mp3`) | gratuit |
 | `lancer.sh reel <reel.json> <fr\|de> <captures/> <sortie.mp4>` | Reel percutant, musique synthétisée (champ `musique`) | gratuit |
+| `lancer.sh musique <creer\|mixer\|remplacer> …` | Ambiances `flash` (Reels sans voix), `serenite` (voix off), `confiance` (fonctions clés) ; aussi utilisables dans le champ `musique` des JSON | gratuit |
 | `lancer.sh formats <format.json> <fr\|de> <sortie.mp4>` | Styles D (avatar) et G (messagerie) | gratuit |
 | `lancer.sh presentation <dossier-voix> <sortie.mp4> <general\|baux>` | Style H (voix `v1.wav` … `vN.wav`) | gratuit |
 

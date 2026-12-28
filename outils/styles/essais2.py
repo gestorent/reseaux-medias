@@ -273,6 +273,11 @@ def rendre(gen, total, musique, coupes, voix, OUT, langue="fr"):
                            "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", muet], stdin=subprocess.PIPE)
     for im in gen: ff.stdin.write(im.convert("RGB").tobytes())
     ff.stdin.close(); ff.wait()
+    if musique in ("flash", "serenite", "confiance"):  # ambiances A, B, C : baisse automatique sous la voix
+        sys.path.insert(0, os.path.join(ICI, "..", "musique")); import ambiances as AMB
+        va = AMB.variante_de([musique, coupes, total])
+        AMB.poser(muet, AMB.mixer(musique, voix, total, coupes, va, max_voix=8) if voix else AMB.creer(musique, total, coupes, va), OUT)
+        print(OUT, f"{total:.1f} s"); return
     sc = [{"type": "choc", "d": b - a, "fond": "choco", "lignes": {"fr": ["."], "de": ["."]}, "logo": False} for a, b in zip(coupes, coupes[1:] + [total])]
     json.dump({"scenes": sc, "musique": musique}, open(f"{tmp}/m.json", "w"))
     subprocess.run([sys.executable, os.path.join(ICI, "..", "reels", "reel.py"), f"{tmp}/m.json", "fr", CAP, f"{tmp}/m.mp4"], check=True, capture_output=True)

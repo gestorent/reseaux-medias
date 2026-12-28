@@ -212,7 +212,7 @@ def souffle(d=0.35):
 def basse(freq, d):
     tt = np.arange(int(d * SR)) / SR; s = np.sign(np.sin(2 * np.pi * freq * tt)) * 0.5 + np.sin(2 * np.pi * freq * tt)
     s = np.convolve(s, np.ones(30) / 30, "same"); return 0.16 * s * np.exp(-tt * 3)
-# ---- styles musicaux : un par Reel (champ "musique" du JSON) ----
+# ---- styles musicaux : un par Reel (champ "musique" du JSON) ; "flash", "serenite", "confiance" viennent de ../musique ----
 def mf(m): return 440 * 2 ** ((m - 69) / 12)
 def env(n, dec, att=0.003):
     tt = np.arange(n) / SR; e = np.exp(-tt * dec); k = int(att * SR); e[:k] *= np.linspace(0, 1, k); return e
@@ -268,7 +268,12 @@ def bassesaw(f, d):
     n = int(d * SR); return 0.2 * lp(saw(f, n), 0.08) * env(n, 4)
 def motif(p): return [i for i, c in enumerate(p) if c == "x"]
 
-style = R.get("musique", "house"); BPM = {"house": 124, "synthwave": 100, "trap": 140, "funk": 106, "techno": 130, "pianopop": 118, "doux": 84}
+style = R.get("musique", "house")
+if style in ("flash", "serenite", "confiance"):  # ambiances A, B, C (outils/musique/ambiances.py)
+    sys.path.insert(0, os.path.join(ICI, "..", "musique")); import ambiances as AMB
+    AMB.poser(muet, AMB.creer(style, n / FPS, coupes, R.get("variante", AMB.variante_de(R["scenes"]))), OUT)
+    print(OUT, f"{total:.1f} s"); sys.exit()
+BPM = {"house": 124, "synthwave": 100, "trap": 140, "funk": 106, "techno": 130, "pianopop": 118, "doux": 84}
 bpm = R.get("bpm", BPM.get(style, 124)); beat = 60 / bpm; st = beat / 4; mesure = 16 * st
 nb = int(math.ceil(total / mesure)) + 1
 for m in range(nb):

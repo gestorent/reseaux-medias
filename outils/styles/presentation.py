@@ -262,6 +262,10 @@ def rendre(gen, total, musique, coupes, voix, OUT):
     ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", muet], stdin=subprocess.PIPE)
     for im in gen: ff.stdin.write(im.convert("RGB").tobytes())
     ff.stdin.close(); ff.wait()
+    if musique in ("flash", "serenite", "confiance"):  # ambiances A, B, C : baisse automatique sous la voix
+        sys.path.insert(0, os.path.join(E.ICI, "..", "musique")); import ambiances as AMB
+        AMB.poser(muet, AMB.mixer(musique, voix, total, coupes, AMB.variante_de([musique, total])), OUT)
+        print(OUT, f"{total:.1f} s"); return
     sc = [{"type": "choc", "d": b - a, "fond": "choco", "lignes": {"fr": ["."]}, "logo": False} for a, b in zip(coupes, coupes[1:] + [total])]
     json.dump({"scenes": sc, "musique": musique, "impacts": False}, open(f"{tmp2}/m.json", "w"))
     subprocess.run([sys.executable, os.path.join(E.ICI, "..", "reels", "reel.py"), f"{tmp2}/m.json", "fr", CAP, f"{tmp2}/m.mp4"], check=True, capture_output=True)

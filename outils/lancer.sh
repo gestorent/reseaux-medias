@@ -1,7 +1,7 @@
 #!/bin/bash
 # Lance un outil des réseaux depuis le dossier des réseaux du Mac, sans dépendre du dépôt de l'app.
 # Usage : outils/lancer.sh <outil> [arguments]
-#   outil = voix | tts | omni | histoire | reel | formats | presentation | essais | essais2
+#   outil = voix | tts | omni | histoire | reel | musique | formats | presentation | essais | essais2
 # Dossier attendu (RESEAUX, par défaut le dossier qui contient le clone reseaux-medias) :
 #   RESEAUX/.env        clés (AZURE_SPEECH_KEY, AZURE_SPEECH_REGION, GEMINI_API_KEY), droits 600, jamais affichées
 #   RESEAUX/.venv       Python avec Pillow et numpy (outils/installer.sh)
@@ -20,9 +20,10 @@ case "$outil" in
   omni)         sub="$1"; shift; exec "$PY" "$OUTILS/histoires/omni.py" "$sub" --env "$ENV" "$@" ;;
   histoire)     exec "$PY" "$OUTILS/histoires/montage-histoire.py" "$@" ;;
   reel)         exec "$PY" "$OUTILS/reels/reel.py" "$@" ;;
+  musique)      exec "$PY" "$OUTILS/musique/ambiances.py" "$@" ;;
   formats)      exec "$PY" "$OUTILS/styles/formats.py" "$@" ;;
   presentation) exec "$PY" "$OUTILS/styles/presentation.py" "$@" ;;
   essais)       exec "$PY" "$OUTILS/styles/essais.py" "$@" ;;
   essais2)      exec "$PY" "$OUTILS/styles/essais2.py" "$@" ;;
-  *) echo "Usage : outils/lancer.sh <voix|tts|omni|histoire|reel|formats|presentation|essais|essais2> [arguments]" >&2; exit 2 ;;
+  *) echo "Usage : outils/lancer.sh <voix|tts|omni|histoire|reel|musique|formats|presentation|essais|essais2> [arguments]" >&2; exit 2 ;;
 esac
