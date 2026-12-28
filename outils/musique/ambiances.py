@@ -147,27 +147,23 @@ def serenite(total, coupes, v):
     return p.rendu(2.2, 3500)
 
 def confiance(total, coupes, v):
-    p = Piste(total, 31 + v); ton = TONS["confiance"][v]; suite = SUITES[v]; m, deb = mesures(total, 100); st = m / 16
+    """Arpège feutré en croches liées, basse ronde, pouls à peine marqué ; ni percussion ni aigu."""
+    p = Piste(total, 31 + v); ton = TONS["confiance"][v]; suite = SUITES[v]; m, deb = mesures(total, 100); cr = m / 8
     for k, t0 in enumerate(deb):
         dernier = k == len(deb) - 1; deg, ch = suite[0] if dernier else suite[k % 4]; d = total - t0 if dernier else m
-        notes = placer([ton + deg + i for i in ch], 64, 81); fond = placer([ton + deg], 38, 49)[0]
-        p.add(nappe([mf(x) for x in notes[:4]], d + 0.6), t0, 0.05, 0, 0.35)
-        for i, g, l in ((0, 0.17, 5), (6, 0.10, 2), (8, 0.14, 5), (14, 0.09, 2)):
-            if t0 + i * st < total - 1.0 and not (dernier and i): p.add(basse(mf(fond), l * st), t0 + i * st, g, 0, 0.03)
+        notes = placer([ton + deg + i for i in ch], 58, 75); fond = placer([ton + deg], 38, 49)[0]
+        p.add(nappe([mf(x) for x in notes[:4]], d + 0.6), t0, 0.12, 0, 0.35)
+        for i, x in enumerate(notes): p.add(rhodes(mf(x), min(d + 0.5, 4.5), 0.10, 0.5, 0.5, 0.04), t0 + 0.004 * i, 0.055, (i - 2) * 0.2, 0.35)
+        for i, g in ((0, 0.13), (4, 0.10)):
+            if not (dernier and i): p.add(basse(mf(fond), 1.15), t0 + i * cr, g, 0, 0.03); p.add(pouls(50, 15, 12), t0 + i * cr, 0.07, 0, 0.03)
         ordre = [0, 2, 3, 4, 2, 3, 1, 2] if v % 2 == 0 else [0, 1, 2, 4, 3, 2, 1, 3]
-        for i in range(0, min(16, int((total - t0) / st)) if not dernier else 9):
-            if i % 2 and (i + k) % 4 != 3: continue
-            p.add(pluck(mf(notes[ordre[(i // 2 + k) % 8] % len(notes)]), 0.7, 0.75), t0 + i * st, (0.24 if i % 4 == 0 else 0.17) * (1 - 0.06 * i if dernier else 1), 0.4 * np.sin(i * 0.9), 0.4)
-        if dernier:
-            for i, x in enumerate(notes): p.add(rhodes(mf(x), 3.0), t0 + 0.012 * i, 0.07, (i - 2) * 0.2, 0.5)
-            p.add(pouls(), t0, 0.22); continue
-        for i in (0, 8): p.add(pouls(), t0 + i * st, 0.16, 0, 0.03)
-        for i in (4, 12): p.add(bois(1000), t0 + i * st, 0.06, 0.1, 0.4)
-        for i in range(2, 16, 4): p.add(grain(p.rng, 0.05), t0 + i * st, 0.028, -0.25, 0.1)
+        for i in range(5 if dernier else 8):
+            x = mf(notes[ordre[(i + k) % 8] % len(notes)]); g = (0.15 if i % 2 == 0 else 0.11) * (1 - 0.12 * i if dernier else 1); g_d = 0.35 * np.sin(i * 1.8)
+            p.add(piano_feutre(x, 1.5, 0.4, 0.8, 0.025), t0 + i * cr, g, g_d, 0.4); p.add(rhodes(x, 1.2, 0.08, 0.4, 1.5, 0.03), t0 + i * cr, 0.4 * g, g_d, 0.4)
     for c in coupes[1:]:  # repère discret aux changements d'écran, accordé à l'harmonie du moment
         k = max(i for i, t0 in enumerate(deb) if t0 <= c + 1e-6); deg, ch = suite[0] if k == len(deb) - 1 else suite[k % 4]
-        for x in placer([ton + deg + i for i in ch[:3]], 72, 84): p.add(cloche(mf(x)), c, 0.035, 0, 0.6)
-    return p.rendu(1.5, 5500)
+        for x in placer([ton + deg + i for i in ch[:3]], 65, 77): p.add(piano_feutre(mf(x), 2.4, 0.5, 0.5, 0.03), c, 0.06, 0, 0.5)
+    return np.stack([filtre(c, haut=2500, ordre=3) for c in p.rendu(1.8, 2500)])
 
 # ---------- niveaux ----------
 def ecrire(a, f):
