@@ -62,10 +62,12 @@ DECLENCHEUR_FORMULE = {
     "fr": r"formule officielle|avis de fixation|avis de hausse|hausse de loyer|avis de majoration|congé sur formule",
     "de": r"amtliche[nms]? Formular|Anfangsmietzins|Mietzinserhöhung|Mitteilung des Anfangs|Kündigungsformular",
 }
-MENTION_IA = {"fr": "Scène fictive générée par IA.", "de": "Fiktive Szene, mit KI erstellt."}
-MENTION_VOIX_IA = {"fr": "Voix off générée par IA.", "de": "KI-generierte Stimme."}
+MENTION_IA = {"fr": "Scène fictive générée par IA", "de": "Fiktive Szene, mit KI erstellt"}
+MENTION_VOIX_IA = {"fr": "Voix off générée par IA", "de": "KI-generierte Stimme"}
 VOIX_NOM_AUTORISEE = "vivienne"
 EMOJI = re.compile("[\U0001F300-\U0001FAFF\U00002600-\U000027BF\U0001F000-\U0001F2FF⭐⬆↔-⇿]")
+# Point au bout d'une ligne (02 § 2.5) ; « … », « ... », « etc. » et les sigles (P.P.E.) passent.
+POINT_FINAL = re.compile(r"(?<!\.)(?<!\betc)(?<!\b\w)\.[\s»\"”)]*$")
 HASHTAG = re.compile(r"(?<![\w/])#(\w+)")
 
 
@@ -147,6 +149,17 @@ def controle_lexique(r: Rapport, ou: str, champ: str, texte: str, langue: str, f
                 msg = f"{champ} : « {m.group(0)} » interdit ({regle['raison']})"
                 (r.bloque if regle["niveau"] == "bloquant" else r.alerte)(ou, msg)
                 break
+
+
+def controle_point_final(r: Rapport, ou: str, f: dict):
+    """02 § 2.5 : jamais de point au bout d'une ligne affichée. La voix off garde les siens."""
+    affiches = [(c, f.get(c)) for c in ("texte", "texte_tiktok", "texte_image", "titre_youtube", "titre_tiktok", "alt")]
+    affiches += [(f"écran {i}", "\n".join(str(v) for v in e.values())) for i, e in enumerate(f.get("ecrans", []), 1)]
+    affiches += [(f"sous-titre {i}", str(st)) for i, st in enumerate(f.get("sous_titres", []), 1)]
+    for champ, valeur in affiches:
+        for l in re.split(r"\n|<br\s*/?>", norm(valeur or "")):
+            if POINT_FINAL.search(l):
+                (r.alerte if champ == "alt" else r.bloque)(ou, f"{champ} : point au bout de la ligne « …{l.strip()[-40:]} »")
 
 
 def controle_cta(r: Rapport, ou: str, texte: str, langue: str, code: str, verite: dict):
@@ -485,6 +498,7 @@ def auditer_lot(chemin: Path, sans_medias: bool) -> int:
                     controle_lexique(r, ou, f"écran {i}", " ".join(str(v) for v in e.values()), langue, fid, lexique)
                 for i, st in enumerate(f.get("sous_titres", []), 1):
                     controle_lexique(r, ou, f"sous-titre {i}", str(st), langue, fid, lexique)
+                controle_point_final(r, ou, f)
                 controle_portee(r, ou, f, langue, fmt)
                 controle_formule(r, ou, f, langue, bool(fonction.get("mention_legale")))
                 controle_ecrans(r, ou, f, langue)

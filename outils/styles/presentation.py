@@ -71,26 +71,26 @@ PROG = sys.argv[3] if len(sys.argv) > 3 else "general"
 L = sys.argv[4] if len(sys.argv) > 4 else "fr"  # le DE n'existe que pour « baux » (programme baux-de)
 if L == "de": PROG = PROG + "-de"
 SEQ = [k for k, _ in PROGRAMMES[PROG]]; PHRASES = [p for _, p in PROGRAMMES[PROG]]; NP = len(SEQ)
-TX = {"fr": {"vous": "Vous êtes", "proprio": "propriétaire.", "main": "à la main", "slogan": "La gestion locative en Suisse",
+TX = {"fr": {"vous": "Vous êtes", "proprio": "propriétaire", "main": "à la main", "slogan": "La gestion locative en Suisse",
              "ia": "IA suisse · lu et rempli", "valide": "✓ Vous validez", "suite": ["QR-factures", "Rappels", "Décompte de charges"],
              "loc": "Une location", "gratuit": "gratuite", "duree": "sans limite de durée", "etape": "Étape 1 sur 3",
              "justifie": "Hausse calculée", "formules": ["Avis de fixation", "Avis de hausse", "Résiliation"],
              "envoyez": "✓ Vous vérifiez et envoyez", "essai": "Essayez gratuitement", "mention": "Voix off générée par IA"},
-      "de": {"vous": "Sie sind", "proprio": "Vermieter.", "main": "von Hand", "slogan": "Die Schweizer App für Vermieter",
+      "de": {"vous": "Sie sind", "proprio": "Vermieter", "main": "von Hand", "slogan": "Die Schweizer App für Vermieter",
              "ia": "Schweizer KI · gelesen und ausgefüllt", "valide": "✓ Sie bestätigen", "suite": ["QR-Rechnungen", "Mahnungen", "Nebenkostenabrechnung"],
              "loc": "Eine Vermietung", "gratuit": "gratis", "duree": "ohne zeitliche Begrenzung", "etape": "Schritt 1 von 3",
              "justifie": "Erhöhung berechnet", "formules": ["Anfangsmietzins", "Mietzinserhöhung", "Kündigung"],
              "envoyez": "✓ Sie prüfen und versenden", "essai": "Kostenlos testen", "mention": "Sprecherstimme mit KI erzeugt"}}[L]
 if PROG.startswith("bailpdf"):
     TX.update({"fr": {"pdf": ["Habitation", "Locaux commerciaux", "Conditions générales"], "relis": "✓ Vous relisez, signez et envoyez",
-                      "cta": ["Gratuit pour 1 location", "Sans limite de durée"], "lien": "gestorent.ch", "mention": "Voix off générée par IA."},
+                      "cta": ["Gratuit pour 1 location", "Sans limite de durée"], "lien": "gestorent.ch", "mention": "Voix off générée par IA"},
                "de": {"pdf": ["Wohnung", "Geschäftsraum", "Allgemeine Bedingungen"], "relis": "✓ Sie lesen, unterschreiben, versenden",
-                      "cta": ["Gratis für 1 Vermietung", "Ohne zeitliche Begrenzung"], "lien": "gestorent.ch/de", "mention": "KI-generierte Stimme."}}[L])
+                      "cta": ["Gratis für 1 Vermietung", "Ohne zeitliche Begrenzung"], "lien": "gestorent.ch/de", "mention": "KI-generierte Stimme"}}[L])
 if PROG.startswith("decomptes"):
     TX.update({"fr": {"proprio": "propriétaire", "rep": ["Millièmes", "Compteur", "Avant l'enregistrement"], "verifie": "✓ Vous vérifiez, puis enregistrez",
-                      "cta": ["Essai gratuit de 30 jours", "Ensuite Pro : CHF 25.– / mois"], "lien": "gestorent.ch", "mention": "Voix off générée par IA."},
+                      "cta": ["Essai gratuit de 30 jours", "Ensuite Pro : CHF 25.– / mois"], "lien": "gestorent.ch", "mention": "Voix off générée par IA"},
                "de": {"proprio": "Vermieter", "rep": ["Tausendstel", "Zähler", "Vor dem Speichern"], "verifie": "✓ Sie prüfen, dann speichern",
-                      "cta": ["30 Tage gratis testen", "Danach Pro: CHF 25.– pro Monat"], "lien": "gestorent.ch/de", "mention": "KI-generierte Stimme."}}[L])
+                      "cta": ["30 Tage gratis testen", "Danach Pro: CHF 25.– pro Monat"], "lien": "gestorent.ch/de", "mention": "KI-generierte Stimme"}}[L])
 CONFORME = PROG.startswith(("bailpdf", "decomptes"))
 def duree(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
 D = [duree(f"{DOS}/v{i + 1}.wav") + 0.45 for i in range(NP)]; D[-1] += 1.6
@@ -240,7 +240,7 @@ def plan(k, t, T):
         d.text((450, 440), "gestorent.ch", font=inter("Inter-SemiBold", 52), fill=TERRA, anchor="mm")
         coller(im, ombre(c, 40, a=70), W / 2, 880, 0.94 + 0.06 * ease(t / 0.4), ease(t / 0.3))
         d2 = ImageDraw.Draw(im); d2.text((W / 2, 1800), TX["mention"], font=inter("Inter-Regular", 28), fill=(140, 110, 90), anchor="mm")
-    if K != "fin": legende(im, PHRASES[k], t)
+    if K != "fin": legende(im, E.sans_point(PHRASES[k]), t)
     return im
 
 def gen():

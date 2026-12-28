@@ -466,6 +466,62 @@
       "angle": "douleur",
       "style": "histoire IA",
       "voix": "Gemini Puck"
+    },
+    {
+      "date": "2026-12-30",
+      "format": "publication",
+      "fonction_id": "garantie_loyer",
+      "angle": "controle",
+      "style": "diapos",
+      "voix": "Gemini Kore"
+    },
+    {
+      "date": "2026-12-31",
+      "format": "reel",
+      "fonction_id": "etat_des_lieux_complet",
+      "angle": "controle",
+      "style": "choc · flash",
+      "voix": "musique seule"
+    },
+    {
+      "date": "2027-01-01",
+      "format": "histoire",
+      "fonction_id": "decomptes_charges",
+      "angle": "erreur",
+      "style": "H présentation · doux",
+      "voix": "Gemini Charon"
+    },
+    {
+      "date": "2027-01-02",
+      "format": "reel",
+      "fonction_id": "loyers_qr_factures",
+      "angle": "avant_apres",
+      "style": "G messagerie · flash",
+      "voix": "musique seule"
+    },
+    {
+      "date": "2027-01-03",
+      "format": "histoire",
+      "fonction_id": "avis_fixation",
+      "angle": "question",
+      "style": "D avatar · pianopop",
+      "voix": "voix propre de l'avatar"
+    },
+    {
+      "date": "2027-01-04",
+      "format": "reel",
+      "fonction_id": "mandats",
+      "angle": "controle",
+      "style": "choc · flash",
+      "voix": "musique seule"
+    },
+    {
+      "date": "2027-01-05",
+      "format": "histoire",
+      "fonction_id": "multi_devises",
+      "angle": "question",
+      "style": "histoire IA",
+      "voix": "Gemini Aoede"
     }
   ],
   "publications": [

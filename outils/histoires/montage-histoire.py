@@ -79,6 +79,7 @@ textes.append((f"{TMP}/st-ia.png", 0, t))
 for s in segs:
     st = s["p"].get("sous_titres", {}).get(L)
     if st and s["v"]:
+        st = "|".join(x[:-1] if x.endswith(".") and not x.endswith("..") else x for x in st.split("|"))  # 02 § 2.5
         img = f"{TMP}/st-{s['p']['id']}.png"; mes = ImageDraw.Draw(Image.new("L",(1,1))); c = 50  # corps réduit jusqu'à 40 pour garder les coupures « | » voulues
         while c > 40 and max(mes.textlength(x, font=font("Bold",c)) for x in st.split("|")) > 900: c -= 2
         fs = font("Bold",c)

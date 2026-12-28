@@ -12,8 +12,8 @@ Tout ce qui est marqué **[audit]** est contrôlé par `outils/audit-lot.py`. Un
 2. Le bloc `texte` de `01 › cta` se **copie caractère pour caractère**, à la fin du texte, sur **2 lignes dans cet ordre**, juste avant le lien. **[audit]**
 3. L'écran final des vidéos et le visuel reprennent le bloc `ecran` ; la voix off reprend le bloc `voix` **quand la voix a le droit de le dire** (§ 4).
 4. Lignes d'offre complémentaires autorisées, une seule par post, au-dessus du bloc :
-   - FR « La rédaction des baux est comprise dans l'offre gratuite. » (et tournures « … est comprise dans l'offre gratuite. »)
-   - FR « Plusieurs sociétés : Business, CHF 59.– / mois. » · DE « Mehrere Gesellschaften: Business, CHF 59.– pro Monat. »
+   - FR « La rédaction des baux est comprise dans l'offre gratuite » (et tournures « … est comprise dans l'offre gratuite »)
+   - FR « Plusieurs sociétés : Business, CHF 59.– / mois » · DE « Mehrere Gesellschaften: Business, CHF 59.– pro Monat »
 5. Interdits **[audit]** :
    - « sans carte bancaire » / « ohne Kreditkarte » sur la même ligne que « sans limite de durée » ou qu'un prix « CHF ».
    - « Testez », « Essayez », « testen » sur la même ligne que le gratuit à vie.
@@ -24,32 +24,32 @@ Les 4 blocs, pour lecture (la source est `01`, l'audit vérifie que les deux son
 
 ```text
 CTA_GRATUIT · FR
-Gratuit pour 1 location, sans limite de durée.
-Plusieurs locations ? Essai gratuit de 30 jours, sans carte bancaire.
+Gratuit pour 1 location, sans limite de durée
+Plusieurs locations ? Essai gratuit de 30 jours, sans carte bancaire
 CTA_GRATUIT · DE
-Gratis für 1 Vermietung, ohne zeitliche Begrenzung.
-Mehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte.
+Gratis für 1 Vermietung, ohne zeitliche Begrenzung
+Mehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte
 
 CTA_ESSAI_PRO · FR
-Essai gratuit de 30 jours, sans carte bancaire.
-Ensuite Pro : CHF 25.– / mois, jusqu'à 10 locations, sans engagement.
+Essai gratuit de 30 jours, sans carte bancaire
+Ensuite Pro : CHF 25.– / mois, jusqu'à 10 locations, sans engagement
 CTA_ESSAI_PRO · DE
-30 Tage gratis testen, ohne Kreditkarte.
-Danach Pro: CHF 25.– pro Monat, bis 10 Vermietungen, ohne Mindestlaufzeit.
+30 Tage gratis testen, ohne Kreditkarte
+Danach Pro: CHF 25.– pro Monat, bis 10 Vermietungen, ohne Mindestlaufzeit
 
 CTA_ESSAI_BUSINESS · FR
-Essai gratuit de 30 jours, sans carte bancaire.
-Ensuite Business : CHF 59.– / mois, 30 locations comprises.
+Essai gratuit de 30 jours, sans carte bancaire
+Ensuite Business : CHF 59.– / mois, 30 locations comprises
 CTA_ESSAI_BUSINESS · DE
-30 Tage gratis testen, ohne Kreditkarte.
-Danach Business: CHF 59.– pro Monat, 30 Vermietungen inklusive.
+30 Tage gratis testen, ohne Kreditkarte
+Danach Business: CHF 59.– pro Monat, 30 Vermietungen inklusive
 
 CTA_ESSAI_P99 · FR
-Essai gratuit de 30 jours, sans carte bancaire.
-Pour les petits gestionnaires immobiliers : CHF 99.– / mois, 50 locations comprises.
+Essai gratuit de 30 jours, sans carte bancaire
+Pour les petits gestionnaires immobiliers : CHF 99.– / mois, 50 locations comprises
 CTA_ESSAI_P99 · DE
-30 Tage gratis testen, ohne Kreditkarte.
-Für kleine Immobilienverwalter: CHF 99.– pro Monat, 50 Vermietungen inklusive.
+30 Tage gratis testen, ohne Kreditkarte
+Für kleine Immobilienverwalter: CHF 99.– pro Monat, 50 Vermietungen inklusive
 ```
 
 ---
@@ -66,8 +66,8 @@ Für kleine Immobilienverwalter: CHF 99.– pro Monat, 50 Vermietungen inklusive
 | Loyer en DE | Mietzins | — |
 | Taux d'effort en DE | Mietzinsbelastung | — |
 | Comptable / fiduciaire en DE | Treuhänder | — |
-| Scène ou avatar IA (texte du post) **[audit]** | « Scène fictive générée par IA. » | « Fiktive Szene, mit KI erstellt. » |
-| Voix seule générée par IA | « Voix off générée par IA. » | « KI-generierte Stimme. » |
+| Scène ou avatar IA (texte du post) **[audit]** | « Scène fictive générée par IA » | « Fiktive Szene, mit KI erstellt » |
+| Voix seule générée par IA | « Voix off générée par IA » | « KI-generierte Stimme » |
 | Messagerie style G | « Conversation fictive » (à l'écran) | « Fiktiver Chat » |
 
 ### 2.2 Formulations exactes à reprendre
@@ -125,6 +125,16 @@ lexique:
 
 Vouvoiement, phrases courtes, chiffres en CHF (`CHF 25.–`), aucun superlatif, aucun point d'exclamation. On attaque Excel et le classeur, jamais la personne. Accroche **concrète** (une situation du propriétaire : « Le locataire du 2e a payé son loyer ? »), jamais générique.
 
+### 2.5 Pas de point final **[audit]**
+
+Décidé par Gabriel le 28.12.2026, FR et DE, textes et écrans.
+
+- **Pas de point au bout d'une ligne ou d'un paragraphe** : textes des posts, légendes TikTok, bloc d'offre, mentions IA, textes alternatifs, titres, cartes, sous-titres, bulles de messagerie, écran final.
+- Le point **reste entre deux phrases d'un même paragraphe** : « Vous relisez. Vous signez et envoyez vous-même ».
+- « ? » et « ! » restent (le « ! » reste rare, § 3.2).
+- La **voix off garde tous ses points** (`voix_off`, `01 › cta › voix`) : ils règlent les pauses. C'est la seule différence avec le sous-titre.
+- Fiche Google : un seul paragraphe qui finit par le lien, donc ses phrases gardent leur point.
+
 ---
 
 ## 3. Contraintes chiffrées
@@ -152,8 +162,8 @@ Vouvoiement, phrases courtes, chiffres en CHF (`CHF 25.–`), aucun superlatif, 
 | Histoire IA / avatar / présentation H | 12 à 29,5 s **strict** | 4 plans de 4 à 5 s + capture 4 s + fin 4 s |
 
 - Jamais accélérer une voix pour tenir la durée : on raccourcit le texte. Vitesse **1.0x**.
-- **Ponctuation des titres et cartes** (Reels choc, écrans des diapos) : **jamais de point final** sur un titre, une carte ou un texte court à l'écran (« SON SUIVI », jamais « SON SUIVI. ») ; ailleurs, point final seulement s'il est vraiment nécessaire (les sous-titres de la voix gardent le leur) ; le **?** reste permis sur une question d'accroche (« VOUS GÉREZ POUR D'AUTRES ? ») ; le **!** reste rare : seulement s'il est vraiment utile, jamais deux dans un même post, et jamais s'il alourdit. (Gabriel, 15.12.2026)
-- **Sous-titres** : ≤ 38 caractères par ligne, 2 lignes au plus, phrase complète avec point final ; zone de sécurité : 100 px sur les côtés, 180 px en haut, 260 px en bas. Aucune lettre au bord de l'image. **[audit]** sur les champs texte.
+- **Ponctuation des titres et cartes** (Reels choc, écrans des diapos) : **jamais de point final** sur un titre, une carte ou un texte court à l'écran (« SON SUIVI », jamais « SON SUIVI. ») ; même règle partout ailleurs, sous-titres compris (§ 2.5) ; le **?** reste permis sur une question d'accroche (« VOUS GÉREZ POUR D'AUTRES ? ») ; le **!** reste rare : seulement s'il est vraiment utile, jamais deux dans un même post, et jamais s'il alourdit. (Gabriel, 15.12.2026 ; étendu le 28.12.2026)
+- **Sous-titres** : ≤ 38 caractères par ligne, 2 lignes au plus, phrase complète, **sans point au bout** (§ 2.5) ; zone de sécurité : 100 px sur les côtés, 180 px en haut, 260 px en bas. Aucune lettre au bord de l'image. **[audit]** sur les champs texte.
 - **Sur-titre** « Avec Gestorent » / « Mit Gestorent » : **un seul écran** (le 2e). Jamais sur les écrans suivants. « Suisse » / « Schweiz » une fois à l'écran au plus. **[audit]**
 - **Synchronisation** : chaque écran apparaît quand la voix en parle ; l'ordre des écrans suit l'ordre de la voix.
 - **Fin** : un seul écran final, logo + bloc `ecran` du CTA + **bouton terracotta (#A85E37) « gestorent.ch »** (DE « gestorent.ch/de »), jamais le site en texte simple.
@@ -246,6 +256,8 @@ Selon le format :
 | Banana (DE) | `Banana Buchhaltung` |
 | gestorent.ch | `gestorent point c h` / `gestorent punkt c h` (Vivienne seulement) |
 | LTV | `L.T.V.` |
+| Gestorent | rester sur « Gestorent » ; g doux partout (« Jéstorent », comme dans « gestion »). L'outil envoie FR `Jéstorènte` · DE `Schestorent` (« -ent » seul se lit « an ») ; Vivienne garde son phonème, qui dit déjà ce g doux |
+| Business | rester sur « Business » ; l'outil envoie FR `Bizness` · DE `Bizzness` |
 
 - Une phrase = une idée. **Micro-pause de 0,3 s** entre les phrases ; articuler (« rattachée », « trente »).
 - Phrase finale claire et complète (jamais une fin coupée ou une voix plus courte que la vidéo).

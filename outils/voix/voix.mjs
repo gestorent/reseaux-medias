@@ -107,6 +107,34 @@ export function baliserMarque(fragment) {
     .join("");
 }
 
+/**
+ * Graphie phonétique des mots mal lus (`prononciation.json`, partagé avec `tts.py`) :
+ * le texte garde l'orthographe affichée, seule la voix reçoit l'alias.
+ */
+const DICTIONNAIRE = JSON.parse(readFileSync(new URL("./prononciation.json", import.meta.url), "utf8"));
+
+function baliserPrononciation(fragment, langue) {
+  const mots = Object.entries(DICTIONNAIRE[langue.slice(0, 2)] ?? {});
+  let profondeur = 0;
+
+  return segmenter(fragment)
+    .map((segment) => {
+      if ("balise" in segment) {
+        if (PRONONCE.has(segment.nom) && !segment.balise.endsWith("/>")) {
+          profondeur = segment.balise.startsWith("</") ? Math.max(0, profondeur - 1) : profondeur + 1;
+        }
+        return segment.balise;
+      }
+      if (profondeur > 0) return segment.texte;
+      return mots.reduce(
+        (texte, [mot, alias]) =>
+          texte.replace(new RegExp(`(?<![\\p{L}\\p{N}_-])${mot}(?![\\p{L}\\p{N}_-])`, "gu"), `<sub alias="${alias}">${mot}</sub>`),
+        segment.texte,
+      );
+    })
+    .join("");
+}
+
 function langueValide(langue) {
   const etiquette = LANGUES[langue] ?? langue;
 
@@ -133,10 +161,14 @@ export function construireSsml(texte, options = {}) {
     throw new Error("Débit refusé : un pourcentage signé, ex. -3%.");
   }
 
-  const corps = baliserMarque(
-    segmenter(texte)
-      .map((segment) => ("balise" in segment ? segment.balise : echapper(segment.texte)))
-      .join(""),
+  // La marque d'abord : son phonème (g doux) prime sur la graphie du dictionnaire, prévue pour les autres voix.
+  const corps = baliserPrononciation(
+    baliserMarque(
+      segmenter(texte)
+        .map((segment) => ("balise" in segment ? segment.balise : echapper(segment.texte)))
+        .join(""),
+    ),
+    langue,
   );
 
   return (
