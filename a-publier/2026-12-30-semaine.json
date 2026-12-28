@@ -221,8 +221,8 @@
        "Une erreur dans la répartition, et\ntout le décompte est à refaire.",
        "Maintenant, une application de gestion\nlocative vous aide.",
        "Vos décomptes de charges sont listés,\navec leur état.",
-       "La répartition s'affiche avant\nl'enregistrement, aux millièmes ou au",
-       "compteur.",
+       "La répartition s'affiche avant\nl'enregistrement,",
+       "aux millièmes ou au compteur.",
        "Vous vérifiez, puis vous enregistrez.",
        "Essai gratuit de trente jours, sans\ncarte bancaire. Ensuite, Pro à vingt-",
        "cinq francs par mois."
@@ -231,7 +231,7 @@
        "decompte.png",
        "decompte-detail.png"
       ],
-      "media_video": "medias/2027-01-01/histoire/histoire-2027-01-01-fr.mp4",
+      "media_video": "medias/2027-01-01/histoire/histoire-2027-01-01-fr-v2.mp4",
       "texte_tiktok": "Nouveau décompte de charges : et si la répartition était fausse ?\n\nDans Gestorent, la répartition s'affiche avant l'enregistrement, aux millièmes ou au compteur. Vous vérifiez, puis vous enregistrez.\n\nVotre décompte de charges, vous le faites en janvier ou plus tard ?\n\nEssai gratuit de 30 jours, sans carte bancaire.\nEnsuite Pro : CHF 25.– / mois, jusqu'à 10 locations, sans engagement.\n👉 gestorent.ch\n\nVoix off générée par IA.\n\n#DecompteDeCharges #ProprietaireSuisse #Bailleur #ImmobilierSuisse"
      },
      "de": {
@@ -252,8 +252,8 @@
        "Heute hilft Ihnen eine App für\nVermieter.",
        "Ihre Nebenkostenabrechnungen sind\naufgelistet, mit ihrem Status.",
        "Die Verteilung sehen Sie vor dem\nSpeichern, nach Tausendsteln oder nach",
-       "Zähler.",
-       "Sie prüfen und speichern dann.",
+       "Die Verteilung sehen Sie vor dem\nSpeichern,",
+       "nach Tausendsteln oder nach Zähler.",
        "Dreissig Tage gratis testen, ohne\nKreditkarte. Danach Pro für",
        "fünfundzwanzig Franken pro Monat."
       ],
@@ -261,7 +261,7 @@
        "decompte.png",
        "decompte-detail.png"
       ],
-      "media_video": "medias/2027-01-01/histoire/histoire-2027-01-01-de.mp4",
+      "media_video": "medias/2027-01-01/histoire/histoire-2027-01-01-de-v2.mp4",
       "texte_tiktok": "Nebenkostenabrechnung: Und wenn die Verteilung falsch ist?\n\nIn Gestorent sehen Sie die Verteilung vor dem Speichern, nach Tausendsteln oder nach Zähler. Sie prüfen, dann speichern Sie.\n\nMachen Sie Ihre Nebenkostenabrechnung im Januar oder später?\n\n30 Tage gratis testen, ohne Kreditkarte.\nDanach Pro: CHF 25.– pro Monat, bis 10 Vermietungen, ohne Mindestlaufzeit.\n👉 gestorent.ch/de\n\nKI-generierte Stimme.\n\n#Nebenkostenabrechnung #VermieterSchweiz #Vermieter #ImmobilienSchweiz"
      }
     }
