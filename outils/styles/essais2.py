@@ -277,7 +277,7 @@ def rendre(gen, total, musique, coupes, voix, OUT, langue="fr"):
     json.dump({"scenes": sc, "musique": musique}, open(f"{tmp}/m.json", "w"))
     subprocess.run([sys.executable, os.path.join(ICI, "..", "reels", "reel.py"), f"{tmp}/m.json", "fr", CAP, f"{tmp}/m.mp4"], check=True, capture_output=True)
     if voix:  # voix de l'avatar devant, musique basse dessous pendant qu'il parle
-        flt = f"[1:a]volume=0.22,atrim=0:{total}[m];[2:a]atrim=0:8,apad,atrim=0:{total},volume=1.6[v];[m][v]amix=inputs=2:duration=first:normalize=0[a]"
+        flt = f"[1:a]volume=0.22,atrim=0:{total}[m];[2:a]atrim=0:{max(8, coupes[1])},apad,atrim=0:{total},volume=1.6[v];[m][v]amix=inputs=2:duration=first:normalize=0[a]"
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", muet, "-i", f"{tmp}/m.mp4", "-i", voix, "-filter_complex", flt, "-map", "0:v", "-map", "[a]",
                         "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", OUT], check=True)
     else:

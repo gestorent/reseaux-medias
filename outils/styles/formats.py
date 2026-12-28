@@ -35,6 +35,11 @@ def offre_lignes(sombre):
     tailles = [("InterDisplay-Black", 82, c1), ("InterDisplay-Bold", 58, c2), ("InterDisplay-Medium", 40, c1)]
     return [(l, inter(n, s), c) for l, (n, s, c) in zip(o, tailles)]
 
+def coche(h):
+    im = Image.new("RGBA", (h * 4, h * 4)); e = h * 4
+    ImageDraw.Draw(im).line([(e * .12, e * .55), (e * .40, e * .82), (e * .90, e * .22)], fill=TERRA + (255,), width=int(e * .15), joint="curve")
+    return im.resize((h, h), Image.LANCZOS)
+
 def style_d():
     src = chemin(J["avatar"]); deb, finp = parole(src); rd = lecteur(src); dv = J.get("duree_avatar", 8.0)
     crop = tuple(J.get("cadrage", [60, 330, 1020, 1330])); hv = int(900 * (crop[3] - crop[1]) / (crop[2] - crop[0]))
@@ -47,20 +52,29 @@ def style_d():
             a = ease(t / 0.4); cy = 160 + hv / 2; coller(im, cadre(v), W / 2, cy + 60 * (1 - a), 0.95 + 0.05 * a, a); im.alpha_composite(tag, (110, int(cy + hv / 2 - 140)))
             tc = t - (deb + (finp - deb) * J.get("chiffre_moment", 0.45)); yb = int(cy + hv / 2 + 70)
             if tc > 0:
-                n = mixte([(ch, inter("InterDisplay-Black", 330), TERRA)], TERRA); coller(im, n, 70 + n.size[0] / 2, yb + 130, 0.4 + 0.6 * (pop(tc / 0.3) if tc < 0.3 else 1))
+                n = coche(300) if ch == "✓" else mixte([(ch, inter("InterDisplay-Black", 330), TERRA)], TERRA); coller(im, n, 70 + n.size[0] / 2, yb + 130, 0.4 + 0.6 * (pop(tc / 0.3) if tc < 0.3 else 1))
                 xt = 70 + n.size[0] + 10
                 for j, l in enumerate(chl):
                     tj = tc - 0.15 - j * 0.12
                     if tj > 0: im.alpha_composite(mixte([(l, serif(84, j == 1), None)], CREME), (int(xt), int(yb + j * 90 + 20 * (1 - ease(tj / 0.3)))))
                 x, rg = xt + 10, 0
-                for j, c in enumerate(chips):
-                    cw = chip(c, taille=30).size[0]
-                    if x + cw > W - 40 and x > xt + 10: x, rg = xt + 10, rg + 1  # pastille trop large : ligne suivante
-                    if tc - 0.45 - j * 0.1 > 0: im.alpha_composite(chip(c, taille=30), (int(x), yb + 200 + 62 * rg))
-                    x += cw + 12
+                if J.get("pastilles_colonne"):  # étapes numérotées, une par ligne
+                    for j, c in enumerate(chips):
+                        if tc - 0.6 - j * 0.45 > 0: im.alpha_composite(chip(c, taille=40), (int(x), yb + 205 + 84 * j))
+                else:
+                  for j, c in enumerate(chips):
+                      cw = chip(c, taille=30).size[0]
+                      if x + cw > W - 40 and x > xt + 10: x, rg = xt + 10, rg + 1  # pastille trop large : ligne suivante
+                      if tc - 0.45 - j * 0.1 > 0: im.alpha_composite(chip(c, taille=30), (int(x), yb + 200 + 62 * rg))
+                      x += cw + 12
             if deb <= t <= finp + 0.3:
-                k = min(len(mots) - 1, int((t - deb) / max(0.1, finp - deb) * len(mots))); g = k // 5
-                sous_titre(im, " ".join(mots[g * 5:g * 5 + 5]))
+                if J.get("sous_titres"):  # lignes choisies, début de chacune dans sous_titres_t (sinon au prorata des caractères)
+                    sts = tx(J["sous_titres"]); n = [len(x) for x in sts]
+                    ds = tx(J["sous_titres_t"]) if J.get("sous_titres_t") else [deb + (finp - deb) * sum(n[:j]) / sum(n) for j in range(len(n))]
+                    sous_titre(im, sts[max(0, sum(t >= d for d in ds) - 1)])
+                else:
+                    k = min(len(mots) - 1, int((t - deb) / max(0.1, finp - deb) * len(mots))); g = k // 5
+                    sous_titre(im, " ".join(mots[g * 5:g * 5 + 5]))
             yield im
         l1, l2 = tx(J["capture_texte"])
         for i in range(int(dc * FPS)):
