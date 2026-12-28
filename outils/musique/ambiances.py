@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Trois ambiances musicales Gestorent, synthétisées ici (aucun échantillon, aucun droit tiers).
-  flash      A « Flash Moderne & Léger » : marimba et pluck, ~110 BPM, un accent à chaque changement d'écran (Reels sans voix)
+  flash      A « Flash Moderne & Léger » : piano feutré et Rhodes, ~85 BPM, l'accord change à chaque écran (Reels sans voix)
   serenite   B « Sérénité & Clarté »     : Rhodes et piano feutré, 90 BPM (vidéos avec voix off)
   confiance  C « Confiance & Efficacité »: arpège doux et basse ronde, 100 BPM (QR-factures, camt.053, relevé fiscal)
 Chaque ambiance a 4 variantes (0 à 3 : autre tonalité, autres accords) pour ne pas répéter la même boucle.
@@ -15,7 +15,7 @@ import numpy as np
 
 SR = 48000
 AMBIANCES = ("flash", "serenite", "confiance")
-FONDUS = {"flash": (0.08, 1.0), "serenite": (1.2, 2.0), "confiance": (0.5, 1.5)}  # entrée, sortie (s)
+FONDUS = {"flash": (0.08, 0.5), "serenite": (1.2, 2.0), "confiance": (0.5, 1.5)}  # entrée, sortie (s)
 NIVEAU = -16.0          # LUFS, musique seule comme voix
 SOUS_VOIX = -22.0       # dB sous la voix pendant qu'elle parle
 PAUSE = -16.5           # dB sous la voix dans une pause courte (≈ 15 % de son volume)
@@ -61,14 +61,14 @@ def pluck(f, d=0.8, brillance=1.0):
     for h in range(1, 9):
         if f * h < 12000: x += brillance ** (h - 1) / h ** 1.3 * np.sin(2 * np.pi * f * h * t + h) * np.exp(-t * (4 + 3.2 * h))
     return finir(attaque(x, 0.004))
-def rhodes(f, d=3.0):
-    t = T(d); lame = 0.8 * np.exp(-t * 7) * np.sin(2 * np.pi * f * 7 * t) * min(1, 300 / f)
-    x = np.sin(2 * np.pi * f * t + 0.35 * np.exp(-t * 1.6) * np.sin(2 * np.pi * f * t) + lame) * np.exp(-t * 0.9)
-    return finir(attaque(x * (1 + 0.08 * np.sin(2 * np.pi * 4.2 * t)), 0.012), 0.25)
-def piano_feutre(f, d=2.2):
+def rhodes(f, d=3.0, metal=0.8, fin=0.25, chute=0.9, att=0.012):
+    t = T(d); lame = metal * np.exp(-t * 7) * np.sin(2 * np.pi * f * 7 * t) * min(1, 300 / f)
+    x = np.sin(2 * np.pi * f * t + 0.35 * np.exp(-t * 1.6) * np.sin(2 * np.pi * f * t) + lame) * np.exp(-t * chute)
+    return finir(attaque(x * (1 + 0.08 * np.sin(2 * np.pi * 4.2 * t)), att), fin)
+def piano_feutre(f, d=2.2, fin=0.2, chute=1.0, att=0.014):
     t = T(d); x = np.zeros(len(t))
-    for h, g in enumerate((1, 0.32, 0.12, 0.05), 1): x += g * np.sin(2 * np.pi * f * h * (1 + 0.0003 * h * h) * t) * np.exp(-t * (1.6 + 1.3 * h))
-    return finir(attaque(x, 0.014), 0.2)
+    for h, g in enumerate((1, 0.32, 0.12, 0.05), 1): x += g * np.sin(2 * np.pi * f * h * (1 + 0.0003 * h * h) * t) * np.exp(-t * chute * (1.6 + 1.3 * h))
+    return finir(attaque(x, att), fin)
 def nappe(fs, d):
     t = T(d); x = np.zeros(len(t))
     for f in fs:
@@ -104,35 +104,30 @@ def placer(notes, bas, haut):
         o.add(m)
     return sorted(o)
 
-def tempo_flash(segs):
-    """Tempo constant de 102 à 118 BPM dont les croches tombent au plus près des coupes (110 à égalité)."""
-    def cout(b): c = 30 / b; return sum(abs(d / c - round(d / c)) for d in segs) / len(segs) + abs(b - 110) / 60
-    return min(np.arange(102, 118.01, 0.25), key=cout)
+def temps_flash(d):
+    """Nombre entier de temps dans un écran de `d` s, au plus près de 85 BPM : la grille retombe juste sur chaque coupe."""
+    return max(1, round(d * 85 / 60))
 
 def flash(total, coupes, v):
+    """Accords de Rhodes et piano feutré qui résonnent d'un écran à l'autre, quelques notes isolées sur le temps, ni percussion ni aigu."""
     p = Piste(total, 11 + v); ton = TONS["flash"][v]; suite = SUITES[v]
     coupes = coupes if len(coupes) > 1 else [x for x in np.arange(0, total - 1.0, 2.0)]
     bornes = list(coupes) + [total]; segs = np.diff(bornes)
-    pas_ref = 15 / tempo_flash(segs[:-1] if len(segs) > 1 else segs)
+    moyen = (coupes[-1] - coupes[0]) / sum(temps_flash(d) for d in segs[:-1]) if len(segs) > 1 else 60 / 85
     for k, (t0, d) in enumerate(zip(bornes, segs)):
         dernier = k == len(segs) - 1; deg, ch = suite[0] if dernier else suite[k % 4]
-        # la grille repart à la coupe ; nombre pair de doubles croches, étirées de quelques % pour tomber juste
-        n = max(2, 2 * round(d / pas_ref / 2)); pas = pas_ref if dernier else d / n
-        notes = placer([ton + deg + i for i in ch], 62, 81); fond = placer([ton + deg], 38, 49)[0]
-        for i, m in enumerate(notes):
-            p.add(marimba(mf(m), 1.2), t0 + i * 0.002, 0.23, (i - 2) * 0.25, 0.35); p.add(cloche(mf(m + 12)), t0, 0.035, (2 - i) * 0.3, 0.6)
-        p.add(basse(mf(fond), min(d, 1.1)), t0, 0.26, 0, 0.05); p.add(pouls(), t0, 0.32, 0, 0.05); p.add(bois(), t0, 0.12, 0.15, 0.3)
-        if k: p.add(souffle(p.rng), t0 - 0.3, 0.05, 0, 0.3)
-        ordre = [0, 2, 4, 1, 3, 2, 4, 3] if v % 2 == 0 else [0, 3, 1, 4, 2, 3, 1, 2]; j = 0
-        for i in range(1, n if not dernier else int(d / pas)):
-            t = t0 + i * pas; vie = 1 - 0.4 * max(0, (t - (total - 1.8)) / 1.8) if dernier else 1
-            if i % 3 == 0:
-                j += 1; m = notes[ordre[j % 8] % len(notes)]; p.add(marimba(mf(m)), t, 0.27 * vie, 0.35 * (-1) ** j, 0.3)
-                if j % 2: p.add(pluck(mf(m + 12), 0.5, 0.8), t, 0.09 * vie, -0.4 * (-1) ** j, 0.4)
-            if i % 8 == 0 and i < n - 2: p.add(pouls(), t, 0.20 * vie, 0, 0.03)
-            if i % 8 == 4 and i < n: p.add(bois(1150), t, 0.07 * vie, -0.2, 0.35)
-            p.add(grain(p.rng), t, (0.040 if i % 4 == 2 else 0.018) * vie, 0.3, 0.05)
-    return p.rendu(1.1, 6500)
+        temps = moyen if dernier else d / temps_flash(d); long = d + 0.5
+        notes = placer([ton + deg + i for i in ch], 57, 74); fond = placer([ton + deg], 41, 52)[0]
+        for i, m in enumerate(notes):  # le repère de l'écran : l'accord change, en douceur
+            p.add(rhodes(mf(m), long, 0.10, 0.5, 0.35, 0.045), t0 + 0.004 * i, 0.12, (i - 2) * 0.2, 0.35)
+            p.add(piano_feutre(mf(m), long, 0.5, 0.45, 0.03), t0 + 0.004 * i, 0.075, (2 - i) * 0.2, 0.35)
+        p.add(piano_feutre(mf(notes[-1] + (12 if notes[-1] < 70 else 0)), long, 0.5, 0.45, 0.03), t0, 0.07, 0.15, 0.5)
+        p.add(basse(mf(fond), min(long, 2.0)), t0, 0.15, 0, 0.05); p.add(pouls(50, 15, 12), t0, 0.06, 0, 0.05)
+        p.add(nappe([mf(x) for x in notes[:4]], d + 0.7), t0, 0.16, 0, 0.35)
+        ordre = [3, 1, 4, 2] if v % 2 == 0 else [2, 4, 1, 3]
+        for i in range(1, int((d - 0.7) / temps) + 1 if dernier else temps_flash(d)):
+            p.add(piano_feutre(mf(notes[ordre[(i + k) % 4] % len(notes)]), 2.4, 0.5, 0.5, 0.035), t0 + i * temps, 0.10, 0.3 * (-1) ** (i + k), 0.45)
+    return np.stack([filtre(c, haut=2500, ordre=3) for c in p.rendu(1.8, 2500)])
 
 def mesures(total, bpm):
     """Début de chaque mesure ; la dernière (tonique) laisse au moins 2,5 s pour s'éteindre."""
