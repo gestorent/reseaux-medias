@@ -60,7 +60,7 @@ def style_d():
                 x, rg = xt + 10, 0
                 if J.get("pastilles_colonne"):  # étapes numérotées, une par ligne
                     for j, c in enumerate(chips):
-                        if tc - 0.6 - j * 0.45 > 0: im.alpha_composite(chip(c, taille=40), (int(x), yb + 205 + 84 * j))
+                        if tc - 0.6 - j * 0.45 > 0: im.alpha_composite(chip(c, taille=40), (int(x), yb + 240 + 84 * j))
                 else:
                   for j, c in enumerate(chips):
                       cw = chip(c, taille=30).size[0]
