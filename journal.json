@@ -474,6 +474,14 @@
       "angle": "controle",
       "style": "diapos",
       "voix": "Gemini Kore"
+    },
+    {
+      "date": "2026-12-31",
+      "format": "reel",
+      "fonction_id": "etat_des_lieux_complet",
+      "angle": "controle",
+      "style": "choc · flash",
+      "voix": "musique seule"
     }
   ],
   "publications": [
