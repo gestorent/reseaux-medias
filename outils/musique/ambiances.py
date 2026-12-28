@@ -105,8 +105,9 @@ def placer(notes, bas, haut):
     return sorted(o)
 
 def temps_flash(d):
-    """Nombre entier de temps dans un écran de `d` s, au plus près de 85 BPM : la grille retombe juste sur chaque coupe."""
-    return max(1, round(d * 85 / 60))
+    """Nombre de temps dans un écran de `d` s, au plus près de 85 BPM : la grille retombe juste sur chaque coupe.
+    Un demi-temps est admis quand un nombre entier s'écarterait de plus de 15 % du tempo."""
+    n = max(1, round(d * 85 / 60)); return n if abs(n * 60 / d / 85 - 1) <= 0.15 else max(1, round(d * 85 / 30) / 2)
 
 def flash(total, coupes, v):
     """Accords de Rhodes et piano feutré qui résonnent d'un écran à l'autre, quelques notes isolées sur le temps, ni percussion ni aigu."""
@@ -125,7 +126,7 @@ def flash(total, coupes, v):
         p.add(basse(mf(fond), min(long, 2.0)), t0, 0.15, 0, 0.05); p.add(pouls(50, 15, 12), t0, 0.06, 0, 0.05)
         p.add(nappe([mf(x) for x in notes[:4]], d + 0.7), t0, 0.16, 0, 0.35)
         ordre = [3, 1, 4, 2] if v % 2 == 0 else [2, 4, 1, 3]
-        for i in range(1, int((d - 0.7) / temps) + 1 if dernier else temps_flash(d)):
+        for i in range(1, int((d - 0.7) / temps) + 1 if dernier else int(np.ceil(temps_flash(d)))):
             p.add(piano_feutre(mf(notes[ordre[(i + k) % 4] % len(notes)]), 2.4, 0.5, 0.5, 0.035), t0 + i * temps, 0.10, 0.3 * (-1) ** (i + k), 0.45)
     return np.stack([filtre(c, haut=2500, ordre=3) for c in p.rendu(1.8, 2500)])
 
