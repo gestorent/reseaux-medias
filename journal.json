@@ -466,6 +466,14 @@
       "angle": "douleur",
       "style": "histoire IA",
       "voix": "Gemini Puck"
+    },
+    {
+      "date": "2026-12-30",
+      "format": "publication",
+      "fonction_id": "garantie_loyer",
+      "angle": "controle",
+      "style": "diapos",
+      "voix": "Gemini Kore"
     }
   ],
   "publications": [
