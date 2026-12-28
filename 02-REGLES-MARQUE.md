@@ -246,6 +246,7 @@ Selon le format :
 | Banana (DE) | `Banana Buchhaltung` |
 | gestorent.ch | `gestorent point c h` / `gestorent punkt c h` (Vivienne seulement) |
 | LTV | `L.T.V.` |
+| Business | rester sur « Business » ; l'outil envoie FR `Bizness` · DE `Bizzness` |
 
 - Une phrase = une idée. **Micro-pause de 0,3 s** entre les phrases ; articuler (« rattachée », « trente »).
 - Phrase finale claire et complète (jamais une fin coupée ou une voix plus courte que la vidéo).
