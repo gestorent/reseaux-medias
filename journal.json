@@ -490,6 +490,22 @@
       "angle": "erreur",
       "style": "H présentation · doux",
       "voix": "Gemini Charon"
+    },
+    {
+      "date": "2027-01-02",
+      "format": "reel",
+      "fonction_id": "loyers_qr_factures",
+      "angle": "avant_apres",
+      "style": "G messagerie · flash",
+      "voix": "musique seule"
+    },
+    {
+      "date": "2027-01-03",
+      "format": "histoire",
+      "fonction_id": "avis_fixation",
+      "angle": "question",
+      "style": "D avatar · pianopop",
+      "voix": "voix propre de l'avatar"
     }
   ],
   "publications": [
