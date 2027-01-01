@@ -1,0 +1,526 @@
+{
+ "version": 2,
+ "semaine": "2027-01-06 → 2027-01-12",
+ "statut": "Lot de la semaine, livré le samedi 02.01.2027, à valider par Liliane et Gabriel d'ici le mardi 05.01.2027 au soir. Rythme réduit (02 § 3.5) : un format par jour, FR + DE. Horaires : publication 12:00/12:10, Reel 12:15/12:25, histoire 19:30/19:40",
+ "media_base": "https://raw.githubusercontent.com/gestorent/reseaux-medias/main/medias/",
+ "jours": [
+  {
+   "date": "2027-01-06",
+   "reseaux": [
+    "instagram",
+    "tiktok",
+    "linkedin",
+    "facebook",
+    "google"
+   ],
+   "formats": {
+    "publication": {
+     "fonction_id": "multi_societes",
+     "angle": "controle",
+     "cta": "CTA_ESSAI_BUSINESS",
+     "theme_visuel": "clair",
+     "style": "diapos",
+     "voix": "Gemini Puck",
+     "ia": false,
+     "voix_ia": true,
+     "fr": {
+      "texte": "Début d'année : chacune de vos sociétés facture-t-elle bien en son nom ?\n\nDans Gestorent, chaque société facture en son nom, avec son logo et son IBAN. L'accueil montre l'ensemble de vos biens, consolidé, ou société par société. Vous contrôlez chaque facture, au bon nom\n\nEssai gratuit de 30 jours, sans carte bancaire\nEnsuite Business : CHF 59.– / mois, 30 locations comprises\n👉 gestorent.ch\n\nVoix off générée par IA\n\n#SocieteImmobiliere #GestionLocative #ProprietaireSuisse #ImmobilierSuisse",
+      "alt": "Visuel Gestorent sur fond clair : plusieurs sociétés, chacune facture en son nom avec son logo et son IBAN, accueil consolidé ou société par société",
+      "fiche_google": "Début d'année : chacune de vos sociétés facture-t-elle bien en son nom ? Dans Gestorent, chaque société facture en son nom, avec son logo et son IBAN. L'accueil montre l'ensemble de vos biens, consolidé, ou société par société. Vous contrôlez chaque facture, au bon nom. Essai gratuit de 30 jours, sans carte bancaire. Ensuite Business : CHF 59.– / mois, 30 locations comprises. https://gestorent.ch",
+      "titre_youtube": "Plusieurs sociétés : chacune facture en son nom | Gestorent",
+      "titre_tiktok": "Plusieurs sociétés : chacune facture en son nom",
+      "tags_youtube": [
+       "plusieurs sociétés",
+       "facturation",
+       "propriétaire",
+       "Suisse",
+       "gestion locative"
+      ],
+      "voix_off": "Début d'année : vos sociétés sont-elles bien séparées ? Ici, chaque société facture en son nom, avec son logo et son IBAN. L'accueil montre l'ensemble, ou société par société. Vous contrôlez chaque facture, au bon nom. Essai gratuit de trente jours, sans carte bancaire. Ensuite, Business à cinquante-neuf francs par mois.",
+      "ecrans": [
+       {
+        "k": "Début d'année",
+        "h": "Vos sociétés,<br>bien séparées ?"
+       },
+       {
+        "k": "Avec Gestorent",
+        "h": "Chaque société<br>facture en son nom",
+        "s": "avec son logo et son IBAN"
+       },
+       {
+        "k": "Accueil",
+        "h": "Consolidé ou<br>société par société"
+       },
+       {
+        "k": "Vous contrôlez",
+        "h": "Chaque facture,<br>au bon nom"
+       },
+       {
+        "k": "Essai gratuit de 30 jours",
+        "h": "Ensuite Business :<br>CHF 59.– / mois",
+        "u": "gestorent.ch"
+       }
+      ],
+      "sous_titres": [
+       "Début d'année : vos sociétés sont-\nelles bien séparées ? Ici, chaque",
+       "société facture en son nom, avec son\nlogo et son IBAN. L'accueil montre",
+       "l'ensemble, ou société par société\nVous contrôlez chaque facture, au bon",
+       "nom. Essai gratuit de trente jours,\nsans carte bancaire. Ensuite, Business",
+       "à cinquante-neuf francs par mois"
+      ],
+      "captures": [],
+      "media_image": "medias/2027-01-06/gestorent-2027-01-06-fr.png",
+      "media_video": "medias/2027-01-06/gestorent-2027-01-06-fr.mp4",
+      "texte_tiktok": "Vos sociétés facturent chacune en leur nom ?\n\nDans Gestorent, chaque société facture en son nom, avec son logo et son IBAN. L'accueil montre l'ensemble de vos biens, consolidé, ou société par société. Vous contrôlez chaque facture, au bon nom\n\nCombien de sociétés détiennent vos biens ?\n\nEssai gratuit de 30 jours, sans carte bancaire\nEnsuite Business : CHF 59.– / mois, 30 locations comprises\n👉 gestorent.ch\n\nVoix off générée par IA\n\n#SocieteImmobiliere #ProprietaireSuisse #Bailleur #ImmobilierSuisse"
+     },
+     "de": {
+      "texte": "Jahresbeginn: Fakturiert jede Ihrer Gesellschaften im eigenen Namen?\n\nIn Gestorent fakturiert jede Gesellschaft im eigenen Namen, mit eigenem Logo und eigener IBAN. Die Übersicht zeigt alle Liegenschaften konsolidiert oder pro Gesellschaft. Sie kontrollieren jede Rechnung im richtigen Namen\n\n30 Tage gratis testen, ohne Kreditkarte\nDanach Business: CHF 59.– pro Monat, 30 Vermietungen inklusive\n👉 gestorent.ch/de\n\nKI-generierte Stimme\n\n#Immobiliengesellschaft #Vermietung #Vermieter #ImmobilienSchweiz",
+      "alt": "Gestorent-Visual auf hellem Grund: mehrere Gesellschaften, jede fakturiert im eigenen Namen mit Logo und IBAN, Übersicht konsolidiert oder pro Gesellschaft",
+      "fiche_google": "Jahresbeginn: Fakturiert jede Ihrer Gesellschaften im eigenen Namen? In Gestorent fakturiert jede Gesellschaft im eigenen Namen, mit eigenem Logo und eigener IBAN. Die Übersicht zeigt alle Liegenschaften konsolidiert oder pro Gesellschaft. Sie kontrollieren jede Rechnung im richtigen Namen. 30 Tage gratis testen, ohne Kreditkarte. Danach Business: CHF 59.– pro Monat, 30 Vermietungen inklusive. https://gestorent.ch/de",
+      "titre_youtube": "Mehrere Gesellschaften: jede im eigenen Namen | Gestorent",
+      "titre_tiktok": "Mehrere Gesellschaften: jede im eigenen Namen",
+      "tags_youtube": [
+       "Immobiliengesellschaft",
+       "Rechnungen",
+       "Vermieter",
+       "Schweiz",
+       "Vermietung"
+      ],
+      "voix_off": "Jahresbeginn: Sind Ihre Gesellschaften sauber getrennt? Hier fakturiert jede Gesellschaft im eigenen Namen, mit eigenem Logo und eigener IBAN. Die Übersicht zeigt alles zusammen oder pro Gesellschaft. Sie kontrollieren jede Rechnung im richtigen Namen. Dreissig Tage gratis testen, ohne Kreditkarte. Danach Business für neunundfünfzig Franken pro Monat.",
+      "ecrans": [
+       {
+        "k": "Jahresbeginn",
+        "h": "Ihre Gesellschaften<br>sauber getrennt?"
+       },
+       {
+        "k": "Mit Gestorent",
+        "h": "Jede Gesellschaft<br>fakturiert im eigenen Namen",
+        "s": "mit eigenem Logo und IBAN"
+       },
+       {
+        "k": "Übersicht",
+        "h": "Konsolidiert oder<br>pro Gesellschaft"
+       },
+       {
+        "k": "Sie kontrollieren",
+        "h": "Jede Rechnung<br>im richtigen Namen"
+       },
+       {
+        "k": "30 Tage gratis testen",
+        "h": "Danach Business:<br>CHF 59.– pro Monat",
+        "u": "gestorent.ch/de"
+       }
+      ],
+      "sous_titres": [
+       "Jahresbeginn: Sind Ihre Gesellschaften\nsauber getrennt? Hier fakturiert jede",
+       "Gesellschaft im eigenen Namen, mit\neigenem Logo und eigener IBAN. Die",
+       "Übersicht zeigt alles zusammen oder\npro Gesellschaft. Sie kontrollieren",
+       "jede Rechnung im richtigen Namen\nDreissig Tage gratis testen, ohne",
+       "Kreditkarte. Danach Business für\nneunundfünfzig Franken pro Monat"
+      ],
+      "captures": [],
+      "media_image": "medias/2027-01-06/gestorent-2027-01-06-de.png",
+      "media_video": "medias/2027-01-06/gestorent-2027-01-06-de.mp4",
+      "texte_tiktok": "Fakturiert jede Gesellschaft im eigenen Namen?\n\nIn Gestorent fakturiert jede Gesellschaft im eigenen Namen, mit eigenem Logo und eigener IBAN. Die Übersicht zeigt alle Liegenschaften konsolidiert oder pro Gesellschaft. Sie kontrollieren jede Rechnung im richtigen Namen\n\nWie viele Gesellschaften halten Ihre Liegenschaften?\n\n30 Tage gratis testen, ohne Kreditkarte\nDanach Business: CHF 59.– pro Monat, 30 Vermietungen inklusive\n👉 gestorent.ch/de\n\nKI-generierte Stimme\n\n#Immobiliengesellschaft #VermieterSchweiz #Vermieter #ImmobilienSchweiz"
+     }
+    }
+   }
+  },
+  {
+   "date": "2027-01-07",
+   "reseaux": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "formats": {
+    "reel": {
+     "fonction_id": "decomptes_charges",
+     "angle": "question",
+     "cta": "CTA_ESSAI_PRO",
+     "style": "G messagerie · techno",
+     "voix": "musique seule",
+     "ia": false,
+     "voix_ia": false,
+     "fr": {
+      "texte": "Votre décompte de charges, vous le répartissez comment ?\n\nDans Gestorent, la répartition s'affiche avant l'enregistrement, aux millièmes ou au compteur. Vous vérifiez le résultat, puis vous enregistrez\n\nEssai gratuit de 30 jours, sans carte bancaire\nEnsuite Pro : CHF 25.– / mois, jusqu'à 10 locations, sans engagement\n👉 gestorent.ch\n\n#DecompteDeCharges #GestionLocative #ProprietaireSuisse #ImmobilierSuisse",
+      "fiche_google": null,
+      "titre_youtube": "Décompte de charges : la répartition d'abord | Gestorent",
+      "titre_tiktok": "Décompte de charges : la répartition d'abord",
+      "tags_youtube": [
+       "décompte de charges",
+       "millièmes",
+       "propriétaire",
+       "Suisse"
+      ],
+      "sous_titres": [
+       "Ton décompte de charges, tu le\nrépartis comment ?",
+       "Aux millièmes, et je vois le résultat\navant d'enregistrer",
+       "Ou au compteur, si tu en as",
+       "Je vérifie le mien avant de l'envoyer,\nalors"
+      ],
+      "captures": [
+       "decompte-detail.png"
+      ],
+      "media_video": "medias/2027-01-07/reel/reel-2027-01-07-fr.mp4",
+      "texte_tiktok": "Votre décompte de charges, vous le répartissez comment ?\n\nDans Gestorent, la répartition s'affiche avant l'enregistrement, aux millièmes ou au compteur. Vous vérifiez le résultat, puis vous enregistrez\n\nMillièmes ou compteurs : comment répartissez-vous vos charges ?\n\nEssai gratuit de 30 jours, sans carte bancaire\nEnsuite Pro : CHF 25.– / mois, jusqu'à 10 locations, sans engagement\n👉 gestorent.ch\n\n#DecompteDeCharges #ProprietaireSuisse #Bailleur #ImmobilierSuisse"
+     },
+     "de": {
+      "texte": "Ihre Nebenkostenabrechnung: Wie verteilen Sie die Kosten?\n\nIn Gestorent sehen Sie die Verteilung vor dem Speichern, nach Tausendsteln oder nach Zähler. Sie prüfen das Ergebnis, dann speichern Sie\n\n30 Tage gratis testen, ohne Kreditkarte\nDanach Pro: CHF 25.– pro Monat, bis 10 Vermietungen, ohne Mindestlaufzeit\n👉 gestorent.ch/de\n\n#Nebenkostenabrechnung #Vermietung #Vermieter #ImmobilienSchweiz",
+      "fiche_google": null,
+      "titre_youtube": "Nebenkosten: Verteilung vor dem Speichern | Gestorent",
+      "titre_tiktok": "Nebenkosten: Verteilung vor dem Speichern",
+      "tags_youtube": [
+       "Nebenkostenabrechnung",
+       "Tausendstel",
+       "Vermieter",
+       "Schweiz"
+      ],
+      "sous_titres": [
+       "Deine Nebenkostenabrechnung: Wie\nverteilst du sie?",
+       "Nach Tausendsteln, und ich sehe das\nErgebnis vor dem Speichern",
+       "Oder nach Zähler, wenn du welche hast",
+       "Dann prüfe ich meine, bevor ich sie\nverschicke"
+      ],
+      "captures": [
+       "decompte-detail.png"
+      ],
+      "media_video": "medias/2027-01-07/reel/reel-2027-01-07-de.mp4",
+      "texte_tiktok": "Ihre Nebenkostenabrechnung: Wie verteilen Sie die Kosten?\n\nIn Gestorent sehen Sie die Verteilung vor dem Speichern, nach Tausendsteln oder nach Zähler. Sie prüfen das Ergebnis, dann speichern Sie\n\nTausendstel oder Zähler: Wie verteilen Sie Ihre Nebenkosten?\n\n30 Tage gratis testen, ohne Kreditkarte\nDanach Pro: CHF 25.– pro Monat, bis 10 Vermietungen, ohne Mindestlaufzeit\n👉 gestorent.ch/de\n\n#Nebenkostenabrechnung #VermieterSchweiz #Vermieter #ImmobilienSchweiz"
+     }
+    }
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "reseaux": [
+    "instagram",
+    "tiktok",
+    "linkedin",
+    "facebook"
+   ],
+   "formats": {
+    "histoire": {
+     "fonction_id": "rapprochement_camt",
+     "angle": "erreur",
+     "cta": "CTA_GRATUIT",
+     "style": "H présentation · doux",
+     "voix": "Gemini Charon",
+     "ia": false,
+     "voix_ia": true,
+     "fr": {
+      "texte": "Un versement rattaché au mauvais bail, et vos comptes ne collent plus ?\n\nDans Gestorent, vous déposez le relevé de votre e-banking (fichier camt.053/054) : chaque versement est rattaché à son bail. Ce qui reste à classer, vous le contrôlez vous-même\n\nGratuit pour 1 location, sans limite de durée\nPlusieurs locations ? Essai gratuit de 30 jours, sans carte bancaire\n👉 gestorent.ch\n\nVoix off générée par IA\n\n#RapprochementBancaire #GestionLocative #ProprietaireSuisse #ImmobilierSuisse",
+      "fiche_google": "Un versement rattaché au mauvais bail, et vos comptes ne collent plus ? Dans Gestorent, vous déposez le relevé de votre e-banking (fichier camt.053/054) : chaque versement est rattaché à son bail. Ce qui reste à classer, vous le contrôlez vous-même. Gratuit pour 1 location, sans limite de durée. Plusieurs locations ? Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch",
+      "titre_youtube": "Relevé camt : chaque versement à son bail | Gestorent",
+      "titre_tiktok": "Relevé camt : chaque versement à son bail",
+      "tags_youtube": [
+       "camt.053",
+       "rapprochement bancaire",
+       "propriétaire",
+       "Suisse"
+      ],
+      "voix_off": "Vous êtes propriétaire. Pas détective. Un versement rattaché au mauvais bail, et vos comptes ne collent plus. Maintenant, une application de gestion locative vous aide. Vous déposez le relevé de votre e-banking, un fichier camte. Chaque versement est rattaché à son bail. Ce qui reste à classer, vous le contrôlez vous-même. Gratuit pour une location, sans limite de durée.",
+      "sous_titres": [
+       "Vous êtes propriétaire. Pas détective",
+       "Un versement rattaché au mauvais bail,\net vos comptes ne collent plus",
+       "Maintenant, une application de gestion\nlocative vous aide",
+       "Vous déposez le relevé de votre\ne-banking, un fichier camt",
+       "Chaque versement est rattaché à son\nbail",
+       "Ce qui reste à classer, vous le\ncontrôlez vous-même",
+       "Gratuit pour une location, sans limite\nde durée"
+      ],
+      "captures": [
+       "rapprochement.png",
+       "rapprochement-file.png"
+      ],
+      "media_video": "medias/2027-01-08/histoire/histoire-2027-01-08-fr.mp4",
+      "texte_tiktok": "Un versement rattaché au mauvais bail ?\n\nDans Gestorent, vous déposez le relevé de votre e-banking (fichier camt.053/054) : chaque versement est rattaché à son bail. Ce qui reste à classer, vous le contrôlez vous-même\n\nVos versements, vous les pointez à la main ?\n\nGratuit pour 1 location, sans limite de durée\nPlusieurs locations ? Essai gratuit de 30 jours, sans carte bancaire\n👉 gestorent.ch\n\nVoix off générée par IA\n\n#RapprochementBancaire #ProprietaireSuisse #Bailleur #ImmobilierSuisse"
+     },
+     "de": {
+      "texte": "Eine Zahlung beim falschen Mietvertrag, und die Zahlen stimmen nicht mehr?\n\nIn Gestorent laden Sie den Kontoauszug aus dem E-Banking hoch (camt.053/054-Datei): Jede Zahlung wird ihrem Mietvertrag zugeordnet. Was offen bleibt, prüfen Sie selbst\n\nGratis für 1 Vermietung, ohne zeitliche Begrenzung\nMehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte\n👉 gestorent.ch/de\n\nKI-generierte Stimme\n\n#Zahlungsabgleich #Vermietung #Vermieter #ImmobilienSchweiz",
+      "fiche_google": "Eine Zahlung beim falschen Mietvertrag, und die Zahlen stimmen nicht mehr? In Gestorent laden Sie den Kontoauszug aus dem E-Banking hoch (camt.053/054-Datei): Jede Zahlung wird ihrem Mietvertrag zugeordnet. Was offen bleibt, prüfen Sie selbst. Gratis für 1 Vermietung, ohne zeitliche Begrenzung. Mehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de",
+      "titre_youtube": "camt-Auszug: jede Zahlung dem Vertrag zugeordnet | Gestorent",
+      "titre_tiktok": "camt-Auszug: jede Zahlung dem Vertrag zugeordnet",
+      "tags_youtube": [
+       "camt.053",
+       "Zahlungsabgleich",
+       "Vermieter",
+       "Schweiz"
+      ],
+      "voix_off": "Sie sind Vermieter. Kein Detektiv. Eine Zahlung beim falschen Mietvertrag, und die Zahlen stimmen nicht mehr. Heute hilft Ihnen eine App für Vermieter. Sie laden den Kontoauszug aus dem E-Banking hoch, eine kamt-Datei. Jede Zahlung wird ihrem Mietvertrag zugeordnet. Was offen bleibt, prüfen Sie selbst. Gratis für eine Vermietung, ohne zeitliche Begrenzung.",
+      "sous_titres": [
+       "Sie sind Vermieter. Kein Detektiv",
+       "Eine Zahlung beim falschen\nMietvertrag, und die Zahlen stimmen",
+       "nicht mehr",
+       "Heute hilft Ihnen eine App für\nVermieter",
+       "Sie laden den Kontoauszug aus dem\nE-Banking hoch, eine camt-Datei",
+       "Jede Zahlung wird ihrem Mietvertrag\nzugeordnet",
+       "Was offen bleibt, prüfen Sie selbst",
+       "Gratis für eine Vermietung, ohne\nzeitliche Begrenzung"
+      ],
+      "captures": [
+       "rapprochement.png",
+       "rapprochement-file.png"
+      ],
+      "media_video": "medias/2027-01-08/histoire/histoire-2027-01-08-de.mp4",
+      "texte_tiktok": "Eine Zahlung beim falschen Mietvertrag?\n\nIn Gestorent laden Sie den Kontoauszug aus dem E-Banking hoch (camt.053/054-Datei): Jede Zahlung wird ihrem Mietvertrag zugeordnet. Was offen bleibt, prüfen Sie selbst\n\nGleichen Sie Ihre Zahlungen noch von Hand ab?\n\nGratis für 1 Vermietung, ohne zeitliche Begrenzung\nMehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte\n👉 gestorent.ch/de\n\nKI-generierte Stimme\n\n#Zahlungsabgleich #VermieterSchweiz #Vermieter #ImmobilienSchweiz"
+     }
+    }
+   }
+  },
+  {
+   "date": "2027-01-09",
+   "reseaux": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "formats": {
+    "reel": {
+     "fonction_id": "mandats",
+     "angle": "avant_apres",
+     "cta": "CTA_ESSAI_P99",
+     "style": "choc · trap",
+     "voix": "musique seule",
+     "ia": false,
+     "voix_ia": false,
+     "fr": {
+      "texte": "Un classeur par client, pour les biens que vous suivez sous mandat ?\n\nDans Gestorent, vous gérez aussi les biens d'autres propriétaires, sous mandat, dans la même application. Vos biens et ceux de vos clients, au même endroit\n\nEssai gratuit de 30 jours, sans carte bancaire\nPour les petits gestionnaires immobiliers : CHF 99.– / mois, 50 locations comprises\n👉 gestorent.ch\n\n#GestionImmobiliere #Mandat #ImmobilierSuisse #Proprietaires",
+      "fiche_google": null,
+      "titre_youtube": "Biens sous mandat : fini le classeur par client | Gestorent",
+      "titre_tiktok": "Biens sous mandat : fini le classeur par client",
+      "tags_youtube": [
+       "mandat",
+       "gestionnaire immobilier",
+       "propriétaires",
+       "Suisse"
+      ],
+      "sous_titres": [
+       "VOS BIENS\nET CEUX DE VOS CLIENTS ?",
+       "AVANT\nUN CLASSEUR PAR CLIENT",
+       "MAINTENANT\nUNE SEULE APPLICATION"
+      ],
+      "captures": [],
+      "media_video": "medias/2027-01-09/reel/reel-2027-01-09-fr.mp4",
+      "texte_tiktok": "Un classeur par client, pour les biens que vous suivez sous mandat ?\n\nDans Gestorent, vous gérez aussi les biens d'autres propriétaires, sous mandat, dans la même application. Vos biens et ceux de vos clients, au même endroit\n\nCombien de propriétaires suivez-vous sous mandat ?\n\nEssai gratuit de 30 jours, sans carte bancaire\nPour les petits gestionnaires immobiliers : CHF 99.– / mois, 50 locations comprises\n👉 gestorent.ch\n\n#GestionImmobiliere #ProprietaireSuisse #Bailleur #ImmobilierSuisse"
+     },
+     "de": {
+      "texte": "Ein Ordner pro Kunde für die Liegenschaften im Mandat?\n\nIn Gestorent betreuen Sie auch Liegenschaften anderer Eigentümer im Mandat, in derselben App. Ihre Liegenschaften und die Ihrer Kunden, an einem Ort\n\n30 Tage gratis testen, ohne Kreditkarte\nFür kleine Immobilienverwalter: CHF 99.– pro Monat, 50 Vermietungen inklusive\n👉 gestorent.ch/de\n\n#Immobilienbewirtschaftung #Mandat #ImmobilienSchweiz #Eigentümer",
+      "fiche_google": null,
+      "titre_youtube": "Mandate: kein Ordner pro Kunde mehr | Gestorent",
+      "titre_tiktok": "Mandate: kein Ordner pro Kunde mehr",
+      "tags_youtube": [
+       "Mandat",
+       "Immobilienverwalter",
+       "Eigentümer",
+       "Schweiz"
+      ],
+      "sous_titres": [
+       "IHRE LIEGENSCHAFTEN\nUND DIE IHRER KUNDEN?",
+       "FRÜHER\nEIN ORDNER PRO KUNDE",
+       "HEUTE\nEINE EINZIGE APP"
+      ],
+      "captures": [],
+      "media_video": "medias/2027-01-09/reel/reel-2027-01-09-de.mp4",
+      "texte_tiktok": "Ein Ordner pro Kunde für die Liegenschaften im Mandat?\n\nIn Gestorent betreuen Sie auch Liegenschaften anderer Eigentümer im Mandat, in derselben App. Ihre Liegenschaften und die Ihrer Kunden, an einem Ort\n\nFür wie viele Eigentümer arbeiten Sie im Mandat?\n\n30 Tage gratis testen, ohne Kreditkarte\nFür kleine Immobilienverwalter: CHF 99.– pro Monat, 50 Vermietungen inklusive\n👉 gestorent.ch/de\n\n#Immobilienbewirtschaftung #VermieterSchweiz #Vermieter #ImmobilienSchweiz"
+     }
+    }
+   }
+  },
+  {
+   "date": "2027-01-10",
+   "reseaux": [
+    "instagram",
+    "tiktok"
+   ],
+   "formats": {
+    "histoire": {
+     "fonction_id": "langues",
+     "angle": "question",
+     "cta": "CTA_GRATUIT",
+     "style": "D avatar · house",
+     "voix": "voix propre de l'avatar",
+     "ia": true,
+     "voix_ia": true,
+     "fr": {
+      "texte": "Votre fiduciaire parle allemand, votre associée l'italien ?\n\nDans Gestorent, chaque utilisateur choisit sa langue d'écran : français, allemand, anglais ou italien. Les courriers aux locataires sont en français pour l'instant\n\nGratuit pour 1 location, sans limite de durée\nPlusieurs locations ? Essai gratuit de 30 jours, sans carte bancaire\n👉 gestorent.ch\n\nScène fictive générée par IA\n\n#Multilingue #GestionLocative #ProprietaireSuisse #ImmobilierSuisse",
+      "fiche_google": "Votre fiduciaire parle allemand, votre associée l'italien ? Dans Gestorent, chaque utilisateur choisit sa langue d'écran : français, allemand, anglais ou italien. Les courriers aux locataires sont en français pour l'instant. Gratuit pour 1 location, sans limite de durée. Plusieurs locations ? Essai gratuit de 30 jours, sans carte bancaire. https://gestorent.ch",
+      "titre_youtube": "Langue d'écran : FR, DE, EN ou IT | Gestorent",
+      "titre_tiktok": "Langue d'écran : FR, DE, EN ou IT",
+      "tags_youtube": [
+       "langues",
+       "fiduciaire",
+       "propriétaire",
+       "Suisse"
+      ],
+      "voix_off": "Votre fiduciaire parle allemand ? Chacun choisit sa langue d'écran : français, allemand, anglais ou italien.",
+      "sous_titres": [
+       "Votre fiduciaire parle allemand ?",
+       "Chacun choisit sa langue d'écran :",
+       "français, allemand,",
+       "anglais ou italien"
+      ],
+      "captures": [
+       "dashboard.png"
+      ],
+      "media_video": "medias/2027-01-10/histoire/histoire-2027-01-10-fr.mp4",
+      "texte_tiktok": "Votre fiduciaire parle allemand, votre associée l'italien ?\n\nDans Gestorent, chaque utilisateur choisit sa langue d'écran : français, allemand, anglais ou italien. Les courriers aux locataires sont en français pour l'instant\n\nDans quelle langue travaille votre fiduciaire ?\n\nGratuit pour 1 location, sans limite de durée\nPlusieurs locations ? Essai gratuit de 30 jours, sans carte bancaire\n👉 gestorent.ch\n\nScène fictive générée par IA\n\n#Multilingue #ProprietaireSuisse #Bailleur #ImmobilierSuisse"
+     },
+     "de": {
+      "texte": "Ihr Treuhänder spricht Französisch, Ihre Partnerin Italienisch?\n\nIn Gestorent wählt jede Person ihre Bildschirmsprache: Deutsch, Französisch, Englisch oder Italienisch. Die Briefe an Mieter sind vorerst auf Französisch\n\nGratis für 1 Vermietung, ohne zeitliche Begrenzung\nMehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte\n👉 gestorent.ch/de\n\nFiktive Szene, mit KI erstellt\n\n#Mehrsprachig #Vermietung #Vermieter #ImmobilienSchweiz",
+      "fiche_google": "Ihr Treuhänder spricht Französisch, Ihre Partnerin Italienisch? In Gestorent wählt jede Person ihre Bildschirmsprache: Deutsch, Französisch, Englisch oder Italienisch. Die Briefe an Mieter sind vorerst auf Französisch. Gratis für 1 Vermietung, ohne zeitliche Begrenzung. Mehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte. https://gestorent.ch/de",
+      "titre_youtube": "Bildschirmsprache: DE, FR, EN oder IT | Gestorent",
+      "titre_tiktok": "Bildschirmsprache: DE, FR, EN oder IT",
+      "tags_youtube": [
+       "Sprachen",
+       "Treuhänder",
+       "Vermieter",
+       "Schweiz"
+      ],
+      "voix_off": "Ihr Treuhänder spricht Französisch? Jeder wählt seine Bildschirmsprache: Deutsch, Französisch, Englisch oder Italienisch.",
+      "sous_titres": [
+       "Ihr Treuhänder spricht Französisch?",
+       "Jeder wählt seine Bildschirmsprache:",
+       "Deutsch, Französisch,",
+       "Englisch oder Italienisch"
+      ],
+      "captures": [
+       "dashboard.png"
+      ],
+      "media_video": "medias/2027-01-10/histoire/histoire-2027-01-10-de.mp4",
+      "texte_tiktok": "Ihr Treuhänder spricht Französisch, Ihre Partnerin Italienisch?\n\nIn Gestorent wählt jede Person ihre Bildschirmsprache: Deutsch, Französisch, Englisch oder Italienisch. Die Briefe an Mieter sind vorerst auf Französisch\n\nIn welcher Sprache arbeitet Ihr Treuhänder?\n\nGratis für 1 Vermietung, ohne zeitliche Begrenzung\nMehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte\n👉 gestorent.ch/de\n\nFiktive Szene, mit KI erstellt\n\n#Mehrsprachig #VermieterSchweiz #Vermieter #ImmobilienSchweiz"
+     }
+    }
+   }
+  },
+  {
+   "date": "2027-01-11",
+   "reseaux": [
+    "instagram",
+    "tiktok",
+    "linkedin",
+    "facebook"
+   ],
+   "formats": {
+    "reel": {
+     "fonction_id": "baux_locataires",
+     "angle": "douleur",
+     "cta": "CTA_GRATUIT",
+     "style": "G messagerie · funk",
+     "voix": "musique seule",
+     "ia": false,
+     "voix_ia": false,
+     "fr": {
+      "texte": "Vos délais de congé, encore notés dans un agenda ?\n\nDans Gestorent, chaque bail affiche son prochain terme, avec ses cotitulaires et ses garants. Le délai de congé est surveillé pour vous\n\nGratuit pour 1 location, sans limite de durée\nPlusieurs locations ? Essai gratuit de 30 jours, sans carte bancaire\n👉 gestorent.ch\n\n#BailALoyer #GestionLocative #ProprietaireSuisse #ImmobilierSuisse",
+      "fiche_google": null,
+      "titre_youtube": "Délais de congé : le prochain terme du bail | Gestorent",
+      "titre_tiktok": "Délais de congé : le prochain terme du bail",
+      "tags_youtube": [
+       "bail à loyer",
+       "délai de congé",
+       "propriétaire",
+       "Suisse"
+      ],
+      "sous_titres": [
+       "Tu notes encore tes délais de congé\ndans un agenda ?",
+       "Plus besoin : chaque bail affiche son\nprochain terme",
+       "Avec les cotitulaires et les garants",
+       "J'arrête l'agenda papier, alors"
+      ],
+      "captures": [
+       "bail-liste.png"
+      ],
+      "media_video": "medias/2027-01-11/reel/reel-2027-01-11-fr.mp4",
+      "texte_tiktok": "Vos délais de congé, encore notés dans un agenda ?\n\nDans Gestorent, chaque bail affiche son prochain terme, avec ses cotitulaires et ses garants. Le délai de congé est surveillé pour vous\n\nComment surveillez-vous vos délais de congé ?\n\nGratuit pour 1 location, sans limite de durée\nPlusieurs locations ? Essai gratuit de 30 jours, sans carte bancaire\n👉 gestorent.ch\n\n#BailALoyer #ProprietaireSuisse #Bailleur #ImmobilierSuisse"
+     },
+     "de": {
+      "texte": "Ihre Kündigungsfristen, noch in einer Agenda notiert?\n\nIn Gestorent zeigt jeder Mietvertrag seinen nächsten Termin, mit Mitmietern und Bürgen. Die Kündigungsfrist wird für Sie überwacht\n\nGratis für 1 Vermietung, ohne zeitliche Begrenzung\nMehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte\n👉 gestorent.ch/de\n\n#Mietvertrag #Vermietung #Vermieter #ImmobilienSchweiz",
+      "fiche_google": null,
+      "titre_youtube": "Kündigungsfristen: nächster Termin pro Vertrag | Gestorent",
+      "titre_tiktok": "Kündigungsfristen: nächster Termin pro Vertrag",
+      "tags_youtube": [
+       "Mietvertrag",
+       "Kündigungsfrist",
+       "Vermieter",
+       "Schweiz"
+      ],
+      "sous_titres": [
+       "Notierst du deine Kündigungsfristen\nnoch in einer Agenda?",
+       "Nicht mehr nötig: Jeder Vertrag zeigt\nseinen nächsten Termin",
+       "Mit Mitmietern und Bürgen",
+       "Dann lasse ich die Papieragenda weg"
+      ],
+      "captures": [
+       "bail-liste.png"
+      ],
+      "media_video": "medias/2027-01-11/reel/reel-2027-01-11-de.mp4",
+      "texte_tiktok": "Ihre Kündigungsfristen, noch in einer Agenda notiert?\n\nIn Gestorent zeigt jeder Mietvertrag seinen nächsten Termin, mit Mitmietern und Bürgen. Die Kündigungsfrist wird für Sie überwacht\n\nWie behalten Sie Ihre Kündigungsfristen im Blick?\n\nGratis für 1 Vermietung, ohne zeitliche Begrenzung\nMehrere Vermietungen? 30 Tage gratis testen, ohne Kreditkarte\n👉 gestorent.ch/de\n\n#Mietvertrag #VermieterSchweiz #Vermieter #ImmobilienSchweiz"
+     }
+    }
+   }
+  },
+  {
+   "date": "2027-01-12",
+   "reseaux": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "formats": {
+    "histoire": {
+     "fonction_id": "candidatures",
+     "angle": "question",
+     "cta": "CTA_ESSAI_PRO",
+     "style": "histoire IA",
+     "voix": "Gemini Leda",
+     "ia": true,
+     "voix_ia": true,
+     "fr": {
+      "texte": "Trente dossiers pour un appartement, et aucun pareil ?\n\nDans Gestorent, un lien public et un formulaire guidé : les pièces sont cochées et le taux d'effort est affiché. Le candidat retenu devient locataire, sans ressaisie\n\nEssai gratuit de 30 jours, sans carte bancaire\nEnsuite Pro : CHF 25.– / mois, jusqu'à 10 locations, sans engagement\n👉 gestorent.ch\n\nScène fictive générée par IA\n\n#DossierDeLocation #GestionLocative #ProprietaireSuisse #ImmobilierSuisse",
+      "fiche_google": "Trente dossiers pour un appartement, et aucun pareil ? Dans Gestorent, un lien public et un formulaire guidé : les pièces sont cochées et le taux d'effort est affiché. Le candidat retenu devient locataire, sans ressaisie. Essai gratuit de 30 jours, sans carte bancaire. Ensuite Pro : CHF 25.– / mois, jusqu'à 10 locations, sans engagement. https://gestorent.ch",
+      "titre_youtube": "Dossiers de location : un lien, un formulaire | Gestorent",
+      "titre_tiktok": "Dossiers de location : un lien, un formulaire",
+      "tags_youtube": [
+       "dossier de location",
+       "candidats",
+       "propriétaire",
+       "Suisse"
+      ],
+      "voix_off": "Trente dossiers pour un appartement, et aucun pareil ? Ici, un lien public et un formulaire guidé pour chaque candidat. Les pièces sont cochées, le taux d'effort est affiché. Le candidat retenu devient locataire, sans ressaisie. Essai gratuit de trente jours, sans carte bancaire. Ensuite, Pro à vingt-cinq francs par mois.",
+      "sous_titres": [
+       "Trente dossiers, aucun pareil ?",
+       "Un lien public\net un formulaire guidé",
+       "Pièces cochées,\ntaux d'effort affiché",
+       "Le candidat retenu devient\nlocataire, sans ressaisie"
+      ],
+      "captures": [],
+      "media_video": "medias/2027-01-12/histoire/histoire-2027-01-12-fr.mp4",
+      "texte_tiktok": "Trente dossiers pour un appartement, et aucun pareil ?\n\nDans Gestorent, un lien public et un formulaire guidé : les pièces sont cochées et le taux d'effort est affiché. Le candidat retenu devient locataire, sans ressaisie\n\nCombien de dossiers recevez-vous par logement ?\n\nEssai gratuit de 30 jours, sans carte bancaire\nEnsuite Pro : CHF 25.– / mois, jusqu'à 10 locations, sans engagement\n👉 gestorent.ch\n\nScène fictive générée par IA\n\n#DossierDeLocation #ProprietaireSuisse #Bailleur #ImmobilierSuisse"
+     },
+     "de": {
+      "texte": "Dreissig Bewerbungen für eine Wohnung, und keine gleich?\n\nIn Gestorent gibt es einen öffentlichen Link und ein geführtes Formular: Die Unterlagen sind abgehakt, die Mietzinsbelastung ist angezeigt. Die gewählte Person wird Mieter, ohne Neueingabe\n\n30 Tage gratis testen, ohne Kreditkarte\nDanach Pro: CHF 25.– pro Monat, bis 10 Vermietungen, ohne Mindestlaufzeit\n👉 gestorent.ch/de\n\nFiktive Szene, mit KI erstellt\n\n#Mietbewerbung #Vermietung #Vermieter #ImmobilienSchweiz",
+      "fiche_google": "Dreissig Bewerbungen für eine Wohnung, und keine gleich? In Gestorent gibt es einen öffentlichen Link und ein geführtes Formular: Die Unterlagen sind abgehakt, die Mietzinsbelastung ist angezeigt. Die gewählte Person wird Mieter, ohne Neueingabe. 30 Tage gratis testen, ohne Kreditkarte. Danach Pro: CHF 25.– pro Monat, bis 10 Vermietungen, ohne Mindestlaufzeit. https://gestorent.ch/de",
+      "titre_youtube": "Mietbewerbungen: ein Link, ein Formular | Gestorent",
+      "titre_tiktok": "Mietbewerbungen: ein Link, ein Formular",
+      "tags_youtube": [
+       "Mietbewerbung",
+       "Bewerber",
+       "Vermieter",
+       "Schweiz"
+      ],
+      "voix_off": "Dreissig Bewerbungen für eine Wohnung, keine gleich? Hier: ein öffentlicher Link und ein geführtes Formular. Unterlagen abgehakt, Mietzinsbelastung angezeigt. Die gewählte Person wird Mieter, ohne Neueingabe. Dreissig Tage gratis testen, ohne Kreditkarte. Danach Pro für fünfundzwanzig Franken pro Monat.",
+      "sous_titres": [
+       "Dreissig Bewerbungen,\nkeine gleich?",
+       "Ein öffentlicher Link\nund ein geführtes Formular",
+       "Unterlagen abgehakt,\nMietzinsbelastung angezeigt",
+       "Die gewählte Person wird\nMieter, ohne Neueingabe"
+      ],
+      "captures": [],
+      "media_video": "medias/2027-01-12/histoire/histoire-2027-01-12-de.mp4",
+      "texte_tiktok": "Dreissig Bewerbungen für eine Wohnung, und keine gleich?\n\nIn Gestorent gibt es einen öffentlichen Link und ein geführtes Formular: Die Unterlagen sind abgehakt, die Mietzinsbelastung ist angezeigt. Die gewählte Person wird Mieter, ohne Neueingabe\n\nWie viele Bewerbungen erhalten Sie pro Wohnung?\n\n30 Tage gratis testen, ohne Kreditkarte\nDanach Pro: CHF 25.– pro Monat, bis 10 Vermietungen, ohne Mindestlaufzeit\n👉 gestorent.ch/de\n\nFiktive Szene, mit KI erstellt\n\n#Mietbewerbung #VermieterSchweiz #Vermieter #ImmobilienSchweiz"
+     }
+    }
+   }
+  }
+ ]
+}

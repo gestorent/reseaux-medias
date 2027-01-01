@@ -1,0 +1,16 @@
+
+=== Audit · cohérence 01 ↔ 02 ===
+CONFORME
+
+=== Audit · prix 01 ↔ gestorent-app (staging) ===
+CONFORME
+
+=== Audit · 2027-01-06-semaine.json ===
+
+2027-01-07 · reel · DE
+  ! ALERTE    capture decompte-detail.png : vérifier que le bandeau « Lecture seule » est coupé
+
+2027-01-07 · reel · FR
+  ! ALERTE    capture decompte-detail.png : vérifier que le bandeau « Lecture seule » est coupé
+
+Verdict : CONFORME (avec alertes) · 0 bloquant(s), 2 alerte(s)

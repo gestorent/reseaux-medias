@@ -1,0 +1,82 @@
+{
+ "style": "g",
+ "musique": "techno",
+ "contact": {
+  "fr": "Marc (voisin)",
+  "de": "Marc (Nachbar)"
+ },
+ "mention": {
+  "fr": "Conversation fictive",
+  "de": "Fiktiver Chat"
+ },
+ "capture": {
+  "image": "decompte-detail-{L}.png",
+  "zone": [
+   528,
+   1000,
+   1416,
+   1250
+  ],
+  "largeur": 940
+ },
+ "duree_conversation": 8.4,
+ "messages": [
+  {
+   "t": 0.3,
+   "cote": "g",
+   "texte": {
+    "fr": "Ton décompte de charges, tu le répartis comment ?",
+    "de": "Deine Nebenkostenabrechnung: Wie verteilst du sie?"
+   }
+  },
+  {
+   "t": 2.1,
+   "cote": "d",
+   "texte": {
+    "fr": "Aux millièmes, et je vois le résultat avant d'enregistrer",
+    "de": "Nach Tausendsteln, und ich sehe das Ergebnis vor dem Speichern"
+   }
+  },
+  {
+   "t": 3.5,
+   "cote": "d",
+   "type": "capture"
+  },
+  {
+   "t": 5.0,
+   "cote": "d",
+   "texte": {
+    "fr": "Ou au compteur, si tu en as",
+    "de": "Oder nach Zähler, wenn du welche hast"
+   }
+  },
+  {
+   "t": 6.6,
+   "cote": "g",
+   "texte": {
+    "fr": "Je vérifie le mien avant de l'envoyer, alors",
+    "de": "Dann prüfe ich meine, bevor ich sie verschicke"
+   }
+  }
+ ],
+ "reaction": {
+  "message": 4,
+  "t": 7.3
+ },
+ "offre": {
+  "fr": [
+   "Décompte de charges",
+   "Essai gratuit de 30 jours",
+   "Ensuite Pro : CHF 25.– / mois"
+  ],
+  "de": [
+   "Nebenkosten",
+   "30 Tage gratis testen",
+   "Danach Pro: CHF 25.– pro Monat"
+  ]
+ },
+ "lien": {
+  "fr": "gestorent.ch",
+  "de": "gestorent.ch/de"
+ }
+}

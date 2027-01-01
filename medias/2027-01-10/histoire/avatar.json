@@ -1,0 +1,22 @@
+{
+ "references": [
+  "ref.png"
+ ],
+ "portrait_prompt": "Photorealistic vertical portrait photo, soft daylight, of a fictional ordinary Swiss man about 55 years old, short grey hair, trimmed grey beard, round glasses, navy blue cardigan over a white shirt, sitting at a desk in a home office with green plants and a white brick wall, looking at the camera with a warm calm smile. Shot on 50mm, realistic skin texture, no text.",
+ "plans": [
+  {
+   "id": "avatar-fr",
+   "duree": 10,
+   "prompt": "Photorealistic webcam-style vertical video, static camera, soft daylight, home office with green plants and a white brick wall. Only the man from the reference image is in the shot, alone (about 55 years old, short grey hair, trimmed grey beard, round glasses, navy blue cardigan over a white shirt), sitting at a desk. He speaks directly to the camera, calm and friendly, like a presenter, with natural small hand gestures, lips perfectly synchronized. He says exactly, in standard French with a neutral accent: \"Votre fiduciaire parle allemand ? Chacun choisit sa langue d'écran : français, allemand, anglais ou italien.\" Only his voice and a quiet room tone, no music. Keep the exact same face, hair and clothes as in the reference image. No on-screen text, no subtitles, no logos, no watermark."
+  },
+  {
+   "id": "avatar-de",
+   "duree": 10,
+   "prompt": "Photorealistic webcam-style vertical video, static camera, soft daylight, home office with green plants and a white brick wall. Only the man from the reference image is in the shot, alone (about 55 years old, short grey hair, trimmed grey beard, round glasses, navy blue cardigan over a white shirt), sitting at a desk. He speaks directly to the camera, calm and friendly, like a presenter, with natural small hand gestures, lips perfectly synchronized. He says exactly, in standard Swiss High German (Hochdeutsch) with a clear neutral accent: \"Ihr Treuhänder spricht Französisch? Jeder wählt seine Bildschirmsprache: Deutsch, Französisch, Englisch oder Italienisch.\" Only his voice and a quiet room tone, no music. Keep the exact same face, hair and clothes as in the reference image. No on-screen text, no subtitles, no logos, no watermark."
+  }
+ ],
+ "texte": {
+  "fr": "Votre fiduciaire parle allemand ? Chacun choisit sa langue d'écran : français, allemand, anglais ou italien.",
+  "de": "Ihr Treuhänder spricht Französisch? Jeder wählt seine Bildschirmsprache: Deutsch, Französisch, Englisch oder Italienisch."
+ }
+}

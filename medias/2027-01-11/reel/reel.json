@@ -1,0 +1,90 @@
+{
+ "style": "g",
+ "musique": "funk",
+ "contact": {
+  "fr": "Claire (amie)",
+  "de": "Claire (Freundin)"
+ },
+ "mention": {
+  "fr": "Conversation fictive",
+  "de": "Fiktiver Chat"
+ },
+ "capture": {
+  "image": "bail-liste-{L}.png",
+  "zone": {
+   "fr": [
+    1380,
+    540,
+    2352,
+    930
+   ],
+   "de": [
+    1380,
+    560,
+    2352,
+    848
+   ]
+  },
+  "largeur": 940
+ },
+ "duree_conversation": 8.4,
+ "messages": [
+  {
+   "t": 0.3,
+   "cote": "g",
+   "texte": {
+    "fr": "Tu notes encore tes délais de congé dans un agenda ?",
+    "de": "Notierst du deine Kündigungsfristen noch in einer Agenda?"
+   }
+  },
+  {
+   "t": 2.1,
+   "cote": "d",
+   "texte": {
+    "fr": "Plus besoin : chaque bail affiche son prochain terme",
+    "de": "Nicht mehr nötig: Jeder Vertrag zeigt seinen nächsten Termin"
+   }
+  },
+  {
+   "t": 3.5,
+   "cote": "d",
+   "type": "capture"
+  },
+  {
+   "t": 5.0,
+   "cote": "d",
+   "texte": {
+    "fr": "Avec les cotitulaires et les garants",
+    "de": "Mit Mitmietern und Bürgen"
+   }
+  },
+  {
+   "t": 6.6,
+   "cote": "g",
+   "texte": {
+    "fr": "J'arrête l'agenda papier, alors",
+    "de": "Dann lasse ich die Papieragenda weg"
+   }
+  }
+ ],
+ "reaction": {
+  "message": 4,
+  "t": 7.3
+ },
+ "offre": {
+  "fr": [
+   "Baux à loyer",
+   "Gratuit pour 1 location",
+   "Sans limite de durée"
+  ],
+  "de": [
+   "Mietverträge",
+   "Gratis für 1 Vermietung",
+   "Ohne zeitliche Begrenzung"
+  ]
+ },
+ "lien": {
+  "fr": "gestorent.ch",
+  "de": "gestorent.ch/de"
+ }
+}

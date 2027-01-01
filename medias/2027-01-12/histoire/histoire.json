@@ -1,0 +1,81 @@
+{
+ "id": "2027-01-12",
+ "references": [
+  "ref.png"
+ ],
+ "theme": "Dossiers de location : un lien, un formulaire guidé",
+ "personnage": "Homme ~35 ans, propriétaire d'un appartement à relouer",
+ "voix_off": "Gemini Leda",
+ "offre": "Pro (CTA_ESSAI_PRO)",
+ "portrait_prompt": "Photorealistic vertical portrait photo, soft late afternoon daylight, of a fictional man about 35 years old with a short red beard and short wavy red hair, light skin with freckles, wearing a dark blue denim shirt, standing in a bright empty apartment with white walls and a wooden floor, looking at the camera with a friendly calm expression. Shot on 50mm, shallow depth of field, realistic skin texture, no text.",
+ "fin": {
+  "fr": {
+   "titre": "Essai gratuit de 30 jours",
+   "detail": "Ensuite Pro : CHF 25.– / mois",
+   "lien": "gestorent.ch"
+  },
+  "de": {
+   "titre": "30 Tage gratis testen",
+   "detail": "Danach Pro: CHF 25.– pro Monat",
+   "lien": "gestorent.ch/de"
+  }
+ },
+ "voixfin": {
+  "fr": "Essai gratuit de trente jours, sans carte bancaire. Ensuite, Pro à vingt-cinq francs par mois.",
+  "de": "Dreissig Tage gratis testen, ohne Kreditkarte. Danach Pro für fünfundzwanzig Franken pro Monat."
+ },
+ "plans": [
+  {
+   "id": "p1",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Soft late afternoon daylight. The man from the reference image sits on the floor of the empty apartment, surrounded by scattered paper folders and loose sheets, holding his phone and looking overwhelmed, scratching his head. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens or papers. Any laptop is a plain unbranded device with no logo. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Trente dossiers pour un appartement, et aucun pareil ?",
+    "de": "Dreissig Bewerbungen für eine Wohnung, keine gleich?"
+   },
+   "sous_titres": {
+    "fr": "Trente dossiers, aucun pareil ?",
+    "de": "Dreissig Bewerbungen,|keine gleich?"
+   }
+  },
+  {
+   "id": "p2",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Soft late afternoon daylight. The same man gathers the loose sheets into one box and closes it, then sits on a stool and opens a plain unbranded laptop on a windowsill, seen from the side so the screen is not visible. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens or papers. Any laptop is a plain unbranded device with no logo. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Ici, un lien public et un formulaire guidé pour chaque candidat.",
+    "de": "Hier: ein öffentlicher Link und ein geführtes Formular."
+   },
+   "sous_titres": {
+    "fr": "Un lien public|et un formulaire guidé",
+    "de": "Ein öffentlicher Link|und ein geführtes Formular"
+   }
+  },
+  {
+   "id": "p3",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Soft late afternoon daylight. Close shot of the same man looking at the laptop seen from behind its lid, nodding slowly, with a small satisfied smile, a pen behind his ear. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens or papers. Any laptop is a plain unbranded device with no logo. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Les pièces sont cochées, le taux d'effort est affiché.",
+    "de": "Unterlagen abgehakt, Mietzinsbelastung angezeigt."
+   },
+   "sous_titres": {
+    "fr": "Pièces cochées,|taux d'effort affiché",
+    "de": "Unterlagen abgehakt,|Mietzinsbelastung angezeigt"
+   }
+  },
+  {
+   "id": "p4",
+   "duree": 5,
+   "prompt": "Realistic cinematic vertical shot. Warm daylight. In the doorway of the bright apartment, the same man smiles and hands a set of keys to a young woman with a backpack, who smiles back; both relaxed, natural gestures. No on-screen text, no words, no letters, no logos, no watermark, no app interface on screen, no selfie, nothing readable on screens or papers. Any laptop is a plain unbranded device with no logo. No steam, no floating objects. Ambient sound only, no speech, no music. Keep the exact same person as in the reference image (same face, hair and clothes).",
+   "voix": {
+    "fr": "Le candidat retenu devient locataire, sans ressaisie.",
+    "de": "Die gewählte Person wird Mieter, ohne Neueingabe."
+   },
+   "sous_titres": {
+    "fr": "Le candidat retenu devient|locataire, sans ressaisie",
+    "de": "Die gewählte Person wird|Mieter, ohne Neueingabe"
+   }
+  }
+ ]
+}

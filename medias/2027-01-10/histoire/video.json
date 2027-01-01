@@ -1,0 +1,101 @@
+{
+ "style": "d",
+ "musique": "house",
+ "avatar": "plans/avatar-{L}.mp4",
+ "cadrage": [
+  0,
+  160,
+  1080,
+  1283
+ ],
+ "nom": "Marco",
+ "role": {
+  "fr": "Présentateur virtuel · IA",
+  "de": "Virtueller Moderator · KI"
+ },
+ "texte": {
+  "fr": "Votre fiduciaire parle allemand ? Chacun choisit sa langue d'écran : français, allemand, anglais ou italien.",
+  "de": "Ihr Treuhänder spricht Französisch? Jeder wählt seine Bildschirmsprache: Deutsch, Französisch, Englisch oder Italienisch."
+ },
+ "chiffre": "4",
+ "chiffre_moment": 0.45,
+ "chiffre_lignes": {
+  "fr": [
+   "langues",
+   "d'écran"
+  ],
+  "de": [
+   "Sprachen",
+   "am Bildschirm"
+  ]
+ },
+ "pastilles": {
+  "fr": [
+   "FR · DE · EN · IT",
+   "Langue par utilisateur",
+   "Vous choisissez"
+  ],
+  "de": [
+   "DE · FR · EN · IT",
+   "Sprache pro Person",
+   "Sie wählen"
+  ]
+ },
+ "capture": {
+  "image": "dashboard-{L}.png",
+  "zone": [
+   528,
+   0,
+   1800,
+   400
+  ]
+ },
+ "capture_texte": {
+  "fr": [
+   [
+    "Votre langue, ",
+    "à l'écran"
+   ],
+   "Accueil"
+  ],
+  "de": [
+   [
+    "Ihre Sprache, ",
+    "am Bildschirm"
+   ],
+   "Start"
+  ]
+ },
+ "offre": {
+  "fr": [
+   "Écrans en 4 langues",
+   "Gratuit pour 1 location",
+   "Sans limite de durée"
+  ],
+  "de": [
+   "4 Bildschirmsprachen",
+   "Gratis für 1 Vermietung",
+   "Ohne zeitliche Begrenzung"
+  ]
+ },
+ "lien": {
+  "fr": "gestorent.ch",
+  "de": "gestorent.ch/de"
+ },
+ "duree_avatar": 10.0,
+ "duree_fin": 3.5,
+ "sous_titres": {
+  "fr": [
+   "Votre fiduciaire parle allemand ?",
+   "Chacun choisit sa langue d'écran :",
+   "français, allemand,",
+   "anglais ou italien"
+  ],
+  "de": [
+   "Ihr Treuhänder spricht Französisch?",
+   "Jeder wählt seine Bildschirmsprache:",
+   "Deutsch, Französisch,",
+   "Englisch oder Italienisch"
+  ]
+ }
+}
