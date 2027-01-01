@@ -67,6 +67,21 @@ PROGRAMMES["decomptes-de"] = [("titre", "Sie sind Vermieter. Kein Rechenkünstle
           ("repartition", "Die Verteilung sehen Sie vor dem Speichern, nach Tausendsteln oder nach Zähler."),
           ("verifie", "Sie prüfen und speichern dann."),
           ("fin", "Dreissig Tage gratis testen, ohne Kreditkarte. Danach Pro für fünfundzwanzig Franken pro Monat.")]
+# Programme conforme : rapprochement camt (Découverte), angle erreur, fin = bloc écran CTA_GRATUIT
+PROGRAMMES["rapprochement"] = [("titre", "Vous êtes propriétaire. Pas détective."),
+          ("papiers", "Un versement rattaché au mauvais bail, et vos comptes ne collent plus."),
+          ("logo", "Maintenant, une application de gestion locative vous aide."),
+          ("depot", "Vous déposez le relevé de votre e-banking, un fichier camt."),
+          ("rattache", "Chaque versement est rattaché à son bail."),
+          ("controle", "Ce qui reste à classer, vous le contrôlez vous-même."),
+          ("fin", "Gratuit pour une location, sans limite de durée.")]
+PROGRAMMES["rapprochement-de"] = [("titre", "Sie sind Vermieter. Kein Detektiv."),
+          ("papiers", "Eine Zahlung beim falschen Mietvertrag, und die Zahlen stimmen nicht mehr."),
+          ("logo", "Heute hilft Ihnen eine App für Vermieter."),
+          ("depot", "Sie laden den Kontoauszug aus dem E-Banking hoch, eine camt-Datei."),
+          ("rattache", "Jede Zahlung wird ihrem Mietvertrag zugeordnet."),
+          ("controle", "Was offen bleibt, prüfen Sie selbst."),
+          ("fin", "Gratis für eine Vermietung, ohne zeitliche Begrenzung.")]
 PROG = sys.argv[3] if len(sys.argv) > 3 else "general"
 L = sys.argv[4] if len(sys.argv) > 4 else "fr"  # le DE n'existe que pour « baux » (programme baux-de)
 if L == "de": PROG = PROG + "-de"
@@ -91,7 +106,12 @@ if PROG.startswith("decomptes"):
                       "cta": ["Essai gratuit de 30 jours", "Ensuite Pro : CHF 25.– / mois"], "lien": "gestorent.ch", "mention": "Voix off générée par IA"},
                "de": {"proprio": "Vermieter", "rep": ["Tausendstel", "Zähler", "Vor dem Speichern"], "verifie": "✓ Sie prüfen, dann speichern",
                       "cta": ["30 Tage gratis testen", "Danach Pro: CHF 25.– pro Monat"], "lien": "gestorent.ch/de", "mention": "KI-generierte Stimme"}}[L])
-CONFORME = PROG.startswith(("bailpdf", "decomptes"))
+if PROG.startswith("rapprochement"):
+    TX.update({"fr": {"proprio": "propriétaire", "depot": ["Relevé e-banking", "camt.053", "camt.054"], "rattache": "✓ Rattaché à son bail",
+                      "controle": "✓ Vous contrôlez le reste", "cta": ["Gratuit pour 1 location", "Sans limite de durée"], "lien": "gestorent.ch", "mention": "Voix off générée par IA"},
+               "de": {"proprio": "Vermieter", "depot": ["E-Banking-Auszug", "camt.053", "camt.054"], "rattache": "✓ Dem Mietvertrag zugeordnet",
+                      "controle": "✓ Den Rest prüfen Sie", "cta": ["Gratis für 1 Vermietung", "Ohne zeitliche Begrenzung"], "lien": "gestorent.ch/de", "mention": "KI-generierte Stimme"}}[L])
+CONFORME = PROG.startswith(("bailpdf", "decomptes", "rapprochement"))
 def duree(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
 D = [duree(f"{DOS}/v{i + 1}.wav") + 0.45 for i in range(NP)]; D[-1] += 1.6
 
@@ -142,6 +162,10 @@ if PROG.startswith("decomptes"):
     DLIST = DLIST.resize((1010, int(DLIST.size[1] * 1010 / 1850)), Image.LANCZOS)  # titre + onglets + ligne, sans l'en-tête du tableau
     DTIT = cap(f"decompte-detail-{L}.png", (520, 360, 2370, 680), 980)
     DMONT = cap(f"decompte-detail-{L}.png", (1460, 720, 2370, 1150), 820)
+if PROG.startswith("rapprochement"):
+    RTIT = cap(f"rapprochement-{L}.png", (490, 170, 1460, 500), 980)      # titre Banque + onglets, sans la barre latérale
+    RLIST = cap(f"rapprochement-{L}.png", (528, 690, 2352, 1170), 1000)   # 3 versements rattachés
+    RVIDE = cap(f"rapprochement-file-{L}.png", (960, 600, 1920, 900), 900) # « Rien à rapprocher »
 GEN = cap(f"bail-fiche-{L}.png", {"fr": (2030, 235, 2370, 340), "de": (2050, 330, 2370, 435)}[L], 520)
 def plan(k, t, T):
     im = fd(T); K = SEQ[k]
@@ -226,6 +250,17 @@ def plan(k, t, T):
     elif K == "verifie":
         a = ease(t / 0.4); coller(im, carte(DMONT), W / 2, 820 + 60 * (1 - a), 1, a)
         if t > 0.6: pastille(im, TX["verifie"], (60, 130, 80), W / 2, 1240, t - 0.6)
+    elif K == "depot":
+        a = ease(t / 0.4); coller(im, carte(RTIT), W / 2, 760 + 60 * (1 - a), 0.97 + 0.03 * a + 0.01 * t, a)
+        for j, s_ in enumerate(TX["depot"]):
+            tj = t - 0.8 - j * 0.45
+            if tj > 0: pastille(im, s_, CHOCO if j == 0 else TERRA, W / 2, 1060 + j * 95, tj)
+    elif K == "rattache":
+        a = ease(t / 0.4); coller(im, carte(RLIST), W / 2, 800 + 60 * (1 - a), 0.97 + 0.03 * a + 0.01 * t, a)
+        if t > 1.0: pastille(im, TX["rattache"], (60, 130, 80), W / 2, 1330, t - 1.0)
+    elif K == "controle":
+        a = ease(t / 0.4); coller(im, carte(RVIDE), W / 2, 800 + 60 * (1 - a), 1, a)
+        if t > 0.7: pastille(im, TX["controle"], (60, 130, 80), W / 2, 1240, t - 0.7)
     elif K == "fin" and CONFORME:
         c = arrondi(Image.new("RGBA", (900, 640), (255, 255, 255, 255)), 40); d = ImageDraw.Draw(c); lg = logo(520); c.alpha_composite(lg, (190, 80))
         d.text((450, 270), TX["cta"][0], font=inter("InterDisplay-Bold", 62), fill=CHOCO, anchor="mm")
